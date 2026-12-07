@@ -26,6 +26,9 @@ TARGET_NO_BOOTLOADER := true
 # Logical UI density for the 1080x2400 emerald panel.
 TARGET_SCREEN_DENSITY := 420
 
+# Property files preserve multiword values without Make-list escaping.
+TARGET_SYSTEM_PROP += $(DEVICE_PATH)/system.prop
+
 # Preserve the working OS3 kernel; rebuild vendor_boot with ROM recovery.
 TARGET_NO_KERNEL := true
 BOARD_BOOT_HEADER_VERSION := 4

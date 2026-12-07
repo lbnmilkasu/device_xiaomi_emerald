@@ -1,4 +1,7 @@
 <resources>
+    <!-- OS3 HWC reports 60, 90 and 120 Hz; let the user's peak choice bound it. -->
+    <integer name="config_defaultRefreshRate">0</integer>
+    <integer name="config_defaultPeakRefreshRate">120</integer>
     <string-array name="config_deviceSpecificSystemServices" translatable="false">
         <item>com.xiaomi.emerald.mbrain.EmeraldMBrainService</item>
     </string-array>

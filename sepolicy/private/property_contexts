@@ -266,3 +266,4 @@ sys.mslgrootfs.version    u:object_r:mslg_prop:s0
 sys.setup.mslgrootfs    u:object_r:mslg_prop:s0
 sys.mslg.    u:object_r:mslg_prop:s0
 ro.mslg.rootfs.version    u:object_r:mslg_prop:s0
+sys.emerald.charge_suspend u:object_r:emerald_charge_limit_prop:s0 exact bool

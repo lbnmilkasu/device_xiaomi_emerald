@@ -223,3 +223,15 @@
 /dev/block/by-name/misc u:object_r:misc_block_device:s0
 /dev/block/sdc1 u:object_r:misc_block_device:s0
 /system/bin/emerald_create_pl_dev u:object_r:emerald_preloader_exec:s0
+
+# The prebuilt OS3 vendor policy supplies normal-boot DRM labels. Recovery
+# builds its own policy and contexts without that vendor image. Use AOSP's
+# recovery graphics/cache types rather than leaving these nodes generic.
+ifelse(target_recovery, `true', `
+/dev/dri(/.*)? u:object_r:graphics_device:s0
+/dev/block/by-name/rescue u:object_r:cache_block_device:s0
+/dev/block/sdc64 u:object_r:cache_block_device:s0
+/dev/block/sd[ab] u:object_r:boot_block_device:s0
+/dev/block/by-name/super u:object_r:super_block_device:s0
+/dev/block/sdc73 u:object_r:super_block_device:s0
+')

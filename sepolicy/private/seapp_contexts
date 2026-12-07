@@ -1,0 +1,3 @@
+# Some ROMs sign the Bluetooth APEX app without the AOSP Bluetooth seinfo.
+# Keep the fallback restricted to the privileged Bluetooth package and UID.
+user=bluetooth seinfo=default isPrivApp=true name=com.android.bluetooth domain=bluetooth type=bluetooth_data_file

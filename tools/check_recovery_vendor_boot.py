@@ -12,6 +12,7 @@ from pathlib import Path, PurePosixPath
 import stat
 import struct
 import subprocess
+import tempfile
 
 
 def digest(data):
@@ -189,6 +190,28 @@ def main():
           recovery_overlay.get('init.recovery.mt6789.rc', (0, b''))[1]
           == (device/'recovery/init.recovery.mt6789.rc').read_bytes())
     check('recovery-selinux-policy', bool(body('sepolicy')))
+    with tempfile.TemporaryDirectory(prefix='emerald-recovery-policy-') as temp:
+        policy = Path(temp) / 'sepolicy'
+        policy.write_bytes(body('sepolicy'))
+        domains = subprocess.check_output([
+            str(root/'out/host/linux-x86/bin/sepolicy-analyze'),
+            str(policy), 'permissive'], text=True).split()
+        check('recovery-domain-matches-axion', 'recovery' in domains,
+              permissive_domains=domains)
+    # A running recovery process can still fall back to a stub UI when DRM
+    # nodes retain device:s0. These labels must reach the recovery ramdisk.
+    recovery_contexts = body('system_ext_file_contexts').decode()
+    for pattern, label in [
+        ('/dev/dri(/.*)?', 'graphics_device'),
+        ('/dev/block/by-name/rescue', 'cache_block_device'),
+        ('/dev/block/sdc64', 'cache_block_device'),
+        ('/dev/block/sd[ab]', 'boot_block_device'),
+        ('/dev/block/by-name/super', 'super_block_device'),
+        ('/dev/block/sdc73', 'super_block_device'),
+    ]:
+        check('recovery-label-' + pattern.replace('/', '_'),
+              any(line.split() == [pattern, 'u:object_r:' + label + ':s0']
+                  for line in recovery_contexts.splitlines()))
     check('recovery-ota-keys', bool(body('system/etc/security/otacerts.zip')))
     check('no-miui-recovery-scripts', not any('miui.factoryreset' in p for p in combined))
     for p in ['system/bin/hw/android.hardware.boot-service.default_recovery',

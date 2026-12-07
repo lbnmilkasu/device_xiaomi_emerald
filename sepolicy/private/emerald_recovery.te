@@ -1,0 +1,15 @@
+# SPDX-License-Identifier: Apache-2.0
+recovery_only(`
+    # Match the tested Axion recovery policy across ROM bases. This domain
+    # exists in normal policy too, so keep permissive strictly recovery-only.
+    permissive recovery;
+    # OS3 uses its ext4 rescue partition for the recovery cache. Current AOSP
+    # no longer grants this legacy mount point by default.
+    allow recovery cache_file:dir mounton;
+    # First-stage init creates the physical super node before ueventd.
+    allow init super_block_device:blk_file relabelto;
+    # The preloader helper creates by-name aliases for its two DM devices.
+    allow recovery block_device:lnk_file { create read getattr unlink };
+    r_dir_file(recovery, sysfs_battery_supply)
+    r_dir_file(hal_health_default, sysfs_battery_supply)
+')

@@ -1,6 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!-- SPDX-License-Identifier: Apache-2.0 -->
 <resources>
+    <!-- Physical pixel pitch in micrometres, used to size the UDFPS icon. -->
+    <item name="pixel_pitch" format="float" type="dimen">60.61</item>
     <!-- Symmetric content spacing around emerald's centered camera and corners. -->
     <dimen name="rounded_corner_content_padding">40px</dimen>
     <dimen name="status_bar_clock_end_padding">6dp</dimen>

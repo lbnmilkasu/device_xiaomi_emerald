@@ -19,9 +19,12 @@ device_path="device/xiaomi/emerald"
 python3 "$device_path/tools/verify_stock.py"
 python3 -m unittest discover -s "$device_path/tools" -p 'test_*.py'
 python3 "$device_path/tools/apply_lineage_policy.py" --aosp-root "$PWD"
+python3 "$device_path/tools/apply_recovery_policy_compat.py" --aosp-root "$PWD"
 python3 "$device_path/tools/apply_framework_patches.py" --aosp-root "$PWD"
 python3 "$device_path/tools/apply_blast_queue_fix.py" "$PWD"
 python3 "$device_path/tools/apply_mi_ext_fix.py" "$PWD"
+python3 "$device_path/tools/apply_ueventd_compat.py" "$PWD"
+python3 "$device_path/tools/apply_fod_engine_compat.py" "$PWD"
 python3 "$device_path/tools/apply_vendor_boot_make_fix.py" "$PWD"
 
 # AOSP's shell helpers refer to optional unset environment variables. Leave

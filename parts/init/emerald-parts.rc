@@ -1,0 +1,11 @@
+# SPDX-License-Identifier: Apache-2.0
+# Keep the stock OS3 permissions on input_suspend. Only init writes the node;
+# XiaomiParts requests the two allowed states through a typed system property.
+on boot
+    setprop sys.emerald.charge_suspend 0
+
+on property:sys.emerald.charge_suspend=0
+    write /sys/class/power_supply/battery/input_suspend 0
+
+on property:sys.emerald.charge_suspend=1
+    write /sys/class/power_supply/battery/input_suspend 1

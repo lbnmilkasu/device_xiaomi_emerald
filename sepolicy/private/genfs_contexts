@@ -284,3 +284,12 @@ genfscon sysfs /unionpower u:object_r:sysfs_union_power:s0
 genfscon sysfs /powersave u:object_r:sysfs_power_save:s0
 genfscon sysfs /bootinfo u:object_r:sysfs_bootinfo:s0
 genfscon sysfs /hwconf u:object_r:hwconf_data_file:s0
+# OS3 vendor supplies these labels during normal boot; source recovery does
+# not load that prebuilt vendor policy. Restrict additions to recovery.
+recovery_only(`
+genfscon sysfs /devices/platform/soc/soc:hq_chg_manager/power_supply u:object_r:sysfs_battery_supply:s0
+genfscon sysfs /devices/platform/soc/11f00000.i2c/i2c-7/7-0055/power_supply u:object_r:sysfs_battery_supply:s0
+genfscon sysfs /devices/platform/soc/1101a000.i2c/i2c-6/6-006a/power_supply u:object_r:sysfs_battery_supply:s0
+genfscon sysfs /devices/platform/soc/11f00000.i2c/i2c-7/7-006a/power_supply u:object_r:sysfs_battery_supply:s0
+genfscon sysfs /devices/virtual/thermal u:object_r:sysfs_thermal:s0
+')

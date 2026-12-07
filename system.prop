@@ -1,0 +1,4 @@
+# Device identity displayed by compatible ROM Settings.
+ro.product.marketname=Redmi Note 13 Pro
+ro.infinity.soc=MediaTek Helio G99-Ultra
+ro.infinity.camera=200MP + 8MP + 2MP

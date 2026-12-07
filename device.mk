@@ -11,6 +11,12 @@ PRODUCT_ENFORCE_RRO_EXCLUDED_OVERLAYS += device/xiaomi/emerald/overlays
 PRODUCT_COPY_FILES += \
     device/xiaomi/emerald/configs/disable-mi-ext-overlays:$(TARGET_COPY_OUT_SYSTEM)/etc/emerald/disable-mi-ext-overlays
 
+PRODUCT_COPY_FILES += \
+    device/xiaomi/emerald/configs/ueventd.emerald.rc:$(TARGET_COPY_OUT_SYSTEM)/etc/ueventd.emerald.rc
+
+PRODUCT_COPY_FILES += \
+    device/xiaomi/emerald/configs/enable-os3-fod-engine:$(TARGET_COPY_OUT_SYSTEM)/etc/emerald/enable-os3-fod-engine
+
 ifneq ($(filter userdebug eng,$(TARGET_BUILD_VARIANT)),)
 PRODUCT_COPY_FILES += \
     device/xiaomi/emerald/configs/emerald-adb-debug.rc:$(TARGET_COPY_OUT_SYSTEM)/etc/init/emerald-adb-debug.rc
@@ -19,6 +25,7 @@ PRODUCT_PRODUCT_PROPERTIES += ro.adb.secure=1
 PRODUCT_ADB_KEYS += $(wildcard device/xiaomi/emerald/build-local/adbkey.pub)
 endif
 PRODUCT_PACKAGES += emerald-mbrain-service emerald-mbrain-framework-manifest
+PRODUCT_PACKAGES += XiaomiParts emerald-parts-init
 PRODUCT_SYSTEM_SERVER_JARS += platform:emerald-mbrain-service
 PRODUCT_PACKAGES_DEBUG += emerald-mtk-service-probe
 

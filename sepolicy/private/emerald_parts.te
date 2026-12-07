@@ -1,0 +1,7 @@
+# SPDX-License-Identifier: Apache-2.0
+system_internal_prop(emerald_charge_limit_prop)
+
+# XiaomiParts uses the platform certificate and android.uid.system. It requests
+# charging state through init rather than writing sysfs from an app domain.
+set_prop(system_app, emerald_charge_limit_prop)
+allow init sysfs_battery_supply:file w_file_perms;

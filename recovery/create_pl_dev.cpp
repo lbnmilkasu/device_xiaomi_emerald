@@ -11,6 +11,8 @@
 #include <libdm/dm.h>
 #include <log/log.h>
 #include <stdio.h>
+#include <sys/stat.h>
+#include <android/log.h>
 #include <string.h>
 #include <unistd.h>
 
@@ -67,6 +69,14 @@ static void create_dm_device(const char* name, const char* dev, int start, int c
 }
 
 int main() {
+    // Recovery may have no logd. Keep mapping failures readable over ADB
+    // instead of returning silently with no preloader_raw by-name links.
+    FILE* report = fopen("/tmp/emerald-preloader.log", "w");
+    if (report != nullptr) {
+        fchmod(fileno(report), 0644);
+        dup2(fileno(report), STDERR_FILENO);
+        __android_log_set_logger(__android_log_stderr_logger);
+    }
     int fd, size, count, start;
     char header[COMBO_HEADER_SIZE];
 
