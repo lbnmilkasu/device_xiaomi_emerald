@@ -1,0 +1,5 @@
+cc_binary {
+    name: "emerald-dsu-map",
+    srcs: ["main.cpp"],
+    shared_libs: ["gsi_aidl_interface-cpp", "libbinder", "libutils", "liblog"],
+}

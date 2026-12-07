@@ -1,0 +1,12 @@
+diff --git a/common/private/file.te b/common/private/file.te
+--- a/common/private/file.te
++++ b/common/private/file.te
+@@ -1 +1,7 @@
+-type sdcard_posix, sdcard_type, sdcard_posix_contextmount_type, fs_type, mlstrustedobject;
++# emerald exports this type in its stock system_ext public policy ABI.
++ifdef(`emerald_stock_policy_abi', `
++typeattribute sdcard_posix sdcard_type, sdcard_posix_contextmount_type, fs_type, mlstrustedobject;
++', `
++type sdcard_posix, sdcard_type, sdcard_posix_contextmount_type, fs_type, mlstrustedobject;
++')
++

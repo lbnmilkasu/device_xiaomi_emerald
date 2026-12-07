@@ -1,0 +1,122 @@
+{
+  "native": {
+    "descriptor": "vendor.mediatek.framework.mtksf_ext.IMtkSF_ext",
+    "version": 7,
+    "hash": "9d7ef11071cddf9ef54ea4e87c81326d15414593",
+    "transactions": [
+      {
+        "id": 1,
+        "name": "setDisplayDejitterConfig",
+        "arguments": [
+          "int64",
+          "int64"
+        ],
+        "returns": "bool",
+        "symbol": "_ZN4aidl6vendor8mediatek9framework9mtksf_ext11BpMtkSF_ext24setDisplayDejitterConfigEllPb",
+        "address": 34784
+      },
+      {
+        "id": 2,
+        "name": "setDuration",
+        "arguments": [
+          "int64",
+          "int64",
+          "int64"
+        ],
+        "returns": "bool",
+        "symbol": "_ZN4aidl6vendor8mediatek9framework9mtksf_ext11BpMtkSF_ext11setDurationElllPb",
+        "address": 35168
+      },
+      {
+        "id": 3,
+        "name": "setPELT32",
+        "arguments": [
+          "int64"
+        ],
+        "returns": "bool",
+        "symbol": "_ZN4aidl6vendor8mediatek9framework9mtksf_ext11BpMtkSF_ext9setPELT32ElPb",
+        "address": 35568
+      },
+      {
+        "id": 4,
+        "name": "getDisplayFrameCount",
+        "arguments": [],
+        "returns": "int64",
+        "symbol": "_ZN4aidl6vendor8mediatek9framework9mtksf_ext11BpMtkSF_ext20getDisplayFrameCountEPl",
+        "address": 35904
+      },
+      {
+        "id": 5,
+        "name": "setLatencyHelper",
+        "arguments": [
+          "int64",
+          "int64"
+        ],
+        "returns": "bool",
+        "symbol": "_ZN4aidl6vendor8mediatek9framework9mtksf_ext11BpMtkSF_ext16setLatencyHelperEllPb",
+        "address": 36208
+      },
+      {
+        "id": 6,
+        "name": "setCpuPolicyMask",
+        "arguments": [
+          "int32",
+          "int32"
+        ],
+        "returns": "bool",
+        "symbol": "_ZN4aidl6vendor8mediatek9framework9mtksf_ext11BpMtkSF_ext16setCpuPolicyMaskEiiPb",
+        "address": 36576
+      },
+      {
+        "id": 7,
+        "name": "switchLatchUnsignalConfig",
+        "arguments": [
+          "int32"
+        ],
+        "returns": "bool",
+        "symbol": "_ZN4aidl6vendor8mediatek9framework9mtksf_ext11BpMtkSF_ext25switchLatchUnsignalConfigEiPb",
+        "address": 36944
+      },
+      {
+        "id": 8,
+        "name": "setDisplayDejitterProcessId",
+        "arguments": [
+          "int32",
+          "int32"
+        ],
+        "returns": "bool",
+        "symbol": "_ZN4aidl6vendor8mediatek9framework9mtksf_ext11BpMtkSF_ext27setDisplayDejitterProcessIdEiiPb",
+        "address": 37280
+      },
+      {
+        "id": 16777214,
+        "name": "getInterfaceHash",
+        "arguments": [],
+        "returns": "string16",
+        "symbol": "_ZN4aidl6vendor8mediatek9framework9mtksf_ext11BpMtkSF_ext16getInterfaceHashEPNSt3__112basic_stringIcNS5_11char_traitsIcEENS5_9allocatorIcEEEE",
+        "address": 38016
+      },
+      {
+        "id": 16777215,
+        "name": "getInterfaceVersion",
+        "arguments": [],
+        "returns": "int32",
+        "symbol": "_ZN4aidl6vendor8mediatek9framework9mtksf_ext11BpMtkSF_ext19getInterfaceVersionEPi",
+        "address": 37648
+      }
+    ],
+    "source_sha256": "31299a95c498577baad9baf26202a6b33bb0128140cf9dfb501772c92f10d1ce"
+  },
+  "java": {
+    "descriptor": "vendor.mediatek.hardware.mbrainj.IMBrainJava",
+    "version": 1,
+    "hash": "9e1750e79506cb9be0113cec395852f90000558d",
+    "transactions": {
+      "getData": 2,
+      "getInterfaceHash": 16777214,
+      "getInterfaceVersion": 16777215,
+      "notify": 1
+    },
+    "source_sha256": "647206b5dd608615d614d722b720612e1e8cd23aa34f1e92024ce71b20e04a92"
+  }
+}

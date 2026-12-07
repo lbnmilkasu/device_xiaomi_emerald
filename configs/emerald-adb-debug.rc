@@ -1,0 +1,15 @@
+# Installed only for userdebug/eng builds. ADB authentication stays enabled.
+on post-fs-data
+    setprop persist.sys.usb.config adb
+    setprop sys.usb.config adb
+    start adbd
+
+on boot
+    setprop persist.sys.usb.config adb
+    setprop sys.usb.config adb
+    start adbd
+
+on property:sys.boot_completed=1
+    setprop persist.sys.usb.config adb
+    setprop sys.usb.config adb
+    start adbd

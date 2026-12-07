@@ -1,0 +1,6 @@
+# SPDX-License-Identifier: Apache-2.0
+# OS3's USB controller; generic recovery USB rules provide ADB/sideload/fastboot.
+on init
+    setprop sys.usb.configfs 1
+    setprop sys.usb.controller musb-hdrc
+    setprop sys.usb.ffs.aio_compat 0

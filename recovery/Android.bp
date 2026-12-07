@@ -1,0 +1,9 @@
+// SPDX-License-Identifier: Apache-2.0
+cc_binary {
+    name: "emerald_create_pl_dev",
+    srcs: ["create_pl_dev.cpp"],
+    recovery: true,
+    init_rc: ["create_pl_dev.rc"],
+    static_libs: ["libdm", "libext2_uuid"],
+    shared_libs: ["libbase", "liblog"],
+}

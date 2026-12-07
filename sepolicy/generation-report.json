@@ -1,0 +1,56 @@
+{
+  "source_sha256": {
+    "plat.cil": "39c824e94b042866c8935ca505c7e15e41c04c3ee2a233b8ef77bb66afbe5178",
+    "system_ext.cil": "bff10770a29f62e934ab1220b3a9ccb0727acccb23c1565682a1a385691806cb",
+    "vendor.cil": "06d6cc724d79c4eefbd1e9b2ab9921103a326d3f26d2686023c0dba42aac1d81",
+    "mapping.cil": "998a17272155587dd8e02aee72dcd95e191dae897368f2b48251f5f9638b654f",
+    "plat-mapping.cil": "4a8e7712c941ee0fff52a13bf2187284d93a7966cec979f2d324f7ed841ceb3e",
+    "vendor-public.cil": "cdd3b4604462543e77b5f3f47e66348f6073af6e60d2be767969d3e016a3729d"
+  },
+  "aosp_frozen_api": "202504",
+  "aosp_frozen_source_tree_sha256": "e95598627601bff8c2f9b20a060a32d57dd913d390337d9c12b9d95c586310a4",
+  "public_types": 280,
+  "private_types": 358,
+  "named_attributes": 171,
+  "named_attribute_memberships": 1988,
+  "omitted_stock_exception_memberships": [
+    {
+      "type": "storageproxyd_system",
+      "attribute": "unconstrained_vsock_violators"
+    }
+  ],
+  "stock_mapping_aliases": 268,
+  "missing_mapping_targets": [],
+  "context_records": {
+    "file_contexts": 220,
+    "property_contexts": 268,
+    "service_contexts": 161,
+    "hwservice_contexts": 0
+  },
+  "genfs_records": 286,
+  "expected_attribute_less_anon_inode_types": [
+    "apmsrv_app_userfaultfd",
+    "backup_userfaultfd",
+    "cameramind_app_userfaultfd",
+    "em_app_userfaultfd",
+    "emsensor_app_userfaultfd",
+    "facemiui_userfaultfd",
+    "joyose_app_userfaultfd",
+    "mqsas_userfaultfd",
+    "mslg_app_userfaultfd",
+    "rsu_app_userfaultfd",
+    "teed_app_userfaultfd",
+    "teeregistryd_app_userfaultfd",
+    "theme_userfaultfd",
+    "updater_userfaultfd",
+    "wae_app_userfaultfd"
+  ],
+  "unclassified_types": [],
+  "memberships_requiring_aosp_source_review": [],
+  "aosp_source_type_collisions": [],
+  "imported_allow_rules": 0,
+  "aosp_source_attribute_collisions": [],
+  "policy_compile": "NOT RUN",
+  "neverallow_validation": "NOT RUN",
+  "runtime_access_validation": "NOT RUN"
+}

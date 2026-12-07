@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SPDX-License-Identifier: Apache-2.0 -->
+<resources>
+    <!-- Emerald geometry retained from the 5.10 device overlay. -->
+    <dimen name="rounded_corner_radius_top">70px</dimen>
+    <dimen name="rounded_corner_radius_bottom">70px</dimen>
+    <dimen name="status_bar_height_default">104px</dimen>
+    <dimen name="status_bar_height_portrait">104px</dimen>
+</resources>

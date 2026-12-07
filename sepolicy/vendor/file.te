@@ -1,0 +1,5 @@
+# OS3 vendor.cil declares this type and labels /devices/virtual/thermal and
+# /devices/class/thermal with it. Axion's MediaTek diagnostics policy references
+# the same symbol when compiling source vendor policy. The stock vendor image
+# and its genfs labels remain the runtime source; no additional access is added.
+type sysfs_therm, fs_type, sysfs_type;

@@ -1,0 +1,10 @@
+# SPDX-License-Identifier: Apache-2.0
+on post-fs
+    start emerald.preloader-map
+
+service emerald.preloader-map /system/bin/emerald_create_pl_dev
+    user root
+    group root
+    seclabel u:r:recovery:s0
+    disabled
+    oneshot

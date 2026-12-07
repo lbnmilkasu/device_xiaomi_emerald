@@ -1,0 +1,7 @@
+# OS3 system_ext CIL grants SurfaceFlinger ownership of this Binder endpoint.
+# The actual stock vendor CIL already grants system_server add/find for the
+# vendor-owned mtk_mbrainj_service type; do not redeclare that vendor type here.
+typeattribute surfaceflinger hal_mtk_sf;
+typeattribute surfaceflinger hal_mtk_sf_server;
+hal_attribute_service(hal_mtk_sf, mtk_hal_sf_service)
+binder_call(hal_mtk_sf_client, hal_mtk_sf_server)

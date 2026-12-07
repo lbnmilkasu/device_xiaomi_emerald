@@ -1,0 +1,61 @@
+{
+  "patch_sha256": "f22b1409ff8d90334aeeeb94db9f70fa07c385cadd7fbf03913b049598a67731",
+  "reference": "https://android.googlesource.com/platform/frameworks/native/+/refs/heads/android16-qpr2-release/services/surfaceflinger/",
+  "files": [
+    {
+      "path": "services/surfaceflinger/Android.bp",
+      "reference_sha256": "7ae0bbbbde867ac84d7284c090a1e891a518f07c9c6ea7355e6ed2e2c83b99e2",
+      "patched_sha256": "19328d82a275e21118a0971aef110953e1cfc6881768c0179459f172ccc7fb7b"
+    },
+    {
+      "path": "services/surfaceflinger/Emerald/MtkSfExt.cpp",
+      "reference_sha256": null,
+      "patched_sha256": "e0cc643a785ae8f523b2d7c6233a94a008f0aceddadc811034fc10cbc08b9cd0"
+    },
+    {
+      "path": "services/surfaceflinger/Emerald/MtkSfExt.h",
+      "reference_sha256": null,
+      "patched_sha256": "985581a2e48b8ec017991c20ca0387f3656399d9b55eccf87aeaf89bd916da53"
+    },
+    {
+      "path": "services/surfaceflinger/Emerald/MtkSfExtTest.cpp",
+      "reference_sha256": null,
+      "patched_sha256": "a951c9d6f53980db4911563fbb524cfb95072be19b4c946462607766ffd8a3a9"
+    },
+    {
+      "path": "services/surfaceflinger/Emerald/mtksf_ext.xml",
+      "reference_sha256": null,
+      "patched_sha256": "d684f1fa92de958d06c26aba7563658c3f273831908882f6a4cce0cecac2d069"
+    },
+    {
+      "path": "services/surfaceflinger/Scheduler/Scheduler.cpp",
+      "reference_sha256": "8a466cddee7bc241a774dba4bbf5405e267f019260d077cb29069bc013681dfa",
+      "patched_sha256": "eeba1dc2839fc9ff396ecf7b82cae07cff8e67ac54f8656c187be207f5cf3f43"
+    },
+    {
+      "path": "services/surfaceflinger/Scheduler/Scheduler.h",
+      "reference_sha256": "26ff9ae2d4b02e3e8123ecb0ee08e418bc044b1249f92057282b96bcd9ce51b3",
+      "patched_sha256": "8988c4458525bb7f668ada94eda7f47d5358e6a08ed587e4227ca02f90aeb725"
+    },
+    {
+      "path": "services/surfaceflinger/Scheduler/VsyncConfiguration.cpp",
+      "reference_sha256": "51167e21b23599d4df9aed429be738c47ed7d26a492dea6a3d5b53255a04e70d",
+      "patched_sha256": "c63f0e5d3c945c4ccf52617f21de6be6eb318acbfddd52d971533e14144f0d2a"
+    },
+    {
+      "path": "services/surfaceflinger/SurfaceFlinger.cpp",
+      "reference_sha256": "26df674e28207d5a1d768d0b65e0f5ffd168ae99ad6a28c00471da5186ac91ce",
+      "patched_sha256": "a10684d7944ecc8a39968f1f8dc87cc11246c6261e4ab3c2b3b9a7b73d92ac0f"
+    },
+    {
+      "path": "services/surfaceflinger/SurfaceFlinger.h",
+      "reference_sha256": "16b0d6a875f5a8a998494b5fa937d32a557427ae16d2c3fd5ea38597175884f8",
+      "patched_sha256": "df609583f79af626ed6386cd8507ac0c12238eea46c5e7e9f1f4d69628aaee0f"
+    },
+    {
+      "path": "services/surfaceflinger/main_surfaceflinger.cpp",
+      "reference_sha256": "1357d89dff014ca970d852fe55f66030138b78e9e36616ca0e6ec4c92f7a6552",
+      "patched_sha256": "4a40a74e5fd55390a1611405ce1bda99f93f39eb7252e8afd61db6b73b120d13"
+    }
+  ]
+}

@@ -1,0 +1,2997 @@
+[
+  {
+    "path": "device/xiaomi/emerald-kernel/boot.img",
+    "size": 67108864,
+    "sha256": "bc8a0bb57c5f8c57b8504a0ecd50f953a94e61749ac8d7c0d6e68e84ce1f466c"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/dtb.img",
+    "size": 201662,
+    "sha256": "6a69be1ee1298319a73fd622727c1a053de1ab9d2ac20e01d63c943bc7a6f437"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/dtbo.img",
+    "size": 8388608,
+    "sha256": "6f7618dca279190c12b9ae420a3c205706f4941fe79edda44b9b0764cf9297f3"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/Image",
+    "size": 39954944,
+    "sha256": "0e7049221a75e9801d62a98cd6e4b2f7ce57304aae7e6e5e9957658fa67f09d0"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/Image.lz4",
+    "size": 18833091,
+    "sha256": "e4121682a5dc9e637710642eb4daaea57697f3b501a959715c4cc323f3e15e35"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_ramdisk/8250_mtk.ko",
+    "size": 133984,
+    "sha256": "3e4504e16b43af6ca4f50f2c1c6200a66dac81a9b206b0d19b702289c8691d2a"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_ramdisk/aee_aed.ko",
+    "size": 161824,
+    "sha256": "a976279fe3266289cfa9077a20cd8b8fe2e5394415392a93fedd4ba13f8a913d"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_ramdisk/aee_hangdet.ko",
+    "size": 102888,
+    "sha256": "917d8ed4e288967a7da4a5be52428f381ea7f63776140fab341bef42db73a926"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_ramdisk/aee_rs.ko",
+    "size": 15072,
+    "sha256": "e6e6d089c5266b6f24b1a43343b3ca5ebaf49e0e00d191a90b008b8df4c68406"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_ramdisk/arm_dsu_pmu.ko",
+    "size": 33768,
+    "sha256": "37b8e1cd375f756d640fe7f59be5f4d6d0fcc7a3e7567ee0f2122f78f13f1c55"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_ramdisk/blocktag.ko",
+    "size": 206328,
+    "sha256": "6479ee32656f6996ae0f7ae561ea2206404b998f54d2e748db2dff70ffe540c7"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_ramdisk/bootprof.ko",
+    "size": 39720,
+    "sha256": "f1c8919bed6346069735cd787eb1e85d545eb5a346885677ea0d9ac6db6cc75e"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_ramdisk/bq28z610.ko",
+    "size": 98240,
+    "sha256": "f5bf26c1beec89ac332d15f89b6eb5c35f7b3733b3d808b8ac89b0d833bd9dae"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_ramdisk/cache-parity.ko",
+    "size": 45472,
+    "sha256": "78dbd75ad4a4ac495025498a6be29b2985fc3f4b17686d2ff45a566cc9b78899"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_ramdisk/clk-bringup.ko",
+    "size": 16744,
+    "sha256": "98eee36c4f38aa95382cc2d49ac2fc5ce890f3e502b7cb273a96581157176fc1"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_ramdisk/clk-chk-mt6789.ko",
+    "size": 33328,
+    "sha256": "43f898a70c697abbb1e28bf1ae5697a2953be73487cb2fb97ec49397b887c6b9"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_ramdisk/clk-common.ko",
+    "size": 218448,
+    "sha256": "3472091d13f2aa09369916fb8b6185896abecbd0388739a92d8cd659b4daf856"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_ramdisk/clk-dbg-mt6789.ko",
+    "size": 26040,
+    "sha256": "83c0061b60f248d17a1c6e9ff4660ac181c70ebfa8b6611a5b42f9f8fa464a1b"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_ramdisk/clk-fmeter-mt6789.ko",
+    "size": 38336,
+    "sha256": "ad593c8ace4ed536c5ffd2f21f7a27d338526dd7e40a25d542f4d8fe66bf4def"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_ramdisk/clk-mt6789-audiosys.ko",
+    "size": 18312,
+    "sha256": "af71d4f7b7a389b286f6126d262013f7915f9d9ba6b9969b24d593244c2d26cd"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_ramdisk/clk-mt6789-bus.ko",
+    "size": 26368,
+    "sha256": "ca37e88101fa8d63a79edddaa451d27dd9fd301974b5dd7c35664f862686cac0"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_ramdisk/clk-mt6789-cam.ko",
+    "size": 18264,
+    "sha256": "8c25be9737475903e78c2fdb4cace4fb04839ed435af076e6158edc3ba4d69a1"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_ramdisk/clk-mt6789-disp_dsc.ko",
+    "size": 14456,
+    "sha256": "4800a7ae9befa9e41701d9405b2180406cdb0d94f8830c479de9d57e27514826"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_ramdisk/clk-mt6789-i2c.ko",
+    "size": 16168,
+    "sha256": "b93002a8a1ef14ae83e293dddbd10a34294e7fd1b83de1aeb6e90e4e0d068eb2"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_ramdisk/clk-mt6789-img.ko",
+    "size": 16848,
+    "sha256": "696264f58dd17da02cbfa3fc061130403ab52bf5325010119606b085ef4ede7b"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_ramdisk/clk-mt6789-impen.ko",
+    "size": 15032,
+    "sha256": "ee03ce159b6c3fd17a937718793d386cbe69817f4dd573861c232d7a358feb49"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_ramdisk/clk-mt6789-mfgcfg.ko",
+    "size": 14432,
+    "sha256": "b5a28c09dcb6d31bc9ef9b5e8779de82487361695961f62b6750cac3405ab304"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_ramdisk/clk-mt6789-mmsys.ko",
+    "size": 22136,
+    "sha256": "ffbc7bb60f9633e07faeff8e5109d93cda64f9eb0602ae5a14436e683c9299bf"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_ramdisk/clk-mt6789-vcodec.ko",
+    "size": 17264,
+    "sha256": "b7b59a601105ae78d6c232a2699294b5e4f76424ed77723ade57b2742d76ea6d"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_ramdisk/clk-mt6789.ko",
+    "size": 60160,
+    "sha256": "c94830e32f82d57d8c506709acb6ac1774e5e2cce00af6af5fea1dfd56b97f3b"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_ramdisk/clkbuf.ko",
+    "size": 210064,
+    "sha256": "6b979925cf963a2f67165fa8038091245d79c9a50c32775e60e924abac71185b"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_ramdisk/cmdq-platform-mt6789.ko",
+    "size": 14208,
+    "sha256": "c819ee84759ebf2e4e09b18170f836c5907e6eb201dae99851aa2e56352345be"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_ramdisk/cmdq_helper_inf.ko",
+    "size": 19520,
+    "sha256": "854601e1d9c15a00bba51a0baa18a9195350d194b82b1057f1057b2dc5a12be4"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_ramdisk/cqhci.ko",
+    "size": 46560,
+    "sha256": "7bfb8810915952b89f04c7af9877d6fac0b5ba2fcb694996e1364b987c283e7a"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_ramdisk/dbgtop-drm.ko",
+    "size": 21256,
+    "sha256": "8626dd87b6d77892c6f779b2517d344091c0016f8f5d4ae411f283ee878d5ee0"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_ramdisk/device-apc-common.ko",
+    "size": 89008,
+    "sha256": "1df7d085682c8335da79053b3588e644acfa9d5ac2f0c46341998e23d5137817"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_ramdisk/device-apc-mt6789.ko",
+    "size": 78528,
+    "sha256": "4d0ea04585b9c8d3a2984c94e16bcb5adbb9823a55da95012fb42d07ff9fbee2"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_ramdisk/drm_display_helper.ko",
+    "size": 319184,
+    "sha256": "0075157712d3bb1c6ef082335c4d38f26445f8729f0be35910105ef7573a915f"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_ramdisk/drm_dma_helper.ko",
+    "size": 35208,
+    "sha256": "42d8bfb55323a380e769fd20f9a321a2b412e5d85f596f564dbe2147cb6c6fa0"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_ramdisk/emi-mpu.ko",
+    "size": 45784,
+    "sha256": "c0006031303e018bc8724642df71460b8418f7a6a4ed6af64c4edfc09d58dced"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_ramdisk/emi.ko",
+    "size": 52040,
+    "sha256": "e4daf149a4d1066213ca58914ecfad6305c462574862aa83b89d98176e64e6f6"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_ramdisk/extcon-mtk-usb.ko",
+    "size": 40712,
+    "sha256": "763878a9af6d3400807c3b166f82db290ca477c9aee2351707af56e3e633f649"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_ramdisk/extdev_io_class.ko",
+    "size": 31520,
+    "sha256": "af89f983bb01312d68f099a4bf15874d053bea866f9ec140f3be1388830f28fa"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_ramdisk/ffa_v11.ko",
+    "size": 72896,
+    "sha256": "1b1ab91307b82dea1d7da894d9f464f4cc7614a609c52184efd15d998950dd50"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_ramdisk/fshaptic_o.ko",
+    "size": 292032,
+    "sha256": "4414de554cfa4470d228a66d247171fb17ff83813c1d118f4bd98ceaef950643"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_ramdisk/haptic.ko",
+    "size": 300312,
+    "sha256": "cdc49f69ccba00db4b2bda2b6942d566f2feb0786fb50daec08e3114f73da846"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_ramdisk/hq_adapter_class.ko",
+    "size": 26456,
+    "sha256": "bb09996c18ea6327d514ba4dde64946dc198b26b63feaa176c3f3558f04f15c9"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_ramdisk/hq_charger_class.ko",
+    "size": 41992,
+    "sha256": "e6cfc4cac8b7eb3d0ca5895e3cd36963c113373260a0eaf1a3dda314379f5446"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_ramdisk/hq_cp_class.ko",
+    "size": 25104,
+    "sha256": "f5185490d500abefbeecbbe9180ca10a64233c530837e43a57271b5f6dc58c4c"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_ramdisk/hq_cp_policy.ko",
+    "size": 46080,
+    "sha256": "38c771372d5a9126d0b12ba97c886504e6289e3c0ddf9b44cfafd9f809776d42"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_ramdisk/hq_fg_class.ko",
+    "size": 20896,
+    "sha256": "baeaac8aa2f177ad347ea8089ffe642a9568729abda6ea8f44978b9403aa5190"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_ramdisk/hq_led_class.ko",
+    "size": 21064,
+    "sha256": "2fae7769ad65645304dfe58cc0565d4f407d9ff37fdeaf5bf1b52cca64628afd"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_ramdisk/hq_notify.ko",
+    "size": 19608,
+    "sha256": "6ea9bc71b57fe5e855aaa119c7c2e90eb9223ee067af594ba67c089f880f77aa"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_ramdisk/hq_pd_adapter.ko",
+    "size": 23912,
+    "sha256": "ce1c52a840b7cda60ceeba57f5283a892b0803c3a1741f1d789eec32fec6babf"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_ramdisk/hq_qc_policy.ko",
+    "size": 33672,
+    "sha256": "1773f715521636e4a92d2adde7b4ae5d1bb2652824cf15bfc680014842737c5a"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_ramdisk/hq_voter.ko",
+    "size": 37440,
+    "sha256": "336da5c8f36c8ab379b0bdf41707d913713beaa102496db5ac71fbb4b64fdbb5"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_ramdisk/hqsys_misc.ko",
+    "size": 14856,
+    "sha256": "37efb3d152c697db53c76f915f8f0bc5ee3429224cde56a69e90a5fe71a74aab"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_ramdisk/hqsys_pcba.ko",
+    "size": 20176,
+    "sha256": "bf648af0e2f24dfcae8bbe9fabf01b902dbd4b0b558650b2392b912c6b4cd3f6"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_ramdisk/hqsysfs.ko",
+    "size": 27232,
+    "sha256": "233042069dbd817205573796cff0d57058d290a6af6b24b8992a2083258a2f5c"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_ramdisk/i2c-mt65xx.ko",
+    "size": 80712,
+    "sha256": "254c5ca47679b4dd7e205514fce118dfd45b51c46ed7ac528465129cd4bfa048"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_ramdisk/industrialio-triggered-buffer.ko",
+    "size": 15232,
+    "sha256": "878a896d6d764b6ac1381b701deb7450bbcd6e9cadf8a15aee014fd01c8746e2"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_ramdisk/iommu_debug.ko",
+    "size": 495512,
+    "sha256": "d81543e0de40dc4b0232207e3824266cf592b96d47765cb1389ad1224e324c0c"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_ramdisk/iommu_secure.ko",
+    "size": 44640,
+    "sha256": "85f754c096b4770cfc04fc7965a38e36e906d052dbfdcbf3357e26bc2405eadd"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_ramdisk/irq-dbg.ko",
+    "size": 20712,
+    "sha256": "29bc4da73eb1a0613e9f5f442e212dc1f261e87c2f2909c78088d23477fca8df"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_ramdisk/kfifo_buf.ko",
+    "size": 22632,
+    "sha256": "5e375ebdaca4c01b41ac82866f94e32b68b5f4e486cc32ffbe94119256a0ce5d"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_ramdisk/leds-mtk-disp.ko",
+    "size": 20880,
+    "sha256": "e6164be37185ad81dd97451a7cae1f602517118ad37b1c00703ddc61d61e4788"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_ramdisk/leds-mtk-pwm.ko",
+    "size": 18400,
+    "sha256": "103ee93b238c104ac6f498fc09f4eb72600291c4e40d89ff986bb3e9b7d07749"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_ramdisk/leds-mtk.ko",
+    "size": 43792,
+    "sha256": "2d16b51218bd8591d2add294ee869593a06805390e3754d3a8e8b9a2546e9817"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_ramdisk/log_store.ko",
+    "size": 40928,
+    "sha256": "c16dfef86dbbab0c3a17e7b00e086e96c545f3c57109bb0763c100a528b4bfae"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_ramdisk/main_chg.ko",
+    "size": 160568,
+    "sha256": "82de0fc1ab92a58fdea3e6de5e74a7eaffb8a63d2e05cd002d460d8ed19cdf8a"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_ramdisk/mcDrvModule.ko",
+    "size": 330392,
+    "sha256": "e2e7610c0996f25b2973dc697c0dbf341ebd16c5b381be49d25f1207221299af"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_ramdisk/mediatek-cpufreq-hw.ko",
+    "size": 46624,
+    "sha256": "ccb3c570af17a078644140904283134d1bfe6f553e5f758ea6aa5f743c873087"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_ramdisk/mediatek_drm_v1.ko",
+    "size": 7099208,
+    "sha256": "6e062a61b1e9a4cba070291c3c718005999f5864cb8532d723074a6300f71953"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_ramdisk/metis.ko",
+    "size": 497952,
+    "sha256": "2f2865861a315c8840289f56fc06b4520a031384d6551dd2b3c1bce778ae085e"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_ramdisk/mi_memory.ko",
+    "size": 74344,
+    "sha256": "be107d961bf60c506b26d46f2672d39f346735c81baf5f4676d2f596d1fb4ddb"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_ramdisk/mi_schedule.ko",
+    "size": 72568,
+    "sha256": "14e221b56694975fd0e4dba4eebc2a523239929a982d6f6bfb80a7cd1daa3abd"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_ramdisk/miev.ko",
+    "size": 38864,
+    "sha256": "48b537d578e5747a02589414ef618713613572deb5034242401ead5ed7bd8862"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_ramdisk/mitee.ko",
+    "size": 146320,
+    "sha256": "67bdda874a31deb748875ba35522bc7d37c5230119e256749f2eaf7398aa2b95"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_ramdisk/mkp.ko",
+    "size": 89808,
+    "sha256": "badb66c083aa97c5e2d8012ef743e8c8da499c098b05fcdc26ba0c93600b4b72"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_ramdisk/mm-monitor-platform-mt6789.ko",
+    "size": 15272,
+    "sha256": "76240c27bd4104db78f0c47e0786d14dd37428f88b5ff1347a842175bdb12c98"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_ramdisk/mmprofile.ko",
+    "size": 95160,
+    "sha256": "7bccf2900096cc9d11b92a0f10c2091f39f0ca18651c179aa0dedbcb160b6719"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_ramdisk/mmqos-common.ko",
+    "size": 306624,
+    "sha256": "f3d60338194e6106f4a05d2d67d692dedb5253ea7a99a4a708683eae0a960462"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_ramdisk/mmqos-mt6789.ko",
+    "size": 24640,
+    "sha256": "a9b410e33b7a551c14d01412e49a871ccfc3db6a51246006eb38b5d381ff7ed8"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_ramdisk/mmqos_wrapper.ko",
+    "size": 34880,
+    "sha256": "8410371fde22fb1dd519b90b9f1e1053eecaeebc61550dbb1211dde3631f09a5"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_ramdisk/modules.alias",
+    "size": 101058,
+    "sha256": "bf4a2b58e119bc6bf2253402efe481692aebdeb4cdbcd00b72c4b93a016baba0"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_ramdisk/modules.dep",
+    "size": 20153,
+    "sha256": "e21555c75573eb4f2f4cc14d1b59337f2df8bdf87abf80608d8306eaf7495978"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_ramdisk/modules.load",
+    "size": 3184,
+    "sha256": "09bff31bbe93cbe039f972ae0c86a94dead553d6977afd1dc79694bed838da46"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_ramdisk/modules.load.recovery",
+    "size": 3241,
+    "sha256": "510ec3971a02fb4e2a037f996187a4a09b0e759d78d045ea9c45b04e12224f08"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_ramdisk/modules.softdep",
+    "size": 347,
+    "sha256": "71fdb42544f98c9385844ff763fcb62a31c22cf62b3bbc52eee344dfb30d5c64"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_ramdisk/monitor_hang.ko",
+    "size": 78336,
+    "sha256": "496c5b90c353d2b29b62df73f7d576850a7e7d9ba34db1327548a1752f20cdef"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_ramdisk/mrdump.ko",
+    "size": 144736,
+    "sha256": "5f7cae13e4e742c91f7e98d5b6e9015f7d1d46743cec5c7d61213eb0f1e2509d"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_ramdisk/mt6358-regulator.ko",
+    "size": 56520,
+    "sha256": "732a1ae12909018186b6160b9fcfe711469a31bdb2037f7140931c1a2ab36745"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_ramdisk/mt6358_battery.ko",
+    "size": 641464,
+    "sha256": "a5d57ad3cb8c26af9044f0f78b6042ee90d957be468ba3cba0ea2edb308ae8b1"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_ramdisk/mt635x-auxadc.ko",
+    "size": 50984,
+    "sha256": "090797a161c74387b985a98f0d674ef28de255270ec816d3ab0259eec5ed0649"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_ramdisk/mt6375-adc.ko",
+    "size": 24592,
+    "sha256": "4db8901d97bf549e00650ea44d6a9a5e5a96ba54c768e0bf808bcfa00f433cb5"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_ramdisk/mt6375-auxadc.ko",
+    "size": 54712,
+    "sha256": "c6e428578fff8dec7049dc599979deb4cfc1ee5cd1f3d4ac50f245c0ad213149"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_ramdisk/mt6375.ko",
+    "size": 27720,
+    "sha256": "72fdc6fcd58a7ade5d607eea1c6f25d11dc5a2808d783711d0d664eafb28633d"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_ramdisk/mt6397.ko",
+    "size": 75120,
+    "sha256": "17e58c6b6509aa3afb413addf3a6b412b39bea00e11a76a89ba2613812466f7c"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_ramdisk/mt63xx-debug.ko",
+    "size": 17784,
+    "sha256": "872cdf131af947f255ff97923a91c35f3cff4b507000e0894bf9b82bb4a8301b"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_ramdisk/mt6577_auxadc.ko",
+    "size": 33536,
+    "sha256": "a15742aeaf5cafff2318650584099a9d2e0f3b64db6fa04e6742dfd021df236a"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_ramdisk/mt6789_dcm.ko",
+    "size": 36464,
+    "sha256": "c13724da210d3ba39842c89211bd585c4f5391de09f9288a4e7bb014c075c476"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_ramdisk/mtk-afe-external.ko",
+    "size": 22696,
+    "sha256": "dd17a496ef9bb88fefe087061e7d01df6b205f3aad77d5ccdd09174fb9638345"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_ramdisk/mtk-cmdq-drv-ext.ko",
+    "size": 492048,
+    "sha256": "c4a036795856226db5862b3d9b2c0cd498e8f76b2d6d13dc76a5048d3f11c1b2"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_ramdisk/mtk-dvfsrc-devfreq.ko",
+    "size": 16984,
+    "sha256": "d3777e7d76836f01b1865ec9b1c5e36b121a40b7d82a9922f0a4121647f5a02e"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_ramdisk/mtk-dvfsrc-helper.ko",
+    "size": 183120,
+    "sha256": "6bb46d2c5e7a6d6d49679b5fd53064dcc785f651f33e12159b4dba9aec691b12"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_ramdisk/mtk-dvfsrc-regulator.ko",
+    "size": 43080,
+    "sha256": "1bf20df29ffd277d8e2e0b7796565b13cf7cbbed5c4174c9a11e86b7925837f2"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_ramdisk/mtk-dvfsrc.ko",
+    "size": 100840,
+    "sha256": "5a2c21bf482c60a07c197974ee0f744c56dec61817b4e71dbba1f82cbc9c33fb"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_ramdisk/mtk-emi.ko",
+    "size": 33136,
+    "sha256": "7aba5b4cd8ecc27849dc3970a20b39d7585ce546fdf009d60cb42578759a278d"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_ramdisk/mtk-icc-core.ko",
+    "size": 58272,
+    "sha256": "d49d40546ed9e00c2268bf5885bb75ca533f289e9d6292a05ceeeb49c3ed1ca3"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_ramdisk/mtk-kpd.ko",
+    "size": 26088,
+    "sha256": "92c754f8bdc291f94b3e4a70cbd64aad3018841382de6b05eeb1a3f21a26b852"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_ramdisk/mtk-mbox-mailbox.ko",
+    "size": 21792,
+    "sha256": "b9c79b49485bff93fbbb78740c5ff1f8cbb4c05ee77c68916d8ffb99a9451989"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_ramdisk/mtk-mbox.ko",
+    "size": 62088,
+    "sha256": "f2614a0fed8f728311bcb321a8938fa1299b3823b7b3f8375ce4fa7a504c2ab0"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_ramdisk/mtk-mm-monitor-controller.ko",
+    "size": 149040,
+    "sha256": "bd2fbea07ea3195941586bb85822f3de051e29c623535a535e731639063c4925"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_ramdisk/mtk-mmc-dbg.ko",
+    "size": 60328,
+    "sha256": "c612b2ae946d0c2b7f745f77c05469f3e0e261aedfc00eb0f7e4d0bcbc95d226"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_ramdisk/mtk-mmc.ko",
+    "size": 121528,
+    "sha256": "6e8af7c2ef5cd2fc43acd3c976caecbad727438f99aeddfae570e0f73a42c961"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_ramdisk/mtk-mmdebug-vcp-stub.ko",
+    "size": 12368,
+    "sha256": "f9af82c9941efb3aed4c6f452f369b6a9f5021643c75688029937dd412819cd1"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_ramdisk/mtk-mmdvfs-debug.ko",
+    "size": 20040,
+    "sha256": "baca85a98d13ac37a6063ffb4dc88da57e2c5f68e597eb06963f3bd9bc26f8ed"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_ramdisk/mtk-mmdvfs-ftrace.ko",
+    "size": 36304,
+    "sha256": "e1a80640f7b1233b3d647bf9326e81313e6cefd9fcbac379d8c577c1d269fc0f"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_ramdisk/mtk-mmdvfs.ko",
+    "size": 57032,
+    "sha256": "f65701cf9da885fc47732e3357d64b2a7eb38c7e7f91b0821b952d5cfbfb0ca1"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_ramdisk/mtk-mml.ko",
+    "size": 2288200,
+    "sha256": "902f3c448b097e17357f0fc612d142b4dfdb64c7ee93b3111e484a4e79a7568a"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_ramdisk/mtk-pmic-keys.ko",
+    "size": 32576,
+    "sha256": "96eb3a80903b3d7d5de556ec5cfe170cb7d100235f628e9e06e2a3a490a2af24"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_ramdisk/mtk-pmic-wrap.ko",
+    "size": 140128,
+    "sha256": "0fe859425750ea62492e437e604b852b06de3a2c7857b0df8ce9d2bd41cedc46"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_ramdisk/mtk-scpsys-bringup.ko",
+    "size": 15776,
+    "sha256": "037352eccee24aab0e7df3878479456afaa0ee4ed66fc0646d79a7ed3b773aab"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_ramdisk/mtk-scpsys-mt6789.ko",
+    "size": 26296,
+    "sha256": "60a451ea5905551fdd4e5e931e54b74bed59a814cb9b1b6c166340ca3357fec4"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_ramdisk/mtk-scpsys.ko",
+    "size": 131560,
+    "sha256": "76ebf3269e381a90f65212f680cde6359f8da5e75390f30ea2ade59974fb1b15"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_ramdisk/mtk-smi-dbg.ko",
+    "size": 109528,
+    "sha256": "a40cca3eae4494ab03d158d8938669ad03dddcb538d39847f36ce177e91f7952"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_ramdisk/mtk-smi.ko",
+    "size": 392512,
+    "sha256": "2c9dcc6cfdf7b2ce462ca84a8db052e3e0f8f1a28e8b21737fb899beff744519"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_ramdisk/mtk-socinfo.ko",
+    "size": 14712,
+    "sha256": "5afeb9b595279ef01af392b7bb1bec5538172c83fddc38604bdb325f5ed697be"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_ramdisk/mtk-swpm-perf-arm-pmu-legacy.ko",
+    "size": 23008,
+    "sha256": "7f031dce93cadf10af004b38da4daf21d78cc11ed465d3fb87aecec8e59aceac"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_ramdisk/mtk-uart-apdma.ko",
+    "size": 77768,
+    "sha256": "cbe6e3966638741ba53d0ffee677a270b0646de93fc2182499384350c23fcdf3"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_ramdisk/mtk_battery_manager.ko",
+    "size": 76600,
+    "sha256": "bb12b3a8a9e9af534b30960a964ab6440b9f965a194994ecd3e4afd59cdc0c38"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_ramdisk/mtk_chg_type_det.ko",
+    "size": 24760,
+    "sha256": "5ab6bfb8644c41c346a3c7f2ccd1b8efb7011b1e24cf00219c30b2ae9fadb473"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_ramdisk/mtk_dcm.ko",
+    "size": 26920,
+    "sha256": "99d32c3812b82088df47d3bb63a94e5354ac0477760b3fa844407c0179d90328"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_ramdisk/mtk_disp_notify.ko",
+    "size": 18040,
+    "sha256": "18b266fd8b136b686bf6f66c8bf23f12cafccaba5ad7a529c0f428f81cd352a9"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_ramdisk/mtk_dramc.ko",
+    "size": 40544,
+    "sha256": "14f322831c90dbef13c43410f4589f5a61c17cf099da74a1510cc9cf12462a40"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_ramdisk/mtk_iommu.ko",
+    "size": 131040,
+    "sha256": "3fbf380321e843725b686ed223ff71993ba9a4d31f78b1bd5a525cf5778af684"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_ramdisk/mtk_iommu_util.ko",
+    "size": 13472,
+    "sha256": "4fe5aade23a0ab2dfe9de27154ccd4c98318e7b7038004afc033903c28c74df9"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_ramdisk/mtk_panel_ext.ko",
+    "size": 19200,
+    "sha256": "6620606aa9f2016e5ddd7228cf7a851b6ea8953eace025ea94a3f9435ee5510b"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_ramdisk/mtk_printk_ctrl.ko",
+    "size": 24552,
+    "sha256": "44f63398414877bae7b6da244015d7ec892c7d8fce531d9211a3a3fee3ae6a90"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_ramdisk/mtk_rpmsg_mbox.ko",
+    "size": 20328,
+    "sha256": "620ac1978f78616411e3dba872f4f3b41b7c8dda2e6cb9676ede68620cfeffca"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_ramdisk/mtk_slbc.ko",
+    "size": 37888,
+    "sha256": "6cb301f33b7b772dcc5099d427569691060d235840374c67afbb2754824854e3"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_ramdisk/mtk_sync.ko",
+    "size": 25072,
+    "sha256": "ca73a8ecfdfb870f3b3091916686c4f01afac2d4866a218dd1b07b341c860773"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_ramdisk/mtk_tinysys_ipi.ko",
+    "size": 33384,
+    "sha256": "36c3c54a003adf03d7af8d3751d68f85342d793ce97c3fc3c0a62294f47c5ad3"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_ramdisk/mtk_wdt.ko",
+    "size": 26016,
+    "sha256": "6485c1a934ec275d08ec36f3382de59c02ae48b6a80090ecd91b5fc9e0660c8f"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_ramdisk/musb_hdrc.ko",
+    "size": 697056,
+    "sha256": "6d50f3a159951dbdbee4f631a8857a407afb7796dad3daea8ca280d081c67562"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_ramdisk/musb_main.ko",
+    "size": 15224,
+    "sha256": "66f7b4a21bcf45b4e66c4fad82a96e342d70709645f95574eafb48882683d006"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_ramdisk/nu2115.ko",
+    "size": 70128,
+    "sha256": "7e58e4458c8a6faf1c17ac506e95d62d99e49015170670fb9297e744b2a1cf84"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_ramdisk/nvmem-mt635x-efuse.ko",
+    "size": 26552,
+    "sha256": "97f61c654dddeb7ed91ef3cd6bacf52a95702a718b9f7794bfd5b6ceee346448"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_ramdisk/nvmem_mtk-devinfo.ko",
+    "size": 16280,
+    "sha256": "5d94e7c2cc78f4494450fd77c7d56710295e324da271a109b93c5acce88e0c4c"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_ramdisk/panel-alpha-jdi-nt36672e-cphy-vdo.ko",
+    "size": 349296,
+    "sha256": "c648503f0868c26c8d14f4c8779a3ab01331302030f33cccfdca9349ac88f4f2"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_ramdisk/panel-alpha-jdi-nt36672e-vdo-120hz-hfp.ko",
+    "size": 631608,
+    "sha256": "0d2fdf02891f2494cb734a0d5628bf32dc767f46e6cb4401b3ebd773d5938d86"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_ramdisk/panel-n6-41-02-0b-dsc-vdo.ko",
+    "size": 292208,
+    "sha256": "da483dc928fd2cb7f5c66002b45f8bc12bf3da76115bf95610331342a6b8dbe8"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_ramdisk/panel-n6-42-0d-0a-dsc-vdo.ko",
+    "size": 280504,
+    "sha256": "dcab4fb5bd0ce4bc59ff5aca09d46343246d2cf43acca4e6ed5572e776f8d07d"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_ramdisk/panel-nt37801-cmd-fhd-10bit.ko",
+    "size": 247600,
+    "sha256": "487a33a77fe50700a124e8f9c1cc5aa35445d9950131c644da07a3a53ace5198"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_ramdisk/panel-samsung-s68fc01-vdo-aod.ko",
+    "size": 110704,
+    "sha256": "883fc189caa54325b6c5736a9bf8f2fba7dde5609a8f6acde0ea1ba73a52da28"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_ramdisk/panel-tianma-r66451-cmd-120hz.ko",
+    "size": 252032,
+    "sha256": "41b6a050d82d5f6ab0ea1f77294e07e6a8893ff1e5820a4e2ea21aca79b23776"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_ramdisk/panel-truly-td4330-cmd.ko",
+    "size": 112304,
+    "sha256": "049ae6b6a8074281456aa65562785eb3aa9dce366505542d52d6d2232e91246d"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_ramdisk/pd-chk-mt6789.ko",
+    "size": 24672,
+    "sha256": "2686c5625cce40e8117ae725b1ee2da07deed4fac2d964837de75080253b6711"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_ramdisk/pd_dbg_info.ko",
+    "size": 21032,
+    "sha256": "bd915c621f823ec8ca11c9acfd523b842e7f9aae0626881f06bd046b2e34beb0"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_ramdisk/perf_helper.ko",
+    "size": 55984,
+    "sha256": "91debf220cab33ddf917f2fec8208f85ae3b735480f4eefc6f58b6c8ae9f0ade"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_ramdisk/phy-generic.ko",
+    "size": 26784,
+    "sha256": "1c1c0e377bc4566c05b0dac8018ae52df5359d1b0ab575db1e3ad69163697313"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_ramdisk/phy-mtk-tphy.ko",
+    "size": 61656,
+    "sha256": "8dfefb2e40acd92e3801a959d81e9867cdd89145f9bc277612463dbd0e5ad17e"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_ramdisk/phy-mtk-ufs.ko",
+    "size": 20960,
+    "sha256": "c6c3d74f292836b1efb954735ff5db1bfa7d15fc715bd9b1e2cec177c4186046"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_ramdisk/pidmap.ko",
+    "size": 24344,
+    "sha256": "cf77b6402b146350e5a63edd8c22a1f7baa8bf0a01bd3a4375c60db011c9bc8f"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_ramdisk/pinctrl-mt6789.ko",
+    "size": 108536,
+    "sha256": "2126136535e5560cf0c8ef4409c685d33e4916c34122706a0b3c4115ddd9428d"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_ramdisk/pinctrl-mtk-common-v2_debug.ko",
+    "size": 29304,
+    "sha256": "f33088011b44de6a23df4a9dd1e79465cfe7b9acbfc57b081504ddaae49d51c9"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_ramdisk/pinctrl-mtk-v2.ko",
+    "size": 112216,
+    "sha256": "b90f8ebdc9ff81ae0d9eccaf2dd13ecf79d5963b9c005f79a4061a4b4753b62c"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_ramdisk/pmic_lbat_service.ko",
+    "size": 77304,
+    "sha256": "2ffa99ff17e8058c47e4f2567859d5875e14b40362f27504e367d3d52355dd1f"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_ramdisk/pmic_lvsys_notify.ko",
+    "size": 38824,
+    "sha256": "3ddc2a64e6221f8be7997e06a269e0ea2cbf9c56dfcde29be1b421150824f63b"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_ramdisk/pwm-mtk-disp.ko",
+    "size": 31072,
+    "sha256": "88c2611d19f4450f1ddcac80c4998a905f2a2c9a41f42caba2301335c85f778e"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_ramdisk/reboot-mode.ko",
+    "size": 18304,
+    "sha256": "3e8153801d2df3f4ef75a437df0af6305f1ba03cf05cf94de4e57e3bf0dcf71d"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_ramdisk/regulator-vibrator.ko",
+    "size": 24168,
+    "sha256": "497db5acf69ada1e212fd41d77ae9c58d8b0d1b55de92d010881870baa9b3484"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_ramdisk/reset-ti-syscon.ko",
+    "size": 17408,
+    "sha256": "d714f88bb8ba41e3fd435946b5fd137771f562f6a0601bc2c29750a1e007a7c4"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_ramdisk/rpmb-mtk.ko",
+    "size": 92488,
+    "sha256": "1ccd7b67668ca6bf8a947752fc7eda26c6e03773ba0b904fc58829ac6c3728cf"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_ramdisk/rpmb.ko",
+    "size": 28592,
+    "sha256": "538a4819b51a8efc71790181bf3d4f83facfd673369c533df7f8da69ea2b0299"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_ramdisk/rt-regmap.ko",
+    "size": 66504,
+    "sha256": "351769bb94eb9c0e9901f787746aa80b7bc0deafaa2588da67cf3ba72a839c47"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_ramdisk/rt4831a_drv.ko",
+    "size": 31280,
+    "sha256": "695b52c6eacc8455eb26fd237f7368410306d311a69cf71ba4909f786a848552"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_ramdisk/rt5133-regulator.ko",
+    "size": 41080,
+    "sha256": "f6084965d28fef5a713f1d0cac4cbe8f8f6f41946c14b5515cfd0c9724e7a0a8"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_ramdisk/rt_pd_manager.ko",
+    "size": 30616,
+    "sha256": "3440616905d6324d32026dcf7c169fc16e50133edffe95d6d7e3f2dd1f7b1b31"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_ramdisk/rtc-mt6397.ko",
+    "size": 54448,
+    "sha256": "f365e494e38a3c783f829bd9c88b7b4990a9ab759ce2af07e71cc01d2c6e902b"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_ramdisk/sc8541_charger.ko",
+    "size": 46512,
+    "sha256": "96936935d91a8be89333b7ac0b76874b361aff4256590754152dea019082d207"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_ramdisk/sec-rng.ko",
+    "size": 18744,
+    "sha256": "c1f5603838ed1a3fc8d9d9c364cf811bda865e76f8348f12bfeaba6c5895fa14"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_ramdisk/sec.ko",
+    "size": 50360,
+    "sha256": "e806d7c4db9b2046c85fefa5d6f1675f4eeadfd9434f6b28ce2f1231ec1501af"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_ramdisk/soft_bc12.ko",
+    "size": 22560,
+    "sha256": "9bd8d76cf4b26c94fa7fd062a9134feabad4861c98d89a6d68a11de31203377f"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_ramdisk/spi-mt65xx.ko",
+    "size": 71016,
+    "sha256": "5a640cff8d8fc454da09ba63a000f35a0eb0f36d3a042f49d3c3512dc88342ac"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_ramdisk/subpmic.ko",
+    "size": 28152,
+    "sha256": "013722fd6b3ae4c29c34e030f2177f6abc011e800112357dd7dbbe9f2dcc5096"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_ramdisk/subpmic_base.ko",
+    "size": 28672,
+    "sha256": "946ac2612efaefd3e4603504a073b235de402253c8c6b3ecd1fb425b889af8ab"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_ramdisk/subpmic_charger.ko",
+    "size": 84048,
+    "sha256": "13d95042138961f6aaa4b4bfd5678d7cf555a86dc8a5a8dcc87c2db996fd7758"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_ramdisk/subpmic_chargerpump.ko",
+    "size": 17376,
+    "sha256": "5e9b9e898b4059d2be6ef371eeede3203628f7b906f7820ef084cea06de7fe98"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_ramdisk/subpmic_cid.ko",
+    "size": 18216,
+    "sha256": "5b8c62c46ce15f7fe59c3654a8e8dde181b0a275e3809aaf3a3028c93e607469"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_ramdisk/subpmic_nu.ko",
+    "size": 129528,
+    "sha256": "251b417a39f244bdd428009426ae671795d6898e98f207d64662bf2dd509c95e"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_ramdisk/syscon-reboot-mode.ko",
+    "size": 15688,
+    "sha256": "95f2e14acdd5636dc174c96df1a66774a7ffbf8cb51a37c7815dffce2bc80e33"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_ramdisk/system_heap.ko",
+    "size": 158736,
+    "sha256": "65b23984b68fbd25f7c22a68ca019df01684f5c50f96650bb836131a3f1ca7fc"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_ramdisk/tcpc_ba41a.ko",
+    "size": 149728,
+    "sha256": "a82d4931946d5ba83dcae8f0a8f30c1fc52765e56932e5cd0622c22e0f1efcf6"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_ramdisk/tcpc_class.ko",
+    "size": 439424,
+    "sha256": "0f321a94bccceb2d7c220e90ca40cb2b135001454323cb6cfa6901fbb8c23b07"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_ramdisk/tcpc_nu6601.ko",
+    "size": 63136,
+    "sha256": "b4242d35e3d72571da110edcfbff8371b618b468e365279f471b365fb137ce98"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_ramdisk/tcpc_sc660x.ko",
+    "size": 48952,
+    "sha256": "5080e2d681f171329f61a9e4223a19eddf287b87c2b5da5dc3aa4119f21b71df"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_ramdisk/tcpci_late_sync.ko",
+    "size": 12352,
+    "sha256": "3c6cfee73823789751f89238e61f0bc03dc4d47e3a60fb4f8ae7d43e8e1598e3"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_ramdisk/teeperf.ko",
+    "size": 23968,
+    "sha256": "e2ea363175bacc3f94a6758549176f6fca3dfc34181ec3b0d94880c9f83e6c83"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_ramdisk/timer-mediatek.ko",
+    "size": 23408,
+    "sha256": "6a9fc7deab9485b3528b763c4ad19be5953f77e2df2f47b00714e2b7f83a6d87"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_ramdisk/tinysys-scmi.ko",
+    "size": 28864,
+    "sha256": "8229d4caa3c3a9bd962f7826faaf44a519245e7ef8d9d49cb3309ab2b6777b9c"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_ramdisk/ufs-mediatek-dbg.ko",
+    "size": 83232,
+    "sha256": "ee02752c37464111acd4388fdc1bef0964c63e2e64c2d609acfdb274c56cc460"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_ramdisk/ufs-mediatek-mod.ko",
+    "size": 3276184,
+    "sha256": "77da39dee5449f5439f695c906acb947e02de3f045d5a7ac03f771220412306f"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_ramdisk/usb_meta.ko",
+    "size": 72872,
+    "sha256": "e199122b1ea01e78cda95b1d7006f7b71d60440c3ea2e603cf2d398bb5dc7ffd"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_ramdisk/xm_adapter_class.ko",
+    "size": 44760,
+    "sha256": "ef712c0c56479cf827c1ce083ca94adea7307ef88fc409fbbd4a20fae866dd6a"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_ramdisk/xm_chg_dfs.ko",
+    "size": 47896,
+    "sha256": "36d065d097f3bcba3a490c13f24083ecaaf859efc31167cf5c3c5f3bddbd6d4a"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_ramdisk/xm_pd_adapter.ko",
+    "size": 38392,
+    "sha256": "e84cc573753f189c41289c4d1dce3237b01b4c228433a54cd7d3cb96d2d479f0"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_ramdisk/zram.ko",
+    "size": 97824,
+    "sha256": "6cd1c5dc9c26d51165918ee8b416b7bf1be2019b20b7938863a3d7a2068ba0c0"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_ramdisk/zsmalloc.ko",
+    "size": 57616,
+    "sha256": "62d7ff3ed5b951c428ca6a1ea0650617dceb100ed671d74aaae98524c92144ab"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_system_dlkm/6lowpan.ko",
+    "size": 45858,
+    "sha256": "b92ee5d2f241a1803318b2790a7f078adb557779feadcc2040232f526218c422"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_system_dlkm/8021q.ko",
+    "size": 83162,
+    "sha256": "08548bb27055dade530d007ab4c63efbf6cfceaaa812202f78dbbe600c2a516a"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_system_dlkm/9pnet.ko",
+    "size": 183626,
+    "sha256": "31fadd81848729d65d35cfe604591e7a1823e513df433bc1325959ca3404a023"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_system_dlkm/9pnet_fd.ko",
+    "size": 43842,
+    "sha256": "cf4ac06027c264cb64f32414d36569c5d44cb5559d41cc6bfe4b9e0952abd1ee"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_system_dlkm/aqc111.ko",
+    "size": 52250,
+    "sha256": "90390273c5c96e601154790c7ced29fe641a0ac9c6a9f88b0751101283cb7291"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_system_dlkm/asix.ko",
+    "size": 105402,
+    "sha256": "4401249698e5cf7ea7990e334c5b2564429f566c72a7e96ed84c9263abd3e12e"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_system_dlkm/ax88179_178a.ko",
+    "size": 79186,
+    "sha256": "3b10523012af4bdbc89f7c6c506cff04ba173017c7b467a4fb3d32b23a0ec63a"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_system_dlkm/bluetooth.ko",
+    "size": 1321850,
+    "sha256": "7d9cd6404d942e6b38333360f6bf8d918771a3cf79b92f25b2c8dfba05cb5612"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_system_dlkm/bsd_comp.ko",
+    "size": 25586,
+    "sha256": "663839aebe83be98a24a266d90d5a3c93bda105c6d4a510c86d7b33343755b21"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_system_dlkm/btbcm.ko",
+    "size": 49570,
+    "sha256": "c4310fe119b2ef0998be2cd4227616861032395759a901b3ad67b043c92ed4ad"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_system_dlkm/btqca.ko",
+    "size": 48642,
+    "sha256": "616e6a3ef87bded1793f974e3586e8d73cf897b7ccd0f6921b3fa48c85d46672"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_system_dlkm/btsdio.ko",
+    "size": 33578,
+    "sha256": "50ca6e1e57b8338aa0f35148dc9dbf28679f0bdf29113452502c04be34b01f7f"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_system_dlkm/can-bcm.ko",
+    "size": 59314,
+    "sha256": "6fd340645977fe370c17e48c1f82d4c5befc21ef86e556e6dcf4e60e41db02a4"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_system_dlkm/can-dev.ko",
+    "size": 93690,
+    "sha256": "4d5a6e6991b35425279f395d08714b6f6deeb676262c8beb47ab967566f7a81d"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_system_dlkm/can-gw.ko",
+    "size": 48290,
+    "sha256": "38ede1fe12ea58797478d120ce85271d446fb5f009327595fec5fb667ad77163"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_system_dlkm/can-raw.ko",
+    "size": 48250,
+    "sha256": "8b43a11c8096e93e3b3209dd354345a63f36f95e1cb95e2debe34bd4078c44bd"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_system_dlkm/can.ko",
+    "size": 57586,
+    "sha256": "06942fa130cb3248d70ac923c56d33e227b6392255ba1541964939a607a1f807"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_system_dlkm/cctrng.ko",
+    "size": 28722,
+    "sha256": "53d70071d6a760095af1d43f072e47aabf1322f695e4328fe3c3eea1b75c6852"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_system_dlkm/cdc-acm.ko",
+    "size": 83210,
+    "sha256": "1d23a316e57e288478e2918e83485a9b03829fe3797bb24733a31295be32827b"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_system_dlkm/cdc_eem.ko",
+    "size": 21866,
+    "sha256": "759024550de7b5573011887b31388554ee8d7e06b1c7ebc599a70a7c90074652"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_system_dlkm/cdc_ether.ko",
+    "size": 35722,
+    "sha256": "54c9ff64816c6d611d9941c5e4bd5d848411757fd95e083e5f0b5c282449153a"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_system_dlkm/cdc_ncm.ko",
+    "size": 66210,
+    "sha256": "cb0f162bd872336afa171ac17b0526dece9513fe4e5bc1262d24ae0012fa528f"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_system_dlkm/ftdi_sio.ko",
+    "size": 165786,
+    "sha256": "827faad859c7c5f2cba17e9400f56bd6aebffc9a77426d231b9d5a727b5f7c03"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_system_dlkm/gnss.ko",
+    "size": 32594,
+    "sha256": "dda7207b2d345d45459f00ff2be2d3304ef6c7723010bc24fac393e30e07e051"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_system_dlkm/gzvm.ko",
+    "size": 117874,
+    "sha256": "553a9a8160da6d605e2ad2915b3d5953c1c49f2f9eaf5a53d93c515e066db654"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_system_dlkm/hci_uart.ko",
+    "size": 196234,
+    "sha256": "f34c8c25118fbf1557d39202663693b9252f393f885c602d2c632062bfee6f9a"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_system_dlkm/hidp.ko",
+    "size": 83842,
+    "sha256": "b34a9c0dfc599f862f6b0f340e215e28ca3548af0e0a51a2a293f1f1af282037"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_system_dlkm/ieee802154.ko",
+    "size": 295298,
+    "sha256": "8df288e028ba983d777b1a1b38f588823c0147e42586271104bc6ac3d37253a8"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_system_dlkm/ieee802154_6lowpan.ko",
+    "size": 51338,
+    "sha256": "f5605ea36ed5c2004dc7343fdf8016e8784b38b2136a07fe5c4df70a733e2b5d"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_system_dlkm/ieee802154_socket.ko",
+    "size": 52074,
+    "sha256": "4c5b718690e7b812a513918589dba888ccc1608290e43032c879a47c3185634d"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_system_dlkm/kheaders.ko",
+    "size": 4321354,
+    "sha256": "74be4c9f0008313c3dd1430b4394c2d4743b599b65f4d50627e8d05e56a049f8"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_system_dlkm/l2tp_core.ko",
+    "size": 121050,
+    "sha256": "8a0b51b0c5a3b4a5bad56d2d8b4f894bcfcec49a7ea06de663c6980f74a81368"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_system_dlkm/l2tp_ppp.ko",
+    "size": 53618,
+    "sha256": "dcd6f3f7eb9f5825802996efee60242cda00112004ad966430c454c6b8affcd1"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_system_dlkm/libarc4.ko",
+    "size": 13346,
+    "sha256": "0fe7b47c6797b1cfc2d349385f0433f1763fc7f289e461aa0dee50eb87fe09d4"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_system_dlkm/mac802154.ko",
+    "size": 280506,
+    "sha256": "4ab0bfeccfaa5633bab856e01dbd4fffc16285ba0933063b6ff419153950e3e5"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_system_dlkm/macsec.ko",
+    "size": 128338,
+    "sha256": "8c887e3ace0edcbf6dbc938aba5b499ee4a08204fd86e3103d3105d5497cf28a"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_system_dlkm/mii.ko",
+    "size": 23234,
+    "sha256": "e187a2e46f221d64c4fa35221f3f58cf1020105a800eb9367024cd1b1b244dc0"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_system_dlkm/modules.alias",
+    "size": 68732,
+    "sha256": "155483227c05493a77587acb54b0ea91ca887a718ac0bf33494a786b05166eb0"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_system_dlkm/modules.dep",
+    "size": 5985,
+    "sha256": "673897f864cec444d938ef4241a5fd20ef55036017af95cd369fa6c3f0dba8c2"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_system_dlkm/modules.load",
+    "size": 992,
+    "sha256": "ee1bd1a1c5c863ff1f5e9d87a4484a4fea754c04826f07184f7d4935ffe2d0ff"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_system_dlkm/modules.softdep",
+    "size": 55,
+    "sha256": "ac2de753255c506934be29e69261f1485f51ee9cf9c2bf467bcc0c4cf95f8713"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_system_dlkm/netfs.ko",
+    "size": 340330,
+    "sha256": "05f1aaf2b5b9bd8dc35aa10c7e576f9047d81ce0d55ebde53b46e3077286c3a3"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_system_dlkm/nfc.ko",
+    "size": 211554,
+    "sha256": "b535e15c5900a42fcdc26fe3a1037afcbf350674326f7661a3c796239bccd417"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_system_dlkm/nhc_dest.ko",
+    "size": 13970,
+    "sha256": "65795c2290bed861ce2b568ab1922f067c5e132d736124070707931b6d0c5175"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_system_dlkm/nhc_fragment.ko",
+    "size": 13970,
+    "sha256": "6e3f63835e053cfb399618ab573b4619e58b9d1671b4582213900c799fe42ed2"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_system_dlkm/nhc_hop.ko",
+    "size": 13970,
+    "sha256": "87df56ec2cb5d17651ed8acc3186f5e1bb23ea3e13f7be6db9f08ef145c023dc"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_system_dlkm/nhc_ipv6.ko",
+    "size": 13970,
+    "sha256": "ad656ed522551019930d4df194c96db6c4d1771bdfa8c58da9fc60ebb040331c"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_system_dlkm/nhc_mobility.ko",
+    "size": 13970,
+    "sha256": "9cd19fbc059e96a095961123a282feb2bf26f8e032bade3c8ab2ba668a25597a"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_system_dlkm/nhc_routing.ko",
+    "size": 13970,
+    "sha256": "ffc00ac891ac4f8db6ea90b0f23f9b4bddd7422ce928cef792ed93c2a9868f09"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_system_dlkm/nhc_udp.ko",
+    "size": 17322,
+    "sha256": "e5a82bb85e870a34cc2a0082208e491bac4de3f0f9b26b4a2040e5cbac653c0c"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_system_dlkm/open-dice.ko",
+    "size": 20754,
+    "sha256": "eaacdca89e4514132070dd77262ff45f3a826b0305031ae375aa9934530e197a"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_system_dlkm/ppp_deflate.ko",
+    "size": 27370,
+    "sha256": "c058fc6b6e2bee2640d208d04d21749a05b59d914547effe13b6361c0877003b"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_system_dlkm/ppp_generic.ko",
+    "size": 96922,
+    "sha256": "9849fca97c3cdaace1f1a34f0f77bd1b619c51a6316291900caca5ec1bd8c875"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_system_dlkm/ppp_mppe.ko",
+    "size": 29506,
+    "sha256": "192291b9a09efd1229ec1633d9f9a432014fdce4e3f492412a6481c17c0d2105"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_system_dlkm/pppox.ko",
+    "size": 21530,
+    "sha256": "8a6e18e68274ad3f5a81dfb76fc98f229ffbbdb1c5ce9bb98813ef057c9122ed"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_system_dlkm/pps_core.ko",
+    "size": 41474,
+    "sha256": "817100e1c7004be40383d18502cf7e93319726e93b0cfb3e6d944b9705b26e05"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_system_dlkm/pptp.ko",
+    "size": 38282,
+    "sha256": "b665b3f7157f92d478ea347c41c5603ca04f4315fcf9def1a0e000b3ed9efe17"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_system_dlkm/ptp.ko",
+    "size": 83714,
+    "sha256": "7d005b45c5de01f939167e565fef255189d57c8523055bcf67b04068773ab32b"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_system_dlkm/ptp_kvm.ko",
+    "size": 20794,
+    "sha256": "c324f9797d88f1f6672d2f43c10f76f697b70c310235980727f6d05058152f71"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_system_dlkm/pwrseq-core.ko",
+    "size": 46066,
+    "sha256": "9a1628b12e87115318edce09d238d74ac471f2a0943bf9f22c7ad458953982f4"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_system_dlkm/r8152.ko",
+    "size": 281770,
+    "sha256": "f60136679181eb8d783446d08124db54c72956539f7a4085e0c81d65a8b3017e"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_system_dlkm/r8153_ecm.ko",
+    "size": 20538,
+    "sha256": "f573531d608100a345d85ce9af43c77d9ba141fe3fac516860a0b5247aed5ad8"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_system_dlkm/rfcomm.ko",
+    "size": 151930,
+    "sha256": "81398316988265dcf1be94d8ae487654d06037e629bc0c22764ac3e2f27ca4be"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_system_dlkm/rfkill.ko",
+    "size": 64114,
+    "sha256": "0f00a64d14b1141e72746e8e674ef92f782593d12ff4d6ef3dfe31d21ca84f6b"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_system_dlkm/rtl8150.ko",
+    "size": 43354,
+    "sha256": "17c402d2fd98e52fca4f3a2f7adebccd8c2a1a3f26680b6a1ce813fd71bb710e"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_system_dlkm/rust_binder.ko",
+    "size": 566258,
+    "sha256": "2704604cb5644dec9f2f0fb1d3d1c8480adfbd333242b896feadba93ffa5afd4"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_system_dlkm/slcan.ko",
+    "size": 40154,
+    "sha256": "96776b8e2fe004f517db8c29cd6d69b5bcae958c03060dc436b243c7b4354799"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_system_dlkm/slhc.ko",
+    "size": 25106,
+    "sha256": "f1854d53adec3bb4b669083be731f9a979a38fcc87e5318dfd4a9e786a349b04"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_system_dlkm/tipc.ko",
+    "size": 722882,
+    "sha256": "4ea9e66124eb8b0c1d52b1fa8d175fa8d8057a2e703ba754b3b8c60700fa8efc"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_system_dlkm/tipc_diag.ko",
+    "size": 16826,
+    "sha256": "cd3b1a6a2d5cd5fd052e66e4590695fc7fce1a03633948e653cb5fe6a51418b1"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_system_dlkm/tls.ko",
+    "size": 171922,
+    "sha256": "fec73a97345aae4fee350c2367b55f8f9399f3ec8d9db5ef176ed71afd6ea2e8"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_system_dlkm/usbmon.ko",
+    "size": 83930,
+    "sha256": "bc5bcab22d67e95085f56b9c8243d1114c1eac67f4200e225eaf25c6d8ebecac"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_system_dlkm/usbnet.ko",
+    "size": 92490,
+    "sha256": "d6d052560e16dc73b6fd952e4a70cca40107d9e96369951739501fc2677eb393"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_system_dlkm/usbserial.ko",
+    "size": 98914,
+    "sha256": "b1f60e8dc384e29df2f5119fc841e9c6e04203005300a3cab32c0f5969d0efca"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_system_dlkm/vcan.ko",
+    "size": 22298,
+    "sha256": "7f45030cab87136ddf68ec98a9554ddf78c4c65dc0af1ae25989c661936b62a2"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_system_dlkm/vcpu_stall_detector.ko",
+    "size": 23754,
+    "sha256": "cad2714fc78e3093d73a5b3a32e65f915c62e9f040312a4db39d3c3b5283e1d2"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_system_dlkm/virtio_balloon.ko",
+    "size": 50938,
+    "sha256": "0c9445dba51677e4113d061a5886c685e376653f2b39d5c48d139e1c458f7ad6"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_system_dlkm/virtio_blk.ko",
+    "size": 58410,
+    "sha256": "e1c3835554aaa014c08067871b678a2d7df74e25c3db3791c80e8a7aba55d1bc"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_system_dlkm/virtio_console.ko",
+    "size": 75474,
+    "sha256": "e5975516636b46dc975808a055b69eb959af5a801f7a23f460d793388c8f12ed"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_system_dlkm/virtio_pci.ko",
+    "size": 77242,
+    "sha256": "82382f26aa66df009385aab95bd0278e83a488c534b6e0e33656d3bb534f15c9"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_system_dlkm/virtio_pci_legacy_dev.ko",
+    "size": 24226,
+    "sha256": "ff362cd44e8fac954ae750a95da39314e027c07ab6aa866625729a3f95e8ebd2"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_system_dlkm/virtio_pci_modern_dev.ko",
+    "size": 36346,
+    "sha256": "e2c4bad6c6b7b97e95ee41ddd216151947b4e81b6da90156eceb6034cd949738"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_system_dlkm/vmw_vsock_virtio_transport.ko",
+    "size": 47146,
+    "sha256": "076c68375357f67fd933e6693928ee426a9aec34fd4d026393a7723eb305aed9"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_system_dlkm/wwan.ko",
+    "size": 56138,
+    "sha256": "b776a372d23c549b17ba53e1435aeafd6ed04d0bbd1aadeea4a31821b56109d0"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_system_dlkm/zram.ko",
+    "size": 77274,
+    "sha256": "9410c98a07a66e38d09befcfc09567c11ba3c13dcc41eed6c1b88ba309e414ee"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_system_dlkm/zsmalloc.ko",
+    "size": 62066,
+    "sha256": "7933c44ee3c4f83b5c0d1beb0e711a15750d0d6466afe38f145d33d235e7b2cb"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_vendor_dlkm/adsp.ko",
+    "size": 207808,
+    "sha256": "a10bf4b123bf151d0d844b853755e312d013175dd24cb71fdad3dede528c6bce"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_vendor_dlkm/archcounter_timesync.ko",
+    "size": 18280,
+    "sha256": "765592ae09b77a46d439d95456efb17530a1228c773adfe46c2c5434dc20d358"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_vendor_dlkm/arm_dsu_pmu.ko",
+    "size": 33768,
+    "sha256": "37b8e1cd375f756d640fe7f59be5f4d6d0fcc7a3e7567ee0f2122f78f13f1c55"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_vendor_dlkm/atf_logger.ko",
+    "size": 46672,
+    "sha256": "95bd7f2c1b8e36d078f147f03c448ae2515f440e361c589daa0f6451b55d875f"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_vendor_dlkm/audio_ipi.ko",
+    "size": 211312,
+    "sha256": "ac3d272c2d8f7a097d54320ba66f578cd72df3dbcb0f09fd279e9a3b48e2962a"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_vendor_dlkm/backlight_cooling.ko",
+    "size": 17384,
+    "sha256": "26c26d31f858ea7e117cfbc34cbfa5afa21b18d73301d3ecd4ae18ee0650c5e9"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_vendor_dlkm/binder_gki.ko",
+    "size": 26064,
+    "sha256": "bba6a957e975e4d05e92e44883c9cc7739b55d0819e4212f7eb7ae6574f61422"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_vendor_dlkm/binder_prio.ko",
+    "size": 18920,
+    "sha256": "2ec3a512dcb45ed731ec87050d4bee1e4c16c90a59bf9407d3737896c0297112"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_vendor_dlkm/board_temp.ko",
+    "size": 22656,
+    "sha256": "783d2328b9610aed75a467e9d89e5ed7e5168f94a70a457ce2b04ecd26bf22d6"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_vendor_dlkm/bt_drv_connac1x.ko",
+    "size": 90848,
+    "sha256": "a97e65811b17f8dade13c09ed870edc202bee0d73aaee62502b75526dd11f371"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_vendor_dlkm/btif_drv.ko",
+    "size": 218984,
+    "sha256": "b391419b86f9af7f0490358844215cfb738d1d755cbce971650006c21d1305d7"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_vendor_dlkm/c2k_usb.ko",
+    "size": 103328,
+    "sha256": "779a49237bf04a5017883fba7f0bd49ca524535ad23d7968b9836289a9fea712"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_vendor_dlkm/c2k_usb_f_via_atc.ko",
+    "size": 12808,
+    "sha256": "f8e1824b036382560b0e4a99d58889837a84581d42f27aae6dbb15a931e6ee0b"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_vendor_dlkm/c2k_usb_f_via_ets.ko",
+    "size": 12808,
+    "sha256": "81abfb34187121ea7de80c8413dbb4c125d48a384863b329b75ccf7165df7a4e"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_vendor_dlkm/c2k_usb_f_via_modem.ko",
+    "size": 12816,
+    "sha256": "b1951391bd26ee1d000eb8b6f2954a37be35b8f5a3d4a9fb7c563e4664b0fcb8"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_vendor_dlkm/cam_qos.ko",
+    "size": 51360,
+    "sha256": "4b8c8f17b7682558eb5f003228b7869b7e891777049ad1fdf1019bd7c8aafe64"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_vendor_dlkm/camera_dip_isp6s.ko",
+    "size": 325800,
+    "sha256": "ef63fec46ad562de9a3c746989aa6d5c6268fb317ed1c2300bb573bec42ae749"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_vendor_dlkm/camera_eeprom.ko",
+    "size": 32672,
+    "sha256": "f2a8cfc1efeb6627daa33c53470722194c57e26b824edbbdcaaa10de71d9742f"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_vendor_dlkm/camera_fdvt_isp51.ko",
+    "size": 117384,
+    "sha256": "81215248b1ab4f065843dec5c5f4a4a4ab614f01a9be7e13bebc79a5934346c9"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_vendor_dlkm/camera_isp.ko",
+    "size": 280656,
+    "sha256": "f1d73672d08eb0fa9891d685920b39415127dd4c7c95565a11df45032c2a82d7"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_vendor_dlkm/camera_mem.ko",
+    "size": 49456,
+    "sha256": "6b6d0177e762f9fbd81894f38b54c952500f5798dff4dfe9c35f06530f7a21a0"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_vendor_dlkm/camera_rsc_isp6s.ko",
+    "size": 102592,
+    "sha256": "50fbac5a01eb4c673e1195c9fa024b44bcecf8e5bfa0716bd0de04945a852679"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_vendor_dlkm/ccci_auxadc.ko",
+    "size": 18600,
+    "sha256": "74a551b779f09d5d1ba253e9d5c43435e9e7288d32cc449d886963b0545475f9"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_vendor_dlkm/ccci_ccif.ko",
+    "size": 119776,
+    "sha256": "6a7c580ed4ac9935fabb3cfb5ec7108c7363c0d949604e80633d6d4cf784289a"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_vendor_dlkm/ccci_dpmaif.ko",
+    "size": 412256,
+    "sha256": "c127093d6efba36ca26dd8c8acbe86a20052247f36bb524bdf2e9de374a146af"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_vendor_dlkm/ccci_fsm_scp.ko",
+    "size": 46472,
+    "sha256": "d10fb70468bf1a9b63a93c5ba2b62ac2915b90a902ef6dab6c1e2a58f5d105bf"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_vendor_dlkm/ccci_md_all.ko",
+    "size": 1053248,
+    "sha256": "992ae3ad63e5da85e67bc2a87d2e1732d29263c60680e53ff40c2096a0efe9d1"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_vendor_dlkm/ccci_util_lib.ko",
+    "size": 239328,
+    "sha256": "77f93c730881b514545bc5dc2f8142e0e508526fc81433ec2150a4aed51ce0bb"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_vendor_dlkm/ccidvfs.ko",
+    "size": 15488,
+    "sha256": "91a11f109a4382ed6c1b40d485b7adaac73558a5cb213c81db4d9fda6bf340b4"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_vendor_dlkm/ccmni.ko",
+    "size": 55136,
+    "sha256": "abe149e9924ec1a57325a4e13a60607f47d73640c92145af95ef3a4e6436dc79"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_vendor_dlkm/cfg80211.ko",
+    "size": 2136792,
+    "sha256": "43a9026bab87876c296bb745d934502236abad57caf52e1323d6f371f9ad8875"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_vendor_dlkm/clk-disable-unused.ko",
+    "size": 16736,
+    "sha256": "e8a6b879e71445adf10f30556dd13291b09c09b706bc93ac8b7e457b06be6fdb"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_vendor_dlkm/cmdq-sec-drv.ko",
+    "size": 140928,
+    "sha256": "ef29caed2d17e0b434df862cb16418e1a4c3d5cf0f2c00214271ae1b20387d68"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_vendor_dlkm/connadp.ko",
+    "size": 96008,
+    "sha256": "18ef6290575f441b5c9a508a3095307d027c3862891cdbf101531d0ded492067"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_vendor_dlkm/connfem.ko",
+    "size": 188008,
+    "sha256": "d74a10db2036fd6311a25f75b30a7ddcbd47367da161e294edf908bd71e01bd9"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_vendor_dlkm/cpudvfs.ko",
+    "size": 104352,
+    "sha256": "ce97a8774291c6b943d68c67e77c484cb78bf5c0cfddbe481cac049b77eb127f"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_vendor_dlkm/cpufreq_sugov_ext.ko",
+    "size": 516104,
+    "sha256": "fffd7d54d0c8606822ce3524e9dc7a223370dba0fe04c1ac11a88af39fdde13f"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_vendor_dlkm/cpuqos_v3.ko",
+    "size": 107896,
+    "sha256": "9a49743c0d571b74463a5e805f463120416ec380eceb9b0b1758686d980f5547"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_vendor_dlkm/devmpu.ko",
+    "size": 24216,
+    "sha256": "0b4e51444e87d025b7a903ff0f2d9d15757b12b126e73e99268a0955b78ca549"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_vendor_dlkm/elliptic-ultrasound.ko",
+    "size": 109848,
+    "sha256": "cbb3f384c40ad446a429351a98e9391fd5c60d5d069227d259278ee290fd8126"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_vendor_dlkm/fhctl.ko",
+    "size": 152240,
+    "sha256": "9c0465a22dcfde33594a4a487ce43267a2fb8df30439991789e73df5255cfc79"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_vendor_dlkm/flashlight.ko",
+    "size": 80248,
+    "sha256": "66f13928629259d7ca8e2251123304a2d20b9354a110999a3720012d1d8f05d5"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_vendor_dlkm/flashlights-mt6789.ko",
+    "size": 39320,
+    "sha256": "b1f111b813d624878863af7b3a611c3213fcb413debd7a01d88af074d7aed51c"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_vendor_dlkm/fmradio_drv_mt6631_6635.ko",
+    "size": 532768,
+    "sha256": "26369dcbe94524d92cf430ccb66d205a98cc8d6be251a2f10664c498341a531b"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_vendor_dlkm/fpsgo.ko",
+    "size": 70112,
+    "sha256": "5ec288fc69d640d10cfe7c36bf91112cbdff43ef1dc89c9d6231fbc9d4542548"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_vendor_dlkm/ft3683g.ko",
+    "size": 524272,
+    "sha256": "cd7b3490c6ce6ed5e15999efb356fa6ecd46695d9e5ad22690596cab3f38898a"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_vendor_dlkm/ged.ko",
+    "size": 1299336,
+    "sha256": "fc115fd9bd79db304de6f7e50e4bf346d36d4c7802f8dfbaf1c2c409fa24ff24"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_vendor_dlkm/gps_drv_stp.ko",
+    "size": 122816,
+    "sha256": "cee2f70de256ec8c848d2f50a8a588ebd0a95e7bef552cd3641204555234f04d"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_vendor_dlkm/gps_pwr.ko",
+    "size": 22912,
+    "sha256": "44f6cc66a46c1fee728b3a2a98fdff524a61f4edacb784d03b11c27095c0a120"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_vendor_dlkm/gt9916.ko",
+    "size": 394640,
+    "sha256": "d1e84e45fff6b1c064a46e339dbeebaac76c7397535997574cdde05670cebdc8"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_vendor_dlkm/gz_ipc_mod.ko",
+    "size": 87960,
+    "sha256": "66febdfb567b315eee0c26833349fcedda1f88ba0b32b05685821ae3615764ea"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_vendor_dlkm/gz_irq_mod.ko",
+    "size": 32504,
+    "sha256": "e0ce918a47f6fc8dd230ba4999ff82e9ec07e827631c8642440f62a2672cc82d"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_vendor_dlkm/gz_log_mod.ko",
+    "size": 32872,
+    "sha256": "dd916add894285ed0743af546125457d28137af6060bf57b2abb65187a970f15"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_vendor_dlkm/gz_main_mod.ko",
+    "size": 78472,
+    "sha256": "6b97143f997d2fc4af64943bf41db68691f001d387ff160786f9dd21057637fa"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_vendor_dlkm/gz_trusty_mod.ko",
+    "size": 52120,
+    "sha256": "9bb53bed31bac0d5f41daf8a449d1a5ac45533566a84f5bfad2af8094bc50921"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_vendor_dlkm/gz_tz_system.ko",
+    "size": 84992,
+    "sha256": "ea27b44d5e06212a539a782f1f4e9607bc78f52c9d9e2ce9c2cd111968a3abc1"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_vendor_dlkm/gz_virtio_mod.ko",
+    "size": 46600,
+    "sha256": "137c56245d6f08dc23289b20414021a3513993c4eaf96522df07dcb9ac254284"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_vendor_dlkm/hf_manager.ko",
+    "size": 83488,
+    "sha256": "0294402e1607ee80209d3396dd41f05d882138876b5639597fb4d3ead79cb528"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_vendor_dlkm/imgsensor_isp6s.ko",
+    "size": 938344,
+    "sha256": "89c17415a66fdbdc28132065337115cc8bc8603764763ccebcb6841eeab6479d"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_vendor_dlkm/iommu_gz.ko",
+    "size": 35408,
+    "sha256": "92eb3801f8a110bc8bf2f3e1bdd9cdd2d79771d4a19ceb6c3e7a34fb66ffd5bb"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_vendor_dlkm/iommu_test.ko",
+    "size": 11040,
+    "sha256": "9f8a8c45f7ca50ee9026c8adf1f4d78b82b2129cd251fc8b303ee218039b08b9"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_vendor_dlkm/iorap2.ko",
+    "size": 115792,
+    "sha256": "bc6c67fb3c1261f20fc7d7c65ef63e1cc517824fb8cc4087fc2ad76ed9fdabc1"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_vendor_dlkm/libarc4.ko",
+    "size": 12625,
+    "sha256": "468ec1bcb1eebf1a6511581691b021f46027e821afcb15b46b6067a509d71f41"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_vendor_dlkm/lm3643.ko",
+    "size": 37816,
+    "sha256": "17beb4c0a15c658fe744fe3cd0a8fdb980ca3a72d66ebea6f207d261fa9bf6bd"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_vendor_dlkm/load_track.ko",
+    "size": 25840,
+    "sha256": "2ec8317ac44429e0820ba4be5ab85e16d474e05b0f958134aae18db83f816624"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_vendor_dlkm/mac80211.ko",
+    "size": 2048488,
+    "sha256": "a0db94ef395811f2156a53c877cc256064940611c3fe15b5e65d1b9abde49edb"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_vendor_dlkm/main2af.ko",
+    "size": 163368,
+    "sha256": "62190b0659e4a2bf077e65414bb2f4a52d115a64126f69f49b5de0b842ef4a0a"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_vendor_dlkm/main3af.ko",
+    "size": 55544,
+    "sha256": "f318b6c0f3b1c51bad7f1026894ae3e12c189ef687fb8ef94dd2c4aa4af9d24a"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_vendor_dlkm/mainaf.ko",
+    "size": 261544,
+    "sha256": "2e6a0902c2851e21c6a38a41834e3dbbe8722246d48e36c7e9ad0408c475db9c"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_vendor_dlkm/mali_kbase_mt6789_a16w_jm.ko",
+    "size": 1559424,
+    "sha256": "3055e62163cfa4088b78f26b02cd1442f435d5008b53dab8756fb17f88cf771d"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_vendor_dlkm/mali_mgm_mt6789_a16w_jm.ko",
+    "size": 62624,
+    "sha256": "a975d92b8e6d3735168911e2aa90ae948eb4d04df747e226abed34b94fac3396"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_vendor_dlkm/mali_prot_alloc_mt6789_a16w_jm.ko",
+    "size": 25552,
+    "sha256": "4895f16e6e659d89d6341c6e1f48f8066eca2830f085374bafbead2bbb4929dd"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_vendor_dlkm/mcupm.ko",
+    "size": 64064,
+    "sha256": "75e9227fcba5eb124855dfc09347dbaf050cb6881431bd33c0060b52355cc986"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_vendor_dlkm/md_cooling_all.ko",
+    "size": 46256,
+    "sha256": "c563421d216cd3bd136d8a2278682980bfe10bfefb9e58868759e54fbd35882c"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_vendor_dlkm/mddp.ko",
+    "size": 202656,
+    "sha256": "9f9730b10dce06a813852d54ffa856464d7eead83cb68f3dda82f617c4c91b6e"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_vendor_dlkm/mdp_drv_mt6789.ko",
+    "size": 787592,
+    "sha256": "67ea2faec4ea593a0ce8c953c28906e3144e5268295097cbfa8638d4bc254b22"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_vendor_dlkm/met.ko",
+    "size": 1306360,
+    "sha256": "e60f7e38ab694ad57e7ea793bf71aa68b3354cad8e91895d4ca12229212f1355"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_vendor_dlkm/met_backlight_api.ko",
+    "size": 13056,
+    "sha256": "a1ea150f4ec32e483c5503d4d5b8bc9ee65c6aba5a4a6649bd152b6196e38776"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_vendor_dlkm/met_emi_api.ko",
+    "size": 13704,
+    "sha256": "94cc6c3cd0e980f41ae2d60f6475f34a849e2febb5b6332af488cd2959304cdc"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_vendor_dlkm/met_gpu_adv_api.ko",
+    "size": 13528,
+    "sha256": "fd580f45333feeb9d8aea9ef868755e8daf5dbf40c5781f8815bef8890c7ec3f"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_vendor_dlkm/met_gpu_api.ko",
+    "size": 15952,
+    "sha256": "3f7c8ca40de8670bfdf9ff20c26d79a94c671dc84f060b2260ac33b422ef95bc"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_vendor_dlkm/met_ipi_api.ko",
+    "size": 15288,
+    "sha256": "5651d4d969d7f1a5ddae1d5420d002051f88e9be3d26c12838f58e92440d66e3"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_vendor_dlkm/met_mcupm_api.ko",
+    "size": 14232,
+    "sha256": "e96aafcfc8033286b542d5cf3c63a4e0569f7b72f74b6e44c1589b550fd1d586"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_vendor_dlkm/met_scmi_api.ko",
+    "size": 14976,
+    "sha256": "741d670fa5d8ca0b42978c3198dba3ed12d42910538053482b8baed674f61faf"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_vendor_dlkm/met_sspm_api.ko",
+    "size": 14472,
+    "sha256": "1561c9fa6bd45f81c54130a8e709e14ce734ea3c6630dc40b94ddcac24ba7256"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_vendor_dlkm/met_vcore_api.ko",
+    "size": 14960,
+    "sha256": "4cdf9ab6cf4a36ff3209563e09ba7654db6465eb760a4cfd565a0a60d0e14749"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_vendor_dlkm/metis.ko",
+    "size": 497952,
+    "sha256": "2f2865861a315c8840289f56fc06b4520a031384d6551dd2b3c1bce778ae085e"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_vendor_dlkm/mi_rmap_efficiency.ko",
+    "size": 18000,
+    "sha256": "bc269470cecc5a892f0b13fae8bf2a72e5655e4cf75e81a90c5b13f055fc28af"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_vendor_dlkm/mi_schedule.ko",
+    "size": 72568,
+    "sha256": "14e221b56694975fd0e4dba4eebc2a523239929a982d6f6bfb80a7cd1daa3abd"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_vendor_dlkm/mi_thermal_message.ko",
+    "size": 39808,
+    "sha256": "aad5106c5c94473521bbcf2f6b964a7bd5268ad0b094e8d6a3d1edf6aed64851"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_vendor_dlkm/mi_wmark.ko",
+    "size": 17192,
+    "sha256": "a0e676d9c2a43ba89d003c1518abffc1c3c7a0927c8b73b6539b5b608a505d72"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_vendor_dlkm/millet_binder.ko",
+    "size": 22344,
+    "sha256": "835a1a1f34c95b1b12def9c50d57a5ed912b770816e66a361624a06d60febb12"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_vendor_dlkm/millet_core.ko",
+    "size": 37288,
+    "sha256": "2cb4ec3b4b723dbf21ec2b8de2738c450de0e35acd9abc023afc143563c2a4ec"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_vendor_dlkm/millet_hs.ko",
+    "size": 13432,
+    "sha256": "8da822dd639fbf17aa5956ef89e0347749333492b6b4720970d5c40fdf404b89"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_vendor_dlkm/millet_oem_cgroup.ko",
+    "size": 13032,
+    "sha256": "389f1179a7e17644301088d472660f02826b927466889161bf42fac58af07206"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_vendor_dlkm/millet_pkg.ko",
+    "size": 18896,
+    "sha256": "bb91439477bbce1dad6736474a6082b4a77ed735fcaced72d1e0e4e7e46b5b27"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_vendor_dlkm/millet_sig.ko",
+    "size": 16240,
+    "sha256": "1136a59730be641edca2d4933f61069cd7ce06ac401cf02d36e112c9f8548e89"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_vendor_dlkm/modules.alias",
+    "size": 15646,
+    "sha256": "d2af2d3315e64928df73156533d3389e636f9479e3e7192846416ba1461a82e9"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_vendor_dlkm/modules.dep",
+    "size": 42185,
+    "sha256": "61f6a520227ac01c4b55d17002d49cb956a54876c9ee6f94c182f1796c1cbc43"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_vendor_dlkm/modules.load",
+    "size": 3099,
+    "sha256": "244c6d8a9b555e2cc5364399957e6a4c234f07be6427b72b13e2c7eb046a5eac"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_vendor_dlkm/modules.softdep",
+    "size": 300,
+    "sha256": "d3f2b4c468193c9e5efdb430a20dbe5e9c3296e2663e53755a0181ff8a778bb3"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_vendor_dlkm/mt6358-accdet.ko",
+    "size": 91384,
+    "sha256": "ca2a23d234b5c4082d7ead20c7df32cdb13f84e74a2401160d912649a8b2f42a"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_vendor_dlkm/mt6789-mt6366.ko",
+    "size": 55832,
+    "sha256": "5cee706658028a787c0bbce10d200bcd15e8a9683db4f2382ac88f12e4133d54"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_vendor_dlkm/mtk-btcvsd.ko",
+    "size": 48256,
+    "sha256": "5c62ee602fd940a5e521488b41e3225161de7d7a3cc2f76d2ef5c82762dcb7f4"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_vendor_dlkm/mtk-composite.ko",
+    "size": 23048,
+    "sha256": "abd2309bf82e775aebef51de89bf9573bc36f4dbe3dd0969ca5ccfa7f759f7f0"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_vendor_dlkm/mtk-cqdma.ko",
+    "size": 38776,
+    "sha256": "e38def938d00e0d7519218cf297a4da5660f4f6bb7a15f6a03d51f00f9924852"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_vendor_dlkm/mtk-dvfsrc-start.ko",
+    "size": 15192,
+    "sha256": "2deb5f07cbbd6265c5a942520ec1573360ed98b19a5844e9dc6ea5bb383d9445"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_vendor_dlkm/mtk-lpm-dbg-common-v1-legacy.ko",
+    "size": 161128,
+    "sha256": "2dc497521817ca17eafba44a85a22209990ef6967a8f05d508b1daffd74735b0"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_vendor_dlkm/mtk-lpm-dbg-mt6789-legacy.ko",
+    "size": 81360,
+    "sha256": "9a1a4aeb4d6a6e260767befb67a14a39df60ed5614eac88d990a9a314d890dc1"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_vendor_dlkm/mtk-lpm-legacy.ko",
+    "size": 103592,
+    "sha256": "a6d46bbec4c912880634d5e08dd18a2cebd15e3c68f52bef6243336c5ef93afd"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_vendor_dlkm/mtk-lpm-plat-v1-legacy.ko",
+    "size": 38456,
+    "sha256": "ad0867da742d8db0bfe29097438d0549e24124d23c27b50710fd0c6d6a547377"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_vendor_dlkm/mtk-mbox.ko",
+    "size": 62088,
+    "sha256": "f2614a0fed8f728311bcb321a8938fa1299b3823b7b3f8375ce4fa7a504c2ab0"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_vendor_dlkm/mtk-pm-domain-disable-unused.ko",
+    "size": 13312,
+    "sha256": "a6edd8bc5b8b7e00191f79b654b6929eef0eed4f30a778d917cca4dda90465da"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_vendor_dlkm/mtk-pwm.ko",
+    "size": 78184,
+    "sha256": "3ec406448323d1b8ef613a05887304d2aaa761582378a1934ebb95fefd6b81c3"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_vendor_dlkm/mtk-scp-audiocommon.ko",
+    "size": 70584,
+    "sha256": "da418178013905b8dfa7d77adaf1153758709a9682ae4a691fc7cbf026a2b9c7"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_vendor_dlkm/mtk-scp-ultra.ko",
+    "size": 17480,
+    "sha256": "18e540144e32fcca984d3fc0b39eae946909fa1ec86e7f790548a3fbebf73463"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_vendor_dlkm/mtk-scp-vow.ko",
+    "size": 13928,
+    "sha256": "4b11220501971fd4d44afe7891bf81d06f32370eb7fa0da7af3b9078530dfed6"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_vendor_dlkm/mtk-sp-spk-amp.ko",
+    "size": 25640,
+    "sha256": "ba2062baddbe3ebed531b9687df7a9b14b2e61414c03059520d4a51fef9b2617"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_vendor_dlkm/mtk-ssc-dbg-v2.ko",
+    "size": 18808,
+    "sha256": "4ab1d3dac124f61794ed5d8a8be6210b4cd019e108dbf48d0f116c09ebb23e93"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_vendor_dlkm/mtk-ssc.ko",
+    "size": 29072,
+    "sha256": "c8f293625f3ce0b1e79a2228b89e57423ec61fc6385b609cbaf1350ec9a0a75e"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_vendor_dlkm/mtk-swpm-dbg-common-v1-legacy.ko",
+    "size": 19320,
+    "sha256": "2b84a00308f5cf2d75b2da1b533aaaad4696f1daf5fd577d0a3c9f8310b97711"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_vendor_dlkm/mtk-swpm-dbg-v6789.ko",
+    "size": 65896,
+    "sha256": "dd5337cbd3ed8247aac17cecd9140b21daa4d80333eda0df55ebb596e4f74e17"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_vendor_dlkm/mtk-swpm-legacy.ko",
+    "size": 43152,
+    "sha256": "503185c7eed9f70c44501bacc6f88993921bfcd08bec51f8dc1a09429cef5486"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_vendor_dlkm/mtk-vcodec-common.ko",
+    "size": 157072,
+    "sha256": "615a8fe742e69c0d5b09a9ce2dd2ad9e503615bb2c93479da7a576fcf5d03ae3"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_vendor_dlkm/mtk-vcodec-dec.ko",
+    "size": 500816,
+    "sha256": "d13e30c69b470b50d19fa59753fe8f318731260584eaa6c3d0d91c9b85391f61"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_vendor_dlkm/mtk-vcodec-enc.ko",
+    "size": 477240,
+    "sha256": "60aa324fba8eec81a95f84611858d5e149943b4185fbe986c19649a6f41fb59d"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_vendor_dlkm/mtk-vcodec-sys-api.ko",
+    "size": 12688,
+    "sha256": "4b792fab1157f3fba552386a3b807937870f0ccb1a9a773329dd03e49493c2c2"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_vendor_dlkm/mtk-vcu.ko",
+    "size": 166808,
+    "sha256": "12d8dbb55bf04fab39da3a4620e053de2cc358c416536d502b730638025eb88c"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_vendor_dlkm/mtk-vow.ko",
+    "size": 145576,
+    "sha256": "7047d4c2d97760c712fb005755fc96c6ece483e395cf92c3082be290fb3731a4"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_vendor_dlkm/mtk_apu_power_throttling.ko",
+    "size": 25752,
+    "sha256": "23ac562dfe2e76a91cd6dedb27b82aff62bfb11ac0c317bc87f27722249a966e"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_vendor_dlkm/mtk_battery_oc_throttling.ko",
+    "size": 48408,
+    "sha256": "58c1fca915c49e666b82cf629e1a42181f142a8177d4e44d8f130f6b4a0669f2"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_vendor_dlkm/mtk_bp_thl.ko",
+    "size": 49240,
+    "sha256": "63d791691c5b9127e210d1fe158e074763a8086247cd55a3ce155b80c93b7191"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_vendor_dlkm/mtk_cm_ipi_legacy_v1.ko",
+    "size": 16632,
+    "sha256": "3ae73e5e634f7d3cca06167a7ead9cfda574a302e9cb249a130ed11ffdd7e351"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_vendor_dlkm/mtk_cm_mgr_legacy_v1.ko",
+    "size": 74824,
+    "sha256": "f2056ee82212bce149d9c0dfae18988ea53450b3cbb1c4830f3ef33926c3aecf"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_vendor_dlkm/mtk_cm_mgr_mt6789.ko",
+    "size": 32344,
+    "sha256": "3f6efc4cb43f3c0b40e32a7faa3fb59d52415597ff75a2e2e80c041cd4ddbdd9"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_vendor_dlkm/mtk_core_ctl.ko",
+    "size": 212144,
+    "sha256": "937e038d7a89a1640eb091414b860052962cfd44688e1ff8074cae995ee37eed"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_vendor_dlkm/mtk_cpu_power_throttling.ko",
+    "size": 76400,
+    "sha256": "e58344ac9152ee70f1d3c14b84e8e77859ffdd419391703e64a7c4bf93d9da0c"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_vendor_dlkm/mtk_disp_sec.ko",
+    "size": 43112,
+    "sha256": "8ebf7838c469f5f45416ed348d0871721bfd2f4a7edb6b6906c439defebc39ae"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_vendor_dlkm/mtk_dynamic_loading_throttling.ko",
+    "size": 36656,
+    "sha256": "1c1ac7390198a953b7f82852ed582acee7074e2695112639e4544b7800a96ab7"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_vendor_dlkm/mtk_fpsgo_v3.ko",
+    "size": 1211872,
+    "sha256": "d40e2499fb964eca34e594ad93b5cc71c8e391643de7fb2679a7818e9917f75b"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_vendor_dlkm/mtk_gpu_hal.ko",
+    "size": 61624,
+    "sha256": "ba957a830ac103714a9abf8bb393bb9367c1b9f59baa8b33d8b705f1cb6b509a"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_vendor_dlkm/mtk_gpu_power_throttling.ko",
+    "size": 60320,
+    "sha256": "0bc161622b1baa293a34c8c0bbb49d01bb7d7b953b93ac5d13f9381b10de99c1"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_vendor_dlkm/mtk_gpu_qos.ko",
+    "size": 35224,
+    "sha256": "a92edd7acae12707f4eb1052c9a623ceb4633dcd55db6a0c69789f0cca919d97"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_vendor_dlkm/mtk_gpufreq_mt6789.ko",
+    "size": 114328,
+    "sha256": "ba1fd59b79e91cbf1bbba0c89591d291a07fd1c162c2dd241c2d93f39aa63b4b"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_vendor_dlkm/mtk_gpufreq_wrapper_legacy.ko",
+    "size": 103856,
+    "sha256": "9e7ef2e2a0549ff82ece79d2f975028f71c5cecfda708df79681b34552d29703"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_vendor_dlkm/mtk_heap_debug.ko",
+    "size": 120576,
+    "sha256": "0e6226e771e560a7f11209239729a1976298913f902d5b4e2e48a5d84aec4221"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_vendor_dlkm/mtk_ioctl_powerhal.ko",
+    "size": 25936,
+    "sha256": "2e85b94ce01bcc345f709547085330c4b00c890495d99d70064a1a3a936d8865"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_vendor_dlkm/mtk_ioctl_touch_boost.ko",
+    "size": 16240,
+    "sha256": "35acf197ac2df34964f6a22686d6277d7bc18f62116da6b8f32a3847e4ec5a9e"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_vendor_dlkm/mtk_irtx_pwm.ko",
+    "size": 17584,
+    "sha256": "f62ca62d1332d1edf5293bc18e3096714be19eebf88d1e3d779764e725c84bb5"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_vendor_dlkm/mtk_jpeg.ko",
+    "size": 109752,
+    "sha256": "57fceaa775c3e0423d9f14634c4ca62315fd33624158d01ef148d45133f22914"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_vendor_dlkm/mtk_low_battery_throttling.ko",
+    "size": 122488,
+    "sha256": "b8727ea2e35654ea1203f2706b7b6a6577d39856f903771ae7f7fec2a5d533c2"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_vendor_dlkm/mtk_md_power_throttling.ko",
+    "size": 30872,
+    "sha256": "d6cb6868c056c5426e9fb9c15122572e0d3c3e403a0c9c9d506ba92fd2b9cc94"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_vendor_dlkm/mtk_mdpm.ko",
+    "size": 150576,
+    "sha256": "56f1b41a9f0ff1533841a26c70cbad4ed29636adb1ec255f022c5e9a42d12b5c"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_vendor_dlkm/mtk_pbm.ko",
+    "size": 53376,
+    "sha256": "e63482a58cf8af64d1510474f790b0462db283f2620f7d6bc273c49d096f7402"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_vendor_dlkm/mtk_peak_power_budget.ko",
+    "size": 188952,
+    "sha256": "7e439241e54d35cb3b226e0b5c9ecc230b5e40ef5a66d85b18e5881c7dd40625"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_vendor_dlkm/mtk_perf_common.ko",
+    "size": 123648,
+    "sha256": "9f9dbe9caa5808427b14186638002fc05c6daeb0969e1b886cc804231eda71d4"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_vendor_dlkm/mtk_perf_ioctl.ko",
+    "size": 43232,
+    "sha256": "19629f64c4d5906441b7fa078d870d33cc7be883366e108103c1d3ebabbc7b5a"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_vendor_dlkm/mtk_qos.ko",
+    "size": 63232,
+    "sha256": "34e6103ff9c15dd8fe86e863bc3eec04ff345922b877ecd01f7d57cd0212b54a"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_vendor_dlkm/mtk_rpmsg_mbox.ko",
+    "size": 20328,
+    "sha256": "620ac1978f78616411e3dba872f4f3b41b7c8dda2e6cb9676ede68620cfeffca"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_vendor_dlkm/mtk_sec_heap.ko",
+    "size": 85136,
+    "sha256": "331a2336fba4793a3ad61c690906bd96c4a978a9490e07371d9f8cc33b39b776"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_vendor_dlkm/mtk_tinysys_ipi.ko",
+    "size": 33384,
+    "sha256": "36c3c54a003adf03d7af8d3751d68f85342d793ce97c3fc3c0a62294f47c5ad3"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_vendor_dlkm/mtk_u_ether.ko",
+    "size": 71520,
+    "sha256": "d4f83ba3689d73c2286a4fac669520b498b45b7f0518e49cec8478c9ef337fe5"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_vendor_dlkm/mtk_usb_f_rndis.ko",
+    "size": 75752,
+    "sha256": "878b33e41be8803b26e046694eea16a99946186b7c86169fb4143759d98b49de"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_vendor_dlkm/musb_boost.ko",
+    "size": 64488,
+    "sha256": "4287ef840fa9c5d8713f838bb97a9f4dcceba264d19ad6132113d9134132fdb4"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_vendor_dlkm/nfc_i2c.ko",
+    "size": 53776,
+    "sha256": "131bed067a6e02839e0debfd076bf7ac1aef4e3ead74d315b935ed4ed0722d7f"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_vendor_dlkm/perf_common_v.ko",
+    "size": 13256,
+    "sha256": "85a2624102ae5b6df7622769ef66b1f7238f68ca7373936e27dca59fdc58b116"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_vendor_dlkm/perf_helper.ko",
+    "size": 55984,
+    "sha256": "91debf220cab33ddf917f2fec8208f85ae3b735480f4eefc6f58b6c8ae9f0ade"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_vendor_dlkm/pmic_temp.ko",
+    "size": 37544,
+    "sha256": "f41aedc1ff7ed9dab084ab669f8d2f977318baee4b4d9bbd0ca40b3e9b48b01c"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_vendor_dlkm/pmsr.ko",
+    "size": 25944,
+    "sha256": "aad722e4a9015ff55c2de97614c08aa26721c19a7868950c1598009b0d1c7040"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_vendor_dlkm/powerhal_cpu_ctrl.ko",
+    "size": 71536,
+    "sha256": "5c1a577685f85b6b475b5a5d697e179905bf0a649b54403a13258438ef35f2df"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_vendor_dlkm/reboot-mode.ko",
+    "size": 18304,
+    "sha256": "3e8153801d2df3f4ef75a437df0af6305f1ba03cf05cf94de4e57e3bf0dcf71d"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_vendor_dlkm/rfkill.ko",
+    "size": 63393,
+    "sha256": "be794c8716a939008aec4207837f027b206061609ea66023c72ae19699bafedc"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_vendor_dlkm/richtek_spm_cls.ko",
+    "size": 30928,
+    "sha256": "b7c38d015f57175fa5a7ebd162de168712bcd72ef578b123bfd9c0620816f516"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_vendor_dlkm/rps_perf.ko",
+    "size": 14320,
+    "sha256": "7e2ad9d9cbbe9228393795d59b73307b30cc3bf4a60c2fd749c0818cd3a8c0f9"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_vendor_dlkm/scheduler.ko",
+    "size": 945600,
+    "sha256": "fea78f0ec98c87f0a05cc900ea4bf33126787baae275cb38effb0be11f42bccc"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_vendor_dlkm/scp.ko",
+    "size": 394696,
+    "sha256": "ed0d128e5b071be9f71e6b520e94131f119e6fbc1fdbb5f4280d756960d8e392"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_vendor_dlkm/sec.ko",
+    "size": 50360,
+    "sha256": "e806d7c4db9b2046c85fefa5d6f1675f4eeadfd9434f6b28ce2f1231ec1501af"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_vendor_dlkm/sensorhub.ko",
+    "size": 135120,
+    "sha256": "2581a2f5a2747ba33a769e8425588a4a7f3f75555d6b60c1b1054da0a0b6dd0b"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_vendor_dlkm/simtray.ko",
+    "size": 15536,
+    "sha256": "f7e4e33d0e3b6f4435bd36e2dfb28d7996a0475be4bd1a4a15e810bc4bf6e3f3"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_vendor_dlkm/snd-soc-audiodsp-common.ko",
+    "size": 220664,
+    "sha256": "5f47441f4cc5299e44ead90c71181fc05b1840218ed84cc17b5b5b77a18ba656"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_vendor_dlkm/snd-soc-aw87xxx.ko",
+    "size": 153200,
+    "sha256": "e8632fc7243c1e7e2ec6ea193d5a1ae3772e56caf7d7601b12ea8af02f77478b"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_vendor_dlkm/snd-soc-fs1815.ko",
+    "size": 107080,
+    "sha256": "1b53b83fa7478c18e879dab080291b2a76f9a1b418bdc8fe05aab8aadf301f4a"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_vendor_dlkm/snd-soc-mt6366.ko",
+    "size": 260968,
+    "sha256": "5075d5a38568a87f09438b173d81a0978a4cf1384d61be5065efd30cef9e794d"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_vendor_dlkm/snd-soc-mt6789-afe.ko",
+    "size": 533968,
+    "sha256": "7f96476dc99f300c1ecec82b00f3280be0b8c1cd4792cf3373a9655394671199"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_vendor_dlkm/snd-soc-mtk-common.ko",
+    "size": 122288,
+    "sha256": "d9b4bb98e0b75bc4d76d0cb5d2ff5f405d1e2f9ca772cfc0a26bf86e570133c8"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_vendor_dlkm/snd-soc-mtk-scp-ultra.ko",
+    "size": 74048,
+    "sha256": "1bdd270a15b467cb5decb291537fe5e9b01c336e128ed9da9ca0dca5c5c83cb5"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_vendor_dlkm/snd-soc-rt5512.ko",
+    "size": 65128,
+    "sha256": "e4ccbf62c75e5cd1c8507bfccfc0c61286437132b1e6dc3c71c9094b209d7df5"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_vendor_dlkm/snd-soc-tfa98xx.ko",
+    "size": 304600,
+    "sha256": "9e9d157b3289e8b24767f27fafe26c61d5e976f4c3d06a37c736731ed0c5a29d"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_vendor_dlkm/soc_temp_lvts.ko",
+    "size": 135360,
+    "sha256": "17a1e8b3a7d1ca019b39d91e8a50569e4147425778467ac534821de648433bde"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_vendor_dlkm/sspm_v3.ko",
+    "size": 50488,
+    "sha256": "8e8252cf2682177f69743e045c8bbd76231d30bbb254d438f6eb0666d7ea3ca3"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_vendor_dlkm/sub2af.ko",
+    "size": 41088,
+    "sha256": "907e2bcdf804e60255edebcffcd39ea5f4f9cf5dcbc3273388facf685c5103e5"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_vendor_dlkm/subaf.ko",
+    "size": 90384,
+    "sha256": "303095435fdafa69ee5889bb5c80319cf80c7a2844fd320a5d6cda84e12e452a"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_vendor_dlkm/switch_class.ko",
+    "size": 22544,
+    "sha256": "24885a9b6c5340815f5518992491eca5516d41f32cce178e722a773c40d55526"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_vendor_dlkm/syscon-reboot-mode.ko",
+    "size": 15688,
+    "sha256": "95f2e14acdd5636dc174c96df1a66774a7ffbf8cb51a37c7815dffce2bc80e33"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_vendor_dlkm/task_turbo.ko",
+    "size": 122824,
+    "sha256": "e6655b42f2625608e16110c74411a932e887ff10d20ad93037e5b0d348688af3"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_vendor_dlkm/thermal-generic-adc.ko",
+    "size": 17608,
+    "sha256": "4fc76295b8c75544575f096dd8cf90e5860f3aa5cc3af80c552b7553a8be8b9a"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_vendor_dlkm/thermal_interface.ko",
+    "size": 158056,
+    "sha256": "331d2bd9f8b6d4132982972749ee65f7e2e7138b80b264f215a5d045bf1163b5"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_vendor_dlkm/thermal_trace.ko",
+    "size": 95472,
+    "sha256": "8173ab115ea8cc49b97c2e1b6f144401bec81951a38fc079da7b661937e15956"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_vendor_dlkm/tms_device_modules.ko",
+    "size": 112760,
+    "sha256": "c2d91c12611a98f2de84ce2f1358aa56686e8bfe51baa0605f71ac5d27127727"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_vendor_dlkm/touch_boost.ko",
+    "size": 69312,
+    "sha256": "39bda3c7dc2bbad113fdd080a12bdb7044cd9dac60725977303379407f06c55a"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_vendor_dlkm/trace_mmstat.ko",
+    "size": 45936,
+    "sha256": "16057b7d1e688190db2bf50f4f0aff910bd7c276b6f77b110b55a5f5354388ba"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_vendor_dlkm/trusted_mem.ko",
+    "size": 158864,
+    "sha256": "4813085edcccfc22b2090e6965ddc7d7d2764f6746edd82eb4f90e6cb4f99e58"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_vendor_dlkm/ts_scp_common.ko",
+    "size": 77664,
+    "sha256": "3310320bdf7cd30ce4544b4256c000b44cf35ce7436073209420e4a03505c73f"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_vendor_dlkm/tui-common.ko",
+    "size": 15264,
+    "sha256": "ec2bfd20ff4cdadb3ea73472178e9c0f62c52e7c67f35c161db0099fd0d930f0"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_vendor_dlkm/uload_ind.ko",
+    "size": 49072,
+    "sha256": "c9825e95151ec599e5499903aa0f1237e2362f157fbb920f9699482b620188d3"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_vendor_dlkm/vdec-fmt.ko",
+    "size": 113696,
+    "sha256": "3509ce4ed7b0d5b2c56398f721f3d41725d83ef2a710336cecf4078439b259fd"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_vendor_dlkm/vip_engine.ko",
+    "size": 194280,
+    "sha256": "95da6f55aed6935c150e79d277c4945b1555445cf87fbf13adc9788f7f2785a4"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_vendor_dlkm/widevine_driver.ko",
+    "size": 25608,
+    "sha256": "9d8368e8b5379dd6e95605733e0cf4772903cec5dba48afe29fcdab8aa1c401a"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_vendor_dlkm/wlan_drv_gen4m_6789.ko",
+    "size": 6198056,
+    "sha256": "059f78cd36bc51deb689a7b8e9885180257d7622bc2c64f644ad49bdab397f4d"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_vendor_dlkm/wmt_chrdev_wifi.ko",
+    "size": 68368,
+    "sha256": "55a9e83c8be1cf65ed01be8d0efc18046417ca599b3713e77518b2cf2f18d30f"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_vendor_dlkm/wmt_drv.ko",
+    "size": 1975840,
+    "sha256": "971690d47a7482a792f617058c1c919682f622ef7f4327d041e8f640cb354066"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_vendor_dlkm/xiaomi.ko",
+    "size": 79880,
+    "sha256": "952ff59589e95744d43eb42d07831da3b81c44c438a6df49d0affe362c320781"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/modules_vendor_dlkm/xiaomi_spi_tee.ko",
+    "size": 58984,
+    "sha256": "acce385e975b45ab15158d7d8dad105d729396fbe4d80e023a70daa7959bba34"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/stock.config",
+    "size": 220147,
+    "sha256": "6f051af2d7defce15515d77cef4b730803b0d9715d7037ddf9e0436a76a44626"
+  },
+  {
+    "path": "device/xiaomi/emerald-kernel/vendor_boot.img",
+    "size": 67108864,
+    "sha256": "43be1b8f18f89edd54801cc8c0703b6b49bca15e2f5aea8f159d7020f8a928c3"
+  },
+  {
+    "path": "vendor/xiaomi/emerald/prebuilt/odm_dlkm.img",
+    "size": 348160,
+    "sha256": "ba242fea7ca3d4b6bfe4ca3a17da455763d81b772f8f645ba286a09377f3f2a8"
+  },
+  {
+    "path": "vendor/xiaomi/emerald/prebuilt/system_dlkm.img",
+    "size": 8044544,
+    "sha256": "ea66be37bc909eb97fb35e89ea9ee98450c2e0c4504581e1b6b34a86ef40f68c"
+  },
+  {
+    "path": "vendor/xiaomi/emerald/prebuilt/vendor.img",
+    "size": 777355264,
+    "sha256": "0f7e8f060547c24733006fdee3c0d12c07b712a60440b1c3218a13008f0d0199"
+  },
+  {
+    "path": "vendor/xiaomi/emerald/prebuilt/vendor_dlkm.img",
+    "size": 15249408,
+    "sha256": "d53b258f0729b217011dd800fda67255bfed2d758ac525bb5a96a08cbd03f7ff"
+  },
+  {
+    "path": "vendor/xiaomi/emerald/vintf/compatibility_matrix.xml",
+    "size": 881,
+    "sha256": "95fb63279b79ae457fda53ec9f1408794a0ea3552ce4d3ff834fae4f65494c20"
+  },
+  {
+    "path": "vendor/xiaomi/emerald/vintf/manifest/android.hardware.audio.effect.service-aidl.xml",
+    "size": 354,
+    "sha256": "d354682402b57cded3aa2e7d6ca1f6e6f71b017cddf97617233eb112466b1754"
+  },
+  {
+    "path": "vendor/xiaomi/emerald/vintf/manifest/android.hardware.audio.service-aidl.xml",
+    "size": 809,
+    "sha256": "dc6cd7c0eb9dcb6bd3b678c56b17777603b0df7a5bec3be74a908a9aa6ac10e9"
+  },
+  {
+    "path": "vendor/xiaomi/emerald/vintf/manifest/android.hardware.bluetooth-service-mediatek.xml",
+    "size": 330,
+    "sha256": "07f3c8c2da2aa6022686d45596ba1782ec19252531ae0f6904b308431069eaa5"
+  },
+  {
+    "path": "vendor/xiaomi/emerald/vintf/manifest/android.hardware.boot-service.mtk.xml",
+    "size": 299,
+    "sha256": "0320dd980dd8ebb91bac8b8164d43fdeeb070fd77191455fce050e2c43b555a9"
+  },
+  {
+    "path": "vendor/xiaomi/emerald/vintf/manifest/android.hardware.drm-service.clearkey.xml",
+    "size": 293,
+    "sha256": "61d138658fc2deed1ae0913b20ddb94414a60101ce0bbbbd2e63ab994fe9983a"
+  },
+  {
+    "path": "vendor/xiaomi/emerald/vintf/manifest/android.hardware.gatekeeper-service.mitee.xml",
+    "size": 305,
+    "sha256": "c8b59613d2c4b4e9dd27799c59a87f542e703b85ea5ea43649012b9bc843457d"
+  },
+  {
+    "path": "vendor/xiaomi/emerald/vintf/manifest/android.hardware.health-service.example.xml",
+    "size": 313,
+    "sha256": "6b9d7cc55c693c8ddd00fc1d972c1a878801765b4d13f18eb23e953db4c19f5e"
+  },
+  {
+    "path": "vendor/xiaomi/emerald/vintf/manifest/android.hardware.ir-service.example.xml",
+    "size": 276,
+    "sha256": "decf833ede20d21af061800a633e9b0911bca9ef1c475372e0d6732f2c1131fb"
+  },
+  {
+    "path": "vendor/xiaomi/emerald/vintf/manifest/android.hardware.security.keymint-service.mitee.xml",
+    "size": 527,
+    "sha256": "0ebde26e540720160c80270ca76d579a358f8d6396ca2a10eddfac8702de0d62"
+  },
+  {
+    "path": "vendor/xiaomi/emerald/vintf/manifest/android.hardware.security.secureclock-service.mitee.xml",
+    "size": 318,
+    "sha256": "1b0877d4fbbb44e8ebbf52eb1765c4d5741fb7be0de0508491c3f92ab724f1da"
+  },
+  {
+    "path": "vendor/xiaomi/emerald/vintf/manifest/android.hardware.security.sharedsecret-service.mitee.xml",
+    "size": 321,
+    "sha256": "dc441a17abc022e0d01e3399bb7d07c93f424ea5c46e0aa9b87cef1504ddbb45"
+  },
+  {
+    "path": "vendor/xiaomi/emerald/vintf/manifest/android.hardware.sensors-multihal.xml",
+    "size": 311,
+    "sha256": "fcc6446c3f5a1255e423a58305924c094990acbc34c297469a0d52b097108ed3"
+  },
+  {
+    "path": "vendor/xiaomi/emerald/vintf/manifest/android.hardware.usb-aidl-service.mediatek.xml",
+    "size": 316,
+    "sha256": "2de0119cac3ebb7b9924e26aee55db3e662790395f9dd4d987edf12c9e542f10"
+  },
+  {
+    "path": "vendor/xiaomi/emerald/vintf/manifest/android.hardware.usb.gadget-aidl-service.mediatek.xml",
+    "size": 314,
+    "sha256": "6f097b7f4181938e3c1761a1949c1c89a2d3483e15b9feef6222c45617a3c95d"
+  },
+  {
+    "path": "vendor/xiaomi/emerald/vintf/manifest/android.hardware.wifi-service.xml",
+    "size": 297,
+    "sha256": "b0244c7741b58325669b372154776f5b800f6c19c73f08688ad1aaa45ba596a8"
+  },
+  {
+    "path": "vendor/xiaomi/emerald/vintf/manifest/android.hardware.wifi.hostapd.xml",
+    "size": 304,
+    "sha256": "2bb8b7148536575a9022ad2bb008a02ed2f0fbcec341b0efbbc5f59e470e8881"
+  },
+  {
+    "path": "vendor/xiaomi/emerald/vintf/manifest/android.hardware.wifi.supplicant.xml",
+    "size": 332,
+    "sha256": "caf23fceed52948fa0b76895e181c0245f7d3e4ec62c81cc1236dd24f66b46c2"
+  },
+  {
+    "path": "vendor/xiaomi/emerald/vintf/manifest/bluetooth_audio.xml",
+    "size": 370,
+    "sha256": "bef7a5962d43eade8edf1a5e0d937d64b4be744a34b182ba20440f3356ec4f27"
+  },
+  {
+    "path": "vendor/xiaomi/emerald/vintf/manifest/CommandService.xml",
+    "size": 286,
+    "sha256": "7ba44059efc22ed827996b0e055681d481ffb13d0999ca0e7b9ee34e77137c9a"
+  },
+  {
+    "path": "vendor/xiaomi/emerald/vintf/manifest/dms-service.xml",
+    "size": 240,
+    "sha256": "120ace26af893448224b09490738d1a75c136d45a4f691f403d6ed4ff6498a88"
+  },
+  {
+    "path": "vendor/xiaomi/emerald/vintf/manifest/dumpstate-xiaomi.xml",
+    "size": 274,
+    "sha256": "d61b519b6bfe56906721cbf729c7632b4ecdd8ed8e6858c23d94160393a68e27"
+  },
+  {
+    "path": "vendor/xiaomi/emerald/vintf/manifest/em_hal_service.xml",
+    "size": 317,
+    "sha256": "1091a67d481e13c8ebf08cff1beb4ce84d592a0257fd0f6057f3c6e3787f2e57"
+  },
+  {
+    "path": "vendor/xiaomi/emerald/vintf/manifest/FastSwitch.xml",
+    "size": 327,
+    "sha256": "5ad7742c993241626f89874d5f9ab2a2a26cbf121e6ba1903ed18686d26fcb36"
+  },
+  {
+    "path": "vendor/xiaomi/emerald/vintf/manifest/fingerprint-odm.xml",
+    "size": 329,
+    "sha256": "0db3b7efa060450865ee4e37a0f54614a8f1cb7e3d686e998bf2de188e8ebdde"
+  },
+  {
+    "path": "vendor/xiaomi/emerald/vintf/manifest/fp-aidl.xml",
+    "size": 448,
+    "sha256": "95c73ece64da411158ae3493de9eaadf02a9492d985aec46e1961858c82ebd3e"
+  },
+  {
+    "path": "vendor/xiaomi/emerald/vintf/manifest/gnss-default.xml",
+    "size": 296,
+    "sha256": "7cac678ce9e399b54870aaaac5d3760cc43775f3a0a7af8c8a55eb69d975d9ce"
+  },
+  {
+    "path": "vendor/xiaomi/emerald/vintf/manifest/gnss-mtk.xml",
+    "size": 303,
+    "sha256": "cdaab24135495c2e06fdfab52ff74f5ba2f61957907a643ef0fdc0e82cccac18"
+  },
+  {
+    "path": "vendor/xiaomi/emerald/vintf/manifest/lights-mtk-default.xml",
+    "size": 311,
+    "sha256": "2da4c6666cf3c247dd78d6f44657e5932b5d9de1459bcc879571318725ef94bb"
+  },
+  {
+    "path": "vendor/xiaomi/emerald/vintf/manifest/manifest_allocator.xml",
+    "size": 375,
+    "sha256": "337ff8da3bc64194552b037019c06596ce85884e5786f98cf0d9105fbbb3e9ce"
+  },
+  {
+    "path": "vendor/xiaomi/emerald/vintf/manifest/manifest_cameraprovider.xml",
+    "size": 295,
+    "sha256": "d9ae79a8cef812889ecc2fcbe2c8e884ad529f4e9c16a2de3dd38d71684348ed"
+  },
+  {
+    "path": "vendor/xiaomi/emerald/vintf/manifest/manifest_hwcomposer.xml",
+    "size": 215,
+    "sha256": "78be48965ea23bb829ba95bce15ee94be740ff2227413578a9fdb9b2db520c3f"
+  },
+  {
+    "path": "vendor/xiaomi/emerald/vintf/manifest/manifest_isphal.xml",
+    "size": 296,
+    "sha256": "5bd62055626bfe638023dc22136a5a6c47015efe85d159234b2bdf0c4d0f090b"
+  },
+  {
+    "path": "vendor/xiaomi/emerald/vintf/manifest/manifest_media_c2_default.xml",
+    "size": 219,
+    "sha256": "0bc6245129fede3eb6c344d8b73d611649c3b161a39a4118e51c95900d7ff059"
+  },
+  {
+    "path": "vendor/xiaomi/emerald/vintf/manifest/manifest_mtkblackbox.xml",
+    "size": 342,
+    "sha256": "554608a4c2bc166e4908261dacbbbc8f5039327404a5bcdd0106612b38afe34e"
+  },
+  {
+    "path": "vendor/xiaomi/emerald/vintf/manifest/manifest_vendor.xiaomi.hardware.cld_aidl.xml",
+    "size": 310,
+    "sha256": "f34495e90c9e911363a4cded4ec64d733fa06c478a48289a5f646fb4d12cb045"
+  },
+  {
+    "path": "vendor/xiaomi/emerald/vintf/manifest/mapper.mediatek.xml",
+    "size": 313,
+    "sha256": "6876c18bb8bcbc27c8fd690cdfb6e24c7ab93812ecef5d5635844ca365c11b12"
+  },
+  {
+    "path": "vendor/xiaomi/emerald/vintf/manifest/memtrack-mediatek.xml",
+    "size": 285,
+    "sha256": "61fce3c7c184596862b3a5e230cdf6bf88255f9e3b6428f02c08392f95c6738f"
+  },
+  {
+    "path": "vendor/xiaomi/emerald/vintf/manifest/mrm.xml",
+    "size": 647,
+    "sha256": "549cccf0635da27c71ef87f3ecccab19755158789fe21926d00d22c9f341dc49"
+  },
+  {
+    "path": "vendor/xiaomi/emerald/vintf/manifest/mtk_lbs_service.xml",
+    "size": 1416,
+    "sha256": "c1df37b74443d19720f55fcf2987f5dc4306ec11275220a10c7b1f6ec578f829"
+  },
+  {
+    "path": "vendor/xiaomi/emerald/vintf/manifest/mtkgnss-batching.xml",
+    "size": 312,
+    "sha256": "636c08d5fff3b9fd95b0046035270e25637bf71f3661dc26a2d942ed8622d99f"
+  },
+  {
+    "path": "vendor/xiaomi/emerald/vintf/manifest/mtkpower_applist-mtk-default.xml",
+    "size": 362,
+    "sha256": "c1890993b70869e2bd2c2e391c406f45120ceb5fc9014b3c10232636b916d271"
+  },
+  {
+    "path": "vendor/xiaomi/emerald/vintf/manifest/nfc-service-tms.xml",
+    "size": 262,
+    "sha256": "c37e4b34116ded7572d279dc9e95e7491d6cbcd677067b3e36bc466dda9497be"
+  },
+  {
+    "path": "vendor/xiaomi/emerald/vintf/manifest/nfc2-service-nxp.xml",
+    "size": 396,
+    "sha256": "e0f05fbceadc0dc91daa398e81c19be2569db62d9c7985f90651df9857e95a55"
+  },
+  {
+    "path": "vendor/xiaomi/emerald/vintf/manifest/power-mediatek.xml",
+    "size": 471,
+    "sha256": "3a97f5edf6a26e9ecd4b9421bac68f5ca945cf23e840443f0ab3db87a0244508"
+  },
+  {
+    "path": "vendor/xiaomi/emerald/vintf/manifest/thermal-mediatek.xml",
+    "size": 310,
+    "sha256": "d8c364c63b2b16b27f3b9f3db7856793e6d3f7cc317f94caa5f8ebfbae8f8782"
+  },
+  {
+    "path": "vendor/xiaomi/emerald/vintf/manifest/vendor.dolby.media.c2-default-service-dax.xml",
+    "size": 280,
+    "sha256": "335e923efaedfb3069008ca8e59e0dfaa0e8fd12f4ce96ee5b7bafdcbeeaf313"
+  },
+  {
+    "path": "vendor/xiaomi/emerald/vintf/manifest/vendor.xiaomi.hardware.displayfeature_aidl-service.xml",
+    "size": 376,
+    "sha256": "ec0609ba8b2ce11260b6becd76225b88f0cff41d0fa94024414b37712a1e97ea"
+  },
+  {
+    "path": "vendor/xiaomi/emerald/vintf/manifest/vendor.xiaomi.hardware.micharge.xml",
+    "size": 323,
+    "sha256": "e29acc3482cf6a56f35e12eea728d29f2120d1967355f2775f7b6ed323ac2611"
+  },
+  {
+    "path": "vendor/xiaomi/emerald/vintf/manifest/vendor.xiaomi.hardware.misys.common.xml",
+    "size": 397,
+    "sha256": "32ef8df45b21fa9ef2c8fa44b165c316538f778c0a8ca8a23da1744bd811dd03"
+  },
+  {
+    "path": "vendor/xiaomi/emerald/vintf/manifest/vendor.xiaomi.hardware.misys.core.xml",
+    "size": 309,
+    "sha256": "9a8c0b182c569a830b4ffcc8dbf269479f73b19f46c513b8ccffd7a3d2f96828"
+  },
+  {
+    "path": "vendor/xiaomi/emerald/vintf/manifest/vendor.xiaomi.hardware.vibratorfeature.service.xml",
+    "size": 345,
+    "sha256": "bfd6f395f4857c2ab56a1c3a1d548bb2d5418beb3a09115bb5180d7854d3150c"
+  },
+  {
+    "path": "vendor/xiaomi/emerald/vintf/manifest/vendor.xiaomi.hw.touchfeature-service.xml",
+    "size": 323,
+    "sha256": "b2b6ddf9208e6e25b1c38cb66d92f8b4b6f7f0d1c51bc2e4d9e4502457a46c65"
+  },
+  {
+    "path": "vendor/xiaomi/emerald/vintf/manifest/vendor.xiaomi.sensor.citsensorservice.aidl.xml",
+    "size": 334,
+    "sha256": "3b34e854c31924821cc016d4bad8575e4ee41e39c9f7b16f5213ed92e1b8ca9c"
+  },
+  {
+    "path": "vendor/xiaomi/emerald/vintf/manifest.xml",
+    "size": 9986,
+    "sha256": "33d0861b434035a2771f90c24b93701cce546ce52b692c4e4604160f5bd5f171"
+  },
+  {
+    "path": "vendor/xiaomi/emerald/sepolicy/genfs_labels_version.txt",
+    "size": 7,
+    "sha256": "ce5b095f33cfad2ece2557566ec55c87dcb81fb1a275fdc6f032369f1ea4fb9d"
+  },
+  {
+    "path": "vendor/xiaomi/emerald/sepolicy/plat_pub_versioned.cil",
+    "size": 392060,
+    "sha256": "cdd3b4604462543e77b5f3f47e66348f6073af6e60d2be767969d3e016a3729d"
+  },
+  {
+    "path": "vendor/xiaomi/emerald/sepolicy/plat_sepolicy_vers.txt",
+    "size": 7,
+    "sha256": "ce5b095f33cfad2ece2557566ec55c87dcb81fb1a275fdc6f032369f1ea4fb9d"
+  },
+  {
+    "path": "vendor/xiaomi/emerald/sepolicy/precompiled_sepolicy",
+    "size": 1461090,
+    "sha256": "e68c75af023ad1616b974b9781e662c8234164aeb6c788a51a525effbf57bf8e"
+  },
+  {
+    "path": "vendor/xiaomi/emerald/sepolicy/precompiled_sepolicy.plat_sepolicy_and_mapping.sha256",
+    "size": 65,
+    "sha256": "b42d6a0a6c78f3788526d0041569e026b3301ac792ab6808e1e765c17ae450fb"
+  },
+  {
+    "path": "vendor/xiaomi/emerald/sepolicy/precompiled_sepolicy.system_ext_sepolicy_and_mapping.sha256",
+    "size": 65,
+    "sha256": "90469343be3f9f4f3ddc08dcd6c2dcfc63746c09204539c9388734e193ec74c0"
+  },
+  {
+    "path": "vendor/xiaomi/emerald/sepolicy/selinux_denial_metadata",
+    "size": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "vendor/xiaomi/emerald/sepolicy/vendor_file_contexts",
+    "size": 138172,
+    "sha256": "b3f96ffac720600355f5e1ea93a6eadb5a0272948da08273248424b55891df82"
+  },
+  {
+    "path": "vendor/xiaomi/emerald/sepolicy/vendor_hwservice_contexts",
+    "size": 5061,
+    "sha256": "dcff60d9e13e9b35c6ba45a3e364eb0fa2f37c16592f2e84e3ec1a4edd13be41"
+  },
+  {
+    "path": "vendor/xiaomi/emerald/sepolicy/vendor_keystore2_key_contexts",
+    "size": 937,
+    "sha256": "ca9335c1419c0e258400f921da3d032f867c5e7e8b18dcfa5cda4943acfc7a75"
+  },
+  {
+    "path": "vendor/xiaomi/emerald/sepolicy/vendor_mac_permissions.xml",
+    "size": 2429,
+    "sha256": "c62c3c4621b17338db0f12b630711d0aa4e068e62141e82166fa723e1a110e4a"
+  },
+  {
+    "path": "vendor/xiaomi/emerald/sepolicy/vendor_property_contexts",
+    "size": 71612,
+    "sha256": "0fe921e8a509ad0a1cc250f5d55c8817e8b462ee1c994bc0cd3cf57c4dbe8aa4"
+  },
+  {
+    "path": "vendor/xiaomi/emerald/sepolicy/vendor_seapp_contexts",
+    "size": 324,
+    "sha256": "ec116cba0b47793a3a02af26597a3c1aa24205d6582d17e805b4c30d170df699"
+  },
+  {
+    "path": "vendor/xiaomi/emerald/sepolicy/vendor_sepolicy.cil",
+    "size": 1533462,
+    "sha256": "06d6cc724d79c4eefbd1e9b2ab9921103a326d3f26d2686023c0dba42aac1d81"
+  },
+  {
+    "path": "vendor/xiaomi/emerald/sepolicy/vendor_service_contexts",
+    "size": 17398,
+    "sha256": "3b674bce42b6b9fa2254f6e079db55b1de37c7ef22c45b00b649c3e5ddd8075e"
+  },
+  {
+    "path": "vendor/xiaomi/emerald/sepolicy/vendor_tee_service_contexts",
+    "size": 935,
+    "sha256": "2dac54d55e43aa2fd8f81bd58c32e394955d1070b8793b1357cc8b43bcb0f304"
+  },
+  {
+    "path": "vendor/xiaomi/emerald/sepolicy/vndservice_contexts",
+    "size": 2219,
+    "sha256": "d7c0dc47affeafb15de28a93aa0abf5199572c85872a0d57bf52639d31b12466"
+  },
+  {
+    "path": "vendor/xiaomi/emerald/validation/apex/com.android.hardware.cas.apex",
+    "size": 352256,
+    "sha256": "64c78b39b3ee2d83e781b07be7a57ebe04a53e3758c031780fba95707351bda0"
+  },
+  {
+    "path": "vendor/xiaomi/emerald/validation/apex/com.google.android.widevine.nonupdatable.apex",
+    "size": 5455872,
+    "sha256": "fa13a4d3e7940b2a273001b579b2b3a550b904e7478800124e9446e87d62c252"
+  },
+  {
+    "path": "vendor/xiaomi/emerald/validation/vendor-build.prop",
+    "size": 34994,
+    "sha256": "6b869e1eaf65eb8418d7e481059237ccb8fb48941f39a3a1878426e5ebf44eda"
+  },
+  {
+    "path": "device/xiaomi/emerald/sepolicy/stock-inputs/mapping.cil",
+    "size": 41465,
+    "sha256": "998a17272155587dd8e02aee72dcd95e191dae897368f2b48251f5f9638b654f"
+  },
+  {
+    "path": "device/xiaomi/emerald/sepolicy/stock-inputs/plat-mapping.cil",
+    "size": 229372,
+    "sha256": "4a8e7712c941ee0fff52a13bf2187284d93a7966cec979f2d324f7ed841ceb3e"
+  },
+  {
+    "path": "device/xiaomi/emerald/sepolicy/stock-inputs/plat.cil",
+    "size": 2338664,
+    "sha256": "39c824e94b042866c8935ca505c7e15e41c04c3ee2a233b8ef77bb66afbe5178"
+  },
+  {
+    "path": "device/xiaomi/emerald/sepolicy/stock-inputs/system_ext.cil",
+    "size": 708142,
+    "sha256": "bff10770a29f62e934ab1220b3a9ccb0727acccb23c1565682a1a385691806cb"
+  },
+  {
+    "path": "device/xiaomi/emerald/sepolicy/stock-inputs/system_ext_file_contexts",
+    "size": 18910,
+    "sha256": "5360979f22134c9c5050b3302163ebf3a93f0b4055e7cd57214ea082bfeeb636"
+  },
+  {
+    "path": "device/xiaomi/emerald/sepolicy/stock-inputs/system_ext_hwservice_contexts",
+    "size": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "device/xiaomi/emerald/sepolicy/stock-inputs/system_ext_property_contexts",
+    "size": 40263,
+    "sha256": "f685c6397630148989b0124b4d84385772442eb929d0442d0925c7c414831545"
+  },
+  {
+    "path": "device/xiaomi/emerald/sepolicy/stock-inputs/system_ext_service_contexts",
+    "size": 17729,
+    "sha256": "c9a48062e08b9491a8195f4925f7016e3740afcdfe9cb2131a09dfccbe2f6177"
+  },
+  {
+    "path": "device/xiaomi/emerald/sepolicy/stock-inputs/vendor-public.cil",
+    "size": 392060,
+    "sha256": "cdd3b4604462543e77b5f3f47e66348f6073af6e60d2be767969d3e016a3729d"
+  },
+  {
+    "path": "device/xiaomi/emerald/sepolicy/stock-inputs/vendor.cil",
+    "size": 1533462,
+    "sha256": "06d6cc724d79c4eefbd1e9b2ab9921103a326d3f26d2686023c0dba42aac1d81"
+  }
+]

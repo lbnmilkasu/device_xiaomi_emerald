@@ -1,0 +1,8 @@
+# SPDX-License-Identifier: Apache-2.0
+# The helper is installed only in recovery. Keep its file label declared for
+# both policy variants so normal-system file_contexts validation also works.
+type emerald_preloader_exec, exec_type, file_type, system_file_type;
+
+recovery_only(`
+    allow recovery emerald_preloader_exec:file { entrypoint execute execute_no_trans read open getattr map };
+')

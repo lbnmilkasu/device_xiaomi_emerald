@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SPDX-License-Identifier: Apache-2.0 -->
+<resources>
+    <!-- Symmetric content spacing around emerald's centered camera and corners. -->
+    <dimen name="rounded_corner_content_padding">40px</dimen>
+    <dimen name="status_bar_clock_end_padding">6dp</dimen>
+    <dimen name="status_bar_padding_start">8dp</dimen>
+    <dimen name="status_bar_icons_padding_start">0dp</dimen>
+    <dimen name="status_bar_padding_end">8dp</dimen>
+    <dimen name="status_bar_icons_padding_end">0dp</dimen>
+    <dimen name="status_bar_padding_top">0dp</dimen>
+</resources>

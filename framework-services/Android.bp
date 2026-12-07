@@ -1,0 +1,22 @@
+// SPDX-License-Identifier: Apache-2.0
+java_library {
+    name: "emerald-mbrain-service",
+    srcs: ["java/**/*.java"],
+    libs: ["services"],
+    installable: true,
+}
+
+java_library {
+    name: "emerald-mtk-service-probe",
+    srcs: ["probe/**/*.java"],
+    installable: true,
+    system_ext_specific: true,
+}
+
+prebuilt_etc {
+    name: "emerald-mbrain-framework-manifest",
+    src: "mbrainj.xml",
+    filename: "mtk-mbrainj-default.xml",
+    sub_dir: "vintf/manifest",
+    system_ext_specific: true,
+}

@@ -1,0 +1,513 @@
+diff --git a/services/surfaceflinger/Android.bp b/services/surfaceflinger/Android.bp
+--- a/services/surfaceflinger/Android.bp
++++ b/services/surfaceflinger/Android.bp
+@@ -44,6 +44,7 @@
+ cc_defaults {
+     name: "libsurfaceflinger_defaults",
+     defaults: [
++        "emerald_sf_library_defaults",
+         "android.hardware.graphics.composer3-ndk_shared",
+         "librenderengine_deps",
+         "libsurfaceflinger_common_deps",
+@@ -311,7 +312,7 @@
+ 
+ cc_binary {
+     name: "surfaceflinger",
+-    defaults: ["libsurfaceflinger_binary"],
++    defaults: ["libsurfaceflinger_binary", "emerald_sf_manifest_defaults"],
+     init_rc: ["surfaceflinger.rc"],
+     srcs: [
+         ":surfaceflinger_binary_sources",
+@@ -423,3 +424,61 @@
+         "statslog_surfaceflinger.cpp",
+     ],
+ }
++
++// Only emerald enables these additions. Other products keep ordinary AOSP SF.
++soong_config_module_type {
++    name: "emerald_sf_defaults_type",
++    module_type: "cc_defaults",
++    config_namespace: "emerald",
++    bool_variables: ["mtk_sf_ext"],
++    properties: ["cflags", "srcs", "vintf_fragment_modules"],
++}
++
++emerald_sf_defaults_type {
++    name: "emerald_sf_library_defaults",
++    soong_config_variables: {
++        mtk_sf_ext: {
++            cflags: ["-DEMERALD_MTK_SF_EXT"],
++            srcs: [":emerald_mtk_sf_ext_sources"],
++        },
++    },
++}
++
++emerald_sf_defaults_type {
++    name: "emerald_sf_manifest_defaults",
++    soong_config_variables: {
++        mtk_sf_ext: {
++            vintf_fragment_modules: ["emerald_mtksf_framework_manifest"],
++        },
++    },
++}
++
++filegroup {
++    name: "emerald_mtk_sf_ext_sources",
++    srcs: ["Emerald/MtkSfExt.cpp"],
++}
++
++vintf_fragment {
++    name: "emerald_mtksf_framework_manifest",
++    src: "Emerald/mtksf_ext.xml",
++}
++
++soong_config_module_type {
++    name: "emerald_sf_test_type",
++    module_type: "cc_test",
++    config_namespace: "emerald",
++    bool_variables: ["mtk_sf_ext"],
++    properties: ["enabled"],
++}
++
++emerald_sf_test_type {
++    name: "emerald_mtk_sf_ext_test",
++    enabled: false,
++    srcs: ["Emerald/MtkSfExt.cpp", "Emerald/MtkSfExtTest.cpp"],
++    header_libs: ["libscheduler_headers", "libcutils_headers"],
++    shared_libs: ["libbinder", "libutils", "liblog"],
++    test_suites: ["device-tests"],
++    soong_config_variables: {
++        mtk_sf_ext: { enabled: true },
++    },
++}
+diff --git a/services/surfaceflinger/Emerald/MtkSfExt.cpp b/services/surfaceflinger/Emerald/MtkSfExt.cpp
+new file mode 100644
+--- /dev/null
++++ b/services/surfaceflinger/Emerald/MtkSfExt.cpp
+@@ -0,0 +1,145 @@
++// SPDX-License-Identifier: Apache-2.0
++// Wire ABI recovered from emerald OS3's mtksf_ext-V7-ndk library.
++// This is a bounded AOSP compatibility implementation, not MTK's compositor.
++#include "MtkSfExt.h"
++
++#include <binder/Binder.h>
++#include <binder/IPCThreadState.h>
++#include <binder/IServiceManager.h>
++#include <binder/Parcel.h>
++#include <binder/Stability.h>
++#include <log/log.h>
++#include <private/android_filesystem_config.h>
++
++#include <cmath>
++#include <cstdint>
++#include <map>
++#include <mutex>
++#include <utility>
++
++namespace android::emerald {
++namespace {
++constexpr char kDescriptor[] = "vendor.mediatek.framework.mtksf_ext.IMtkSF_ext";
++constexpr char kHash[] = "9d7ef11071cddf9ef54ea4e87c81326d15414593";
++constexpr int32_t kVersion = 7;
++constexpr int64_t kMaximumDurationNs = 100000000;
++
++struct DurationPair { int64_t app; int64_t sf; };
++std::mutex gMutex;
++std::map<int64_t, DurationPair> gOverrides;
++
++bool updateDurations(int64_t app, int64_t sf, int64_t hz) {
++    std::lock_guard lock(gMutex);
++    // OS3 clears all per-rate overrides when hz <= 0.
++    if (hz <= 0) {
++        gOverrides.clear();
++        return true;
++    }
++    if (hz > 1000 || app < 0 || sf < 0 || app > kMaximumDurationNs ||
++        sf > kMaximumDurationNs) return false;
++    // A physical handset has few display rates. Bound allocation by bad callers.
++    if (!gOverrides.contains(hz) && gOverrides.size() >= 32) return false;
++    gOverrides.insert_or_assign(hz, DurationPair{app, sf});
++    return true;
++}
++
++class MtkSfExt final : public BBinder {
++public:
++    explicit MtkSfExt(std::function<void()> refresh) : mRefresh(std::move(refresh)) {
++        internal::Stability::markVintf(this);
++    }
++    const String16& getInterfaceDescriptor() const override {
++        static const String16 descriptor(kDescriptor);
++        return descriptor;
++    }
++
++protected:
++    status_t onTransact(uint32_t code, const Parcel& data, Parcel* reply,
++                        uint32_t flags) override {
++        if (code == INTERFACE_TRANSACTION) return BBinder::onTransact(code, data, reply, flags);
++        if (code < FIRST_CALL_TRANSACTION || code > 0x00ffffff) {
++            return BBinder::onTransact(code, data, reply, flags);
++        }
++        if (!data.checkInterface(this)) return PERMISSION_DENIED;
++        if (reply == nullptr || (flags & FLAG_ONEWAY)) return BAD_VALUE;
++        if (code == 0x00ffffff || code == 0x00fffffe) {
++            if (data.dataAvail() != 0) return BAD_VALUE;
++            if (const auto status = reply->writeNoException(); status != OK) return status;
++            return code == 0x00ffffff ? reply->writeInt32(kVersion)
++                                      : reply->writeString16(String16(kHash));
++        }
++        const auto uid = IPCThreadState::self()->getCallingUid();
++        if (uid != AID_ROOT && uid != AID_SYSTEM && uid != AID_GRAPHICS) return PERMISSION_DENIED;
++        bool accepted = false;
++        int64_t first = 0, second = 0, hz = 0;
++        int32_t first32 = 0, second32 = 0;
++        switch (code) {
++            case 1: // setDisplayDejitterConfig(long, long): MTK algorithm unavailable.
++            case 5: // setLatencyHelper(long, long): not equivalent to a duration override.
++                if (data.readInt64(&first) != OK || data.readInt64(&second) != OK) return BAD_VALUE;
++                break;
++            case 2: // setDuration(app ns, SF ns, refresh rate Hz).
++                if (data.readInt64(&first) != OK || data.readInt64(&second) != OK ||
++                    data.readInt64(&hz) != OK) return BAD_VALUE;
++                break;
++            case 3: // OS3 itself reports setPELT32 unsupported (false).
++                if (data.readInt64(&first) != OK) return BAD_VALUE;
++                break;
++            case 4: // OS3 itself returns a frame count of zero.
++                break;
++            case 6: // setCpuPolicyMask(int, int).
++            case 8: // setDisplayDejitterProcessId(int, int).
++                if (data.readInt32(&first32) != OK || data.readInt32(&second32) != OK) return BAD_VALUE;
++                break;
++            case 7: // switchLatchUnsignalConfig(int): MTK-specific reference counting.
++                if (data.readInt32(&first32) != OK) return BAD_VALUE;
++                break;
++            default:
++                return UNKNOWN_TRANSACTION; // No V9 camera crop methods are advertised.
++        }
++        if (data.dataAvail() != 0) return BAD_VALUE;
++        if (code == 2) {
++            accepted = updateDurations(first, second, hz);
++            if (accepted) mRefresh();
++        }
++        if (const auto status = reply->writeNoException(); status != OK) return status;
++        return code == 4 ? reply->writeInt64(0) : reply->writeBool(accepted);
++    }
++
++private:
++    const std::function<void()> mRefresh;
++};
++} // namespace
++
++scheduler::VsyncConfigSet applyDurationOverrides(scheduler::VsyncConfigSet configs,
++                                               nsecs_t vsyncPeriod) {
++    if (vsyncPeriod <= 0) return configs;
++    const auto hz = static_cast<int64_t>(std::llround(1000000000.0 /
++                                                    static_cast<double>(vsyncPeriod)));
++    std::lock_guard lock(gMutex);
++    const auto found = gOverrides.find(hz);
++    if (found == gOverrides.end()) return configs;
++    const auto [app, sf] = found->second;
++    for (auto* config : {&configs.early, &configs.earlyGpu, &configs.late}) {
++        config->appWorkDuration = std::chrono::nanoseconds(app);
++        config->sfWorkDuration = std::chrono::nanoseconds(sf);
++        // Same WorkDuration conversion used by AOSP VsyncConfiguration.
++        config->sfOffset = vsyncPeriod - sf % vsyncPeriod;
++        if (sf >= vsyncPeriod) config->sfOffset -= vsyncPeriod;
++        config->appOffset = vsyncPeriod - (app + sf) % vsyncPeriod;
++    }
++    return configs;
++}
++
++status_t registerMtkSfExt(std::function<void()> refresh) {
++    const sp<IBinder> service = createMtkSfExt(std::move(refresh));
++    const auto status = defaultServiceManager()->addService(
++            String16("vendor.mediatek.framework.mtksf_ext.IMtkSF_ext/default"), service);
++    ALOGI("emerald IMtkSF_ext V7 registration: %d", status);
++    return status;
++}
++
++sp<IBinder> createMtkSfExt(std::function<void()> refresh) {
++    return sp<MtkSfExt>::make(std::move(refresh));
++}
++} // namespace android::emerald
+diff --git a/services/surfaceflinger/Emerald/MtkSfExt.h b/services/surfaceflinger/Emerald/MtkSfExt.h
+new file mode 100644
+--- /dev/null
++++ b/services/surfaceflinger/Emerald/MtkSfExt.h
+@@ -0,0 +1,16 @@
++// SPDX-License-Identifier: Apache-2.0
++#pragma once
++
++#include <functional>
++#include <binder/IBinder.h>
++#include <scheduler/VsyncConfig.h>
++#include <utils/Errors.h>
++
++namespace android::emerald {
++// Called after Scheduler/EventThreads exist. The refresh callback posts work to
++// SF's main thread; Binder threads never mutate Scheduler's private state.
++status_t registerMtkSfExt(std::function<void()> refresh);
++sp<IBinder> createMtkSfExt(std::function<void()> refresh);
++scheduler::VsyncConfigSet applyDurationOverrides(scheduler::VsyncConfigSet configs,
++                                               nsecs_t vsyncPeriod);
++} // namespace android::emerald
+diff --git a/services/surfaceflinger/Emerald/MtkSfExtTest.cpp b/services/surfaceflinger/Emerald/MtkSfExtTest.cpp
+new file mode 100644
+--- /dev/null
++++ b/services/surfaceflinger/Emerald/MtkSfExtTest.cpp
+@@ -0,0 +1,108 @@
++// SPDX-License-Identifier: Apache-2.0
++#include "MtkSfExt.h"
++
++#include <binder/Parcel.h>
++#include <gtest/gtest.h>
++#include <unistd.h>
++
++namespace android::emerald {
++namespace {
++constexpr char kDescriptor[] = "vendor.mediatek.framework.mtksf_ext.IMtkSF_ext";
++
++class MtkSfExtTest : public testing::Test {
++protected:
++    void SetUp() override {
++        if (getuid() != 0 && getuid() != 1000 && getuid() != 1003) {
++            GTEST_SKIP() << "Run on a userdebug device after adb root (endpoint checks caller UID)";
++        }
++        endpoint = createMtkSfExt([this] { ++refreshes; });
++        reset();
++        refreshes = 0;
++    }
++    void TearDown() override { if (endpoint != nullptr) reset(); }
++    void reset() {
++        Parcel data, reply;
++        data.writeInterfaceToken(String16(kDescriptor));
++        data.writeInt64(0); data.writeInt64(0); data.writeInt64(0);
++        EXPECT_EQ(OK, endpoint->transact(2, data, &reply));
++    }
++    sp<IBinder> endpoint;
++    int refreshes = 0;
++};
++
++TEST_F(MtkSfExtTest, MetadataMatchesStockV7) {
++    Parcel version, versionReply, hash, hashReply;
++    version.writeInterfaceToken(String16(kDescriptor));
++    ASSERT_EQ(OK, endpoint->transact(0x00ffffff, version, &versionReply));
++    ASSERT_EQ(0, versionReply.readExceptionCode());
++    EXPECT_EQ(7, versionReply.readInt32());
++    hash.writeInterfaceToken(String16(kDescriptor));
++    ASSERT_EQ(OK, endpoint->transact(0x00fffffe, hash, &hashReply));
++    ASSERT_EQ(0, hashReply.readExceptionCode());
++    EXPECT_EQ(String16("9d7ef11071cddf9ef54ea4e87c81326d15414593"), hashReply.readString16());
++}
++
++TEST_F(MtkSfExtTest, DurationChangesConfigurationAndClearRestoresBaseline) {
++    Parcel data, reply;
++    data.writeInterfaceToken(String16(kDescriptor));
++    data.writeInt64(8000000); data.writeInt64(6000000); data.writeInt64(120);
++    ASSERT_EQ(OK, endpoint->transact(2, data, &reply));
++    ASSERT_EQ(0, reply.readExceptionCode());
++    EXPECT_TRUE(reply.readBool());
++    EXPECT_EQ(1, refreshes);
++    scheduler::VsyncConfigSet baseline{};
++    baseline.hwcMinWorkDuration = std::chrono::nanoseconds(100);
++    const auto changed = applyDurationOverrides(baseline, 8333333);
++    EXPECT_EQ(8000000, changed.late.appWorkDuration.count());
++    EXPECT_EQ(6000000, changed.late.sfWorkDuration.count());
++    EXPECT_EQ(2333333, changed.late.sfOffset);
++    EXPECT_EQ(2666666, changed.late.appOffset);
++    EXPECT_EQ(baseline.hwcMinWorkDuration, changed.hwcMinWorkDuration);
++    EXPECT_EQ(baseline, applyDurationOverrides(baseline, 16666667));
++    reset();
++    EXPECT_EQ(baseline, applyDurationOverrides(baseline, 8333333));
++}
++
++TEST_F(MtkSfExtTest, InvalidAndTrailingInputsDoNotMutateState) {
++    Parcel bad, badReply;
++    bad.writeInterfaceToken(String16(kDescriptor));
++    bad.writeInt64(-1); bad.writeInt64(100); bad.writeInt64(120);
++    ASSERT_EQ(OK, endpoint->transact(2, bad, &badReply));
++    ASSERT_EQ(0, badReply.readExceptionCode());
++    EXPECT_FALSE(badReply.readBool());
++    EXPECT_EQ(0, refreshes);
++    Parcel trailing, trailingReply;
++    trailing.writeInterfaceToken(String16(kDescriptor));
++    trailing.writeInt64(100); trailing.writeInt64(100); trailing.writeInt64(120);
++    trailing.writeInt32(42);
++    EXPECT_EQ(BAD_VALUE, endpoint->transact(2, trailing, &trailingReply));
++    EXPECT_EQ(0, refreshes);
++}
++
++TEST_F(MtkSfExtTest, StockUnsupportedFeaturesDoNotClaimSuccess) {
++    Parcel pelt, peltReply, count, countReply;
++    pelt.writeInterfaceToken(String16(kDescriptor)); pelt.writeInt64(1);
++    ASSERT_EQ(OK, endpoint->transact(3, pelt, &peltReply));
++    ASSERT_EQ(0, peltReply.readExceptionCode());
++    EXPECT_FALSE(peltReply.readBool());
++    count.writeInterfaceToken(String16(kDescriptor));
++    ASSERT_EQ(OK, endpoint->transact(4, count, &countReply));
++    ASSERT_EQ(0, countReply.readExceptionCode());
++    EXPECT_EQ(0, countReply.readInt64());
++    for (uint32_t code : {1u, 5u, 6u, 7u, 8u}) {
++        Parcel data, reply;
++        data.writeInterfaceToken(String16(kDescriptor));
++        if (code == 1 || code == 5) {
++            data.writeInt64(100); data.writeInt64(200);
++        } else {
++            data.writeInt32(1);
++            if (code != 7) data.writeInt32(100);
++        }
++        ASSERT_EQ(OK, endpoint->transact(code, data, &reply));
++        ASSERT_EQ(0, reply.readExceptionCode());
++        EXPECT_FALSE(reply.readBool());
++    }
++    EXPECT_EQ(0, refreshes);
++}
++} // namespace
++} // namespace android::emerald
+diff --git a/services/surfaceflinger/Emerald/mtksf_ext.xml b/services/surfaceflinger/Emerald/mtksf_ext.xml
+new file mode 100644
+--- /dev/null
++++ b/services/surfaceflinger/Emerald/mtksf_ext.xml
+@@ -0,0 +1,7 @@
++<manifest version="9.0" type="framework">
++    <hal format="aidl">
++        <name>vendor.mediatek.framework.mtksf_ext</name>
++        <version>7</version>
++        <fqname>IMtkSF_ext/default</fqname>
++    </hal>
++</manifest>
+diff --git a/services/surfaceflinger/Scheduler/Scheduler.cpp b/services/surfaceflinger/Scheduler/Scheduler.cpp
+--- a/services/surfaceflinger/Scheduler/Scheduler.cpp
++++ b/services/surfaceflinger/Scheduler/Scheduler.cpp
+@@ -17,6 +17,9 @@
+ #define ATRACE_TAG ATRACE_TAG_GRAPHICS
+ 
+ #include "Scheduler.h"
++#ifdef EMERALD_MTK_SF_EXT
++#include "Emerald/MtkSfExt.h"
++#endif
+ 
+ #include <android-base/properties.h>
+ #include <android-base/stringprintf.h>
+@@ -817,6 +820,13 @@
+ void Scheduler::setActiveDisplayPowerModeForRefreshRateStats(hal::PowerMode powerMode) {
+     mRefreshRateStats->setPowerMode(powerMode);
+ }
++
++#ifdef EMERALD_MTK_SF_EXT
++void Scheduler::refreshEmeraldDurationOverrides() {
++    const auto configs = getCurrentVsyncConfigs();
++    setVsyncConfig(mVsyncModulator->setVsyncConfigSet(configs), getPacesetterVsyncPeriod());
++}
++#endif
+ 
+ void Scheduler::setVsyncConfig(const VsyncConfig& config, Period vsyncPeriod) {
+     setDuration(Cycle::Render,
+diff --git a/services/surfaceflinger/Scheduler/Scheduler.h b/services/surfaceflinger/Scheduler/Scheduler.h
+--- a/services/surfaceflinger/Scheduler/Scheduler.h
++++ b/services/surfaceflinger/Scheduler/Scheduler.h
+@@ -189,6 +189,10 @@
+     void setDuration(Cycle, std::chrono::nanoseconds workDuration,
+                      std::chrono::nanoseconds readyDuration);
+ 
++#ifdef EMERALD_MTK_SF_EXT
++    void refreshEmeraldDurationOverrides();
++#endif
++
+     VsyncModulator& vsyncModulator() { return *mVsyncModulator; }
+ 
+     // In some cases, we should only modulate for the pacesetter display. In those
+diff --git a/services/surfaceflinger/Scheduler/VsyncConfiguration.cpp b/services/surfaceflinger/Scheduler/VsyncConfiguration.cpp
+--- a/services/surfaceflinger/Scheduler/VsyncConfiguration.cpp
++++ b/services/surfaceflinger/Scheduler/VsyncConfiguration.cpp
+@@ -15,6 +15,9 @@
+  */
+ 
+ #include "VsyncConfiguration.h"
++#ifdef EMERALD_MTK_SF_EXT
++#include "Emerald/MtkSfExt.h"
++#endif
+ 
+ #include <chrono>
+ #include <cinttypes>
+@@ -48,12 +51,18 @@
+ }
+ 
+ VsyncConfigSet VsyncConfiguration::getConfigsForRefreshRateLocked(Fps fps) const {
++    VsyncConfigSet result;
+     if (const auto offsets = mOffsetsCache.get(fps)) {
+-        return offsets->get();
++        result = offsets->get();
++    } else {
++        const auto [it, _] = mOffsetsCache.try_emplace(fps, constructOffsets(fps.getPeriodNsecs()));
++        result = it->second;
+     }
+-
+-    const auto [it, _] = mOffsetsCache.try_emplace(fps, constructOffsets(fps.getPeriodNsecs()));
+-    return it->second;
++#ifdef EMERALD_MTK_SF_EXT
++    return android::emerald::applyDurationOverrides(result, fps.getPeriodNsecs());
++#else
++    return result;
++#endif
+ }
+ 
+ void VsyncConfiguration::dump(std::string& result) const {
+diff --git a/services/surfaceflinger/SurfaceFlinger.cpp b/services/surfaceflinger/SurfaceFlinger.cpp
+--- a/services/surfaceflinger/SurfaceFlinger.cpp
++++ b/services/surfaceflinger/SurfaceFlinger.cpp
+@@ -23,6 +23,9 @@
+ #define ATRACE_TAG ATRACE_TAG_GRAPHICS
+ 
+ #include "SurfaceFlinger.h"
++#ifdef EMERALD_MTK_SF_EXT
++#include "Emerald/MtkSfExt.h"
++#endif
+ 
+ #include <aidl/android/hardware/power/Boost.h>
+ #include <android-base/parseint.h>
+@@ -6012,6 +6015,18 @@
+     setTransactionFlags(eTransactionFlushNeeded | eTransactionNeeded);
+ }
+ 
++#ifdef EMERALD_MTK_SF_EXT
++void SurfaceFlinger::initEmeraldMtkSfExt() {
++    LOG_ALWAYS_FATAL_IF(!mScheduler, "emerald SF extension requires an initialized scheduler");
++    const auto status = emerald::registerMtkSfExt([this] {
++        static_cast<void>(mScheduler->schedule([this] {
++            mScheduler->refreshEmeraldDurationOverrides();
++        }));
++    });
++    LOG_ALWAYS_FATAL_IF(status != OK, "emerald IMtkSF_ext registration failed: %d", status);
++}
++#endif
++
+ void SurfaceFlinger::initializeDisplays() {
+     QueuedTransactionState state;
+     state.inputWindowCommands = mInputWindowCommands;
+diff --git a/services/surfaceflinger/SurfaceFlinger.h b/services/surfaceflinger/SurfaceFlinger.h
+--- a/services/surfaceflinger/SurfaceFlinger.h
++++ b/services/surfaceflinger/SurfaceFlinger.h
+@@ -272,6 +272,9 @@
+ 
+     // must be called before clients can connect
+     void init() ANDROID_API;
++#ifdef EMERALD_MTK_SF_EXT
++    void initEmeraldMtkSfExt() ANDROID_API;
++#endif
+ 
+     // starts SurfaceFlinger main loop in the current thread
+     void run() ANDROID_API;
+diff --git a/services/surfaceflinger/main_surfaceflinger.cpp b/services/surfaceflinger/main_surfaceflinger.cpp
+--- a/services/surfaceflinger/main_surfaceflinger.cpp
++++ b/services/surfaceflinger/main_surfaceflinger.cpp
+@@ -141,6 +141,9 @@
+ 
+     // initialize before clients can connect
+     flinger->init();
++#ifdef EMERALD_MTK_SF_EXT
++    flinger->initEmeraldMtkSfExt();
++#endif
+ 
+     // publish surface flinger
+     sp<IServiceManager> sm(defaultServiceManager());

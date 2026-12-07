@@ -1,0 +1,72 @@
+{
+  "device": "emerald",
+  "firmware": "OS3.0.302.0.WNFMIXM",
+  "images": [
+    {
+      "legacy_image": "dpm.img",
+      "file": "dpm.img",
+      "bytes": 147856,
+      "sha256": "b1d84e9ea11666b9a9ec50aa61a1651626e46816507364ef92852ca77cf50fac"
+    },
+    {
+      "legacy_image": "gz.img",
+      "file": "gz.img",
+      "bytes": 2792560,
+      "sha256": "9da6eee5553c186479a09109ddff54c4d4412c5b5300053c6eb9fb927915b7d7"
+    },
+    {
+      "legacy_image": "lk.img",
+      "file": "lk.img",
+      "bytes": 3267296,
+      "sha256": "b11e073be8c0ba2ee1dbf99e34f3f27ad2ac761f005e7e86eed3d135093b8b21"
+    },
+    {
+      "legacy_image": "mcupm.img",
+      "file": "mcupm.img",
+      "bytes": 129376,
+      "sha256": "fbc4034f78d4cccc460f7e8fa693294775751f097aef0c55d35df32987934316"
+    },
+    {
+      "legacy_image": "md1img.img",
+      "file": "md1img.img",
+      "bytes": 53110096,
+      "sha256": "c10dca691d7d59719a941672268ca9e5a2d8f055648df520baf3a6938da812b1"
+    },
+    {
+      "legacy_image": "pi_img.img",
+      "file": "pi_img.img",
+      "bytes": 16352,
+      "sha256": "d50a4a6dc2dc2868a733833712fde19dd1a1e80d8b8c459360ad9151e8de8943"
+    },
+    {
+      "legacy_image": "preloader_raw.img",
+      "file": "preloader_emerald.bin",
+      "bytes": 375180,
+      "sha256": "3ad60d4ce8b2f9474d34dbd861a7afa36c5a918b1a471591d4382ca633c8fdb7"
+    },
+    {
+      "legacy_image": "scp.img",
+      "file": "scp.img",
+      "bytes": 1583776,
+      "sha256": "8986299640f95b4ea95c0c12303b14e5e9178b69b2cc9353f2bd7e5b2d6028e9"
+    },
+    {
+      "legacy_image": "spmfw.img",
+      "file": "spmfw.img",
+      "bytes": 14688,
+      "sha256": "9a772c333ff0d51ed47d63356f72c6c1c839852203f60cdcfebaf8c3fbf96122"
+    },
+    {
+      "legacy_image": "sspm.img",
+      "file": "sspm.img",
+      "bytes": 138048,
+      "sha256": "12192f2a9082271e55a423bbcf91ae6bf86112a2081e3a4a22fd55a863e1c40a"
+    },
+    {
+      "legacy_image": "tee.img",
+      "file": "tee.img",
+      "bytes": 3277760,
+      "sha256": "acdc8adf4b8fd06b5563923cc60322dc1c2d394db0ccc5e60b897f239aefac2f"
+    }
+  ]
+}
