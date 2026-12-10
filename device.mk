@@ -26,6 +26,8 @@ PRODUCT_ADB_KEYS += $(wildcard device/xiaomi/emerald/build-local/adbkey.pub)
 endif
 PRODUCT_PACKAGES += emerald-mbrain-service emerald-mbrain-framework-manifest
 PRODUCT_PACKAGES += XiaomiParts emerald-parts-init
+# The OS3 vendor overlay supplies a HyperOS Doze component.
+PRODUCT_PACKAGES += EmeraldAodFrameworkOverlay
 PRODUCT_SYSTEM_SERVER_JARS += platform:emerald-mbrain-service
 PRODUCT_PACKAGES_DEBUG += emerald-mtk-service-probe
 
