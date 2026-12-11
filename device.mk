@@ -17,6 +17,10 @@ PRODUCT_COPY_FILES += \
 PRODUCT_COPY_FILES += \
     device/xiaomi/emerald/configs/enable-os3-fod-engine:$(TARGET_COPY_OUT_SYSTEM)/etc/emerald/enable-os3-fod-engine
 
+# Allow the framework to reuse the OS3 vibrator HAL.
+PRODUCT_COPY_FILES += \
+    device/xiaomi/emerald/configs/use-os3-vibratorfeature:$(TARGET_COPY_OUT_SYSTEM)/etc/emerald/use-os3-vibratorfeature
+
 ifneq ($(filter userdebug eng,$(TARGET_BUILD_VARIANT)),)
 PRODUCT_COPY_FILES += \
     device/xiaomi/emerald/configs/emerald-adb-debug.rc:$(TARGET_COPY_OUT_SYSTEM)/etc/init/emerald-adb-debug.rc
