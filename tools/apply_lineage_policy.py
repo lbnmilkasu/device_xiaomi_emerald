@@ -23,7 +23,10 @@ def guard_camera_property(root, check):
         raise ValueError('Unexpected Lineage camera property definitions; review manually')
     i = matches[0]
     fields = lines[i].split()
-    if fields != ['vendor.camera.aux.packagelist', 'u:object_r:vendor_persist_camera_prop:s0']:
+    # Lineage 24.0 moved this prefix to camera2_extensions_prop. Either
+    # declaration conflicts with the prefix in the prebuilt OS3 vendor.
+    if fields[1:] not in (['u:object_r:vendor_persist_camera_prop:s0'],
+                          ['u:object_r:camera2_extensions_prop:s0']):
         raise ValueError('Unexpected Lineage camera property context; review manually')
     lines[i] = ("# OS3 vendor already owns this prefix; init rejects duplicate entries.\n"
                 "ifdef(`emerald_stock_policy_abi', `', `\n"+lines[i].rstrip()+"\n')\n")

@@ -16,7 +16,8 @@ def patch(source):
         block = source[start:end]
         if not re.search(r'\bname:\s*"sepolicy\.recovery"', block):
             continue
-        if not re.search(r'\bsrcs:\s*\[\s*":recovery_sepolicy\.cil"\s*\]', block):
+        if not re.search(r'\bsrcs:\s*\[\s*":recovery_sepolicy\.cil"'
+                         r'(?:\s*,\s*":recovery_sepolicy_genfs_srcs")?\s*,?\s*\]', block):
             raise ValueError('Unexpected recovery policy inputs; review the module')
         allowed = re.search(r'permissive_domains_on_user_builds:\s*\[(.*?)\]', block, re.S)
         if allowed:
@@ -32,7 +33,7 @@ def patch(source):
                    '    permissive_domains_on_user_builds: ["recovery"],'
                    + block[opening:])
         return source[:start] + new + source[end:]
-    raise ValueError('Cannot locate the Android 16 sepolicy.recovery binary module')
+    raise ValueError('Cannot locate the sepolicy.recovery binary module')
 
 
 def patch_contexts(source):

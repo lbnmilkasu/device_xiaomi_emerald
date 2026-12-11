@@ -5,7 +5,10 @@ import argparse
 p = argparse.ArgumentParser()
 p.add_argument('android_root', nargs='?', default='.')
 a = p.parse_args()
-path = Path(a.android_root)/'system/core/fs_mgr/libfstab/fstab.cpp'
+root = Path(a.android_root)
+path = root/'system/fs/fs_mgr/libfstab/fstab.cpp'
+if not path.is_file():
+    path = root/'system/core/fs_mgr/libfstab/fstab.cpp'
 s = path.read_text()
 start = s.index('bool ReadDefaultFstab(Fstab* fstab) {')
 end = s.index('\nstd::vector<FstabEntry*> GetEntriesForMountPoint', start)

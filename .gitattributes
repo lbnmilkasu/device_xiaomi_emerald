@@ -3,5 +3,8 @@
 fstab* text eol=lf
 *.sh text eol=lf
 *.mk text eol=lf
+# Patch checksums include exact file bytes and diff context can contain a space.
+framework-patches/0001-emerald-mtk-sf-ext.patch text eol=lf whitespace=-blank-at-eol
+framework-services/native/* text eol=lf
 firmware/*.img filter=lfs diff=lfs merge=lfs -text
 firmware/*.bin filter=lfs diff=lfs merge=lfs -text

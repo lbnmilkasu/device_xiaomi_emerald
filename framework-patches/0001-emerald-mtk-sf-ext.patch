@@ -1,7 +1,8 @@
 diff --git a/services/surfaceflinger/Android.bp b/services/surfaceflinger/Android.bp
+index f69e5bc..ebdba62 100644
 --- a/services/surfaceflinger/Android.bp
 +++ b/services/surfaceflinger/Android.bp
-@@ -44,6 +44,7 @@
+@@ -110,6 +110,7 @@ cc_defaults {
  cc_defaults {
      name: "libsurfaceflinger_defaults",
      defaults: [
@@ -9,16 +10,15 @@ diff --git a/services/surfaceflinger/Android.bp b/services/surfaceflinger/Androi
          "android.hardware.graphics.composer3-ndk_shared",
          "librenderengine_deps",
          "libsurfaceflinger_common_deps",
-@@ -311,7 +312,7 @@
- 
- cc_binary {
+@@ -381,6 +382,7 @@ cc_binary {
      name: "surfaceflinger",
--    defaults: ["libsurfaceflinger_binary"],
-+    defaults: ["libsurfaceflinger_binary", "emerald_sf_manifest_defaults"],
+     defaults: [
+         "libsurfaceflinger_binary",
++        "emerald_sf_manifest_defaults",
+     ],
      init_rc: ["surfaceflinger.rc"],
      srcs: [
-         ":surfaceflinger_binary_sources",
-@@ -423,3 +424,61 @@
+@@ -491,3 +493,61 @@ genrule {
          "statslog_surfaceflinger.cpp",
      ],
  }
@@ -82,6 +82,7 @@ diff --git a/services/surfaceflinger/Android.bp b/services/surfaceflinger/Androi
 +}
 diff --git a/services/surfaceflinger/Emerald/MtkSfExt.cpp b/services/surfaceflinger/Emerald/MtkSfExt.cpp
 new file mode 100644
+index 0000000..bd442ea
 --- /dev/null
 +++ b/services/surfaceflinger/Emerald/MtkSfExt.cpp
 @@ -0,0 +1,145 @@
@@ -232,6 +233,7 @@ new file mode 100644
 +} // namespace android::emerald
 diff --git a/services/surfaceflinger/Emerald/MtkSfExt.h b/services/surfaceflinger/Emerald/MtkSfExt.h
 new file mode 100644
+index 0000000..8d1d15e
 --- /dev/null
 +++ b/services/surfaceflinger/Emerald/MtkSfExt.h
 @@ -0,0 +1,16 @@
@@ -253,6 +255,7 @@ new file mode 100644
 +} // namespace android::emerald
 diff --git a/services/surfaceflinger/Emerald/MtkSfExtTest.cpp b/services/surfaceflinger/Emerald/MtkSfExtTest.cpp
 new file mode 100644
+index 0000000..4a53582
 --- /dev/null
 +++ b/services/surfaceflinger/Emerald/MtkSfExtTest.cpp
 @@ -0,0 +1,108 @@
@@ -366,6 +369,7 @@ new file mode 100644
 +} // namespace android::emerald
 diff --git a/services/surfaceflinger/Emerald/mtksf_ext.xml b/services/surfaceflinger/Emerald/mtksf_ext.xml
 new file mode 100644
+index 0000000..d460cb6
 --- /dev/null
 +++ b/services/surfaceflinger/Emerald/mtksf_ext.xml
 @@ -0,0 +1,7 @@
@@ -377,6 +381,7 @@ new file mode 100644
 +    </hal>
 +</manifest>
 diff --git a/services/surfaceflinger/Scheduler/Scheduler.cpp b/services/surfaceflinger/Scheduler/Scheduler.cpp
+index d53c93d..adbe3e5 100644
 --- a/services/surfaceflinger/Scheduler/Scheduler.cpp
 +++ b/services/surfaceflinger/Scheduler/Scheduler.cpp
 @@ -17,6 +17,9 @@
@@ -389,26 +394,27 @@ diff --git a/services/surfaceflinger/Scheduler/Scheduler.cpp b/services/surfacef
  
  #include <android-base/properties.h>
  #include <android-base/stringprintf.h>
-@@ -817,6 +820,13 @@
- void Scheduler::setActiveDisplayPowerModeForRefreshRateStats(hal::PowerMode powerMode) {
+@@ -799,6 +802,13 @@ void Scheduler::setActiveDisplayPowerModeForRefreshRateStats(hal::PowerMode powe
      mRefreshRateStats->setPowerMode(powerMode);
  }
-+
+ 
 +#ifdef EMERALD_MTK_SF_EXT
 +void Scheduler::refreshEmeraldDurationOverrides() {
 +    const auto configs = getCurrentVsyncConfigs();
-+    setVsyncConfig(mVsyncModulator->setVsyncConfigSet(configs), getPacesetterVsyncPeriod());
++    setVsyncConfig(mVsyncModulator->setVsyncConfigSet(configs));
 +}
 +#endif
- 
- void Scheduler::setVsyncConfig(const VsyncConfig& config, Period vsyncPeriod) {
-     setDuration(Cycle::Render,
++
+ void Scheduler::setVsyncConfig(const VsyncConfig& config) {
+     setDuration(/* workDuration */ config.appWorkDuration,
+                 /* readyDuration */ config.sfWorkDuration);
 diff --git a/services/surfaceflinger/Scheduler/Scheduler.h b/services/surfaceflinger/Scheduler/Scheduler.h
+index 47772a8..ced6098 100644
 --- a/services/surfaceflinger/Scheduler/Scheduler.h
 +++ b/services/surfaceflinger/Scheduler/Scheduler.h
-@@ -189,6 +189,10 @@
-     void setDuration(Cycle, std::chrono::nanoseconds workDuration,
-                      std::chrono::nanoseconds readyDuration);
+@@ -176,6 +176,10 @@ public:
+     // Modifies work duration in the event thread.
+     void setDuration(std::chrono::nanoseconds workDuration, std::chrono::nanoseconds readyDuration);
  
 +#ifdef EMERALD_MTK_SF_EXT
 +    void refreshEmeraldDurationOverrides();
@@ -418,6 +424,7 @@ diff --git a/services/surfaceflinger/Scheduler/Scheduler.h b/services/surfacefli
  
      // In some cases, we should only modulate for the pacesetter display. In those
 diff --git a/services/surfaceflinger/Scheduler/VsyncConfiguration.cpp b/services/surfaceflinger/Scheduler/VsyncConfiguration.cpp
+index 1fb97ce..063face 100644
 --- a/services/surfaceflinger/Scheduler/VsyncConfiguration.cpp
 +++ b/services/surfaceflinger/Scheduler/VsyncConfiguration.cpp
 @@ -15,6 +15,9 @@
@@ -430,7 +437,7 @@ diff --git a/services/surfaceflinger/Scheduler/VsyncConfiguration.cpp b/services
  
  #include <chrono>
  #include <cinttypes>
-@@ -48,12 +51,18 @@
+@@ -49,12 +52,18 @@ VsyncConfigSet VsyncConfiguration::getConfigsForRefreshRate(Fps fps) const {
  }
  
  VsyncConfigSet VsyncConfiguration::getConfigsForRefreshRateLocked(Fps fps) const {
@@ -454,9 +461,10 @@ diff --git a/services/surfaceflinger/Scheduler/VsyncConfiguration.cpp b/services
  
  void VsyncConfiguration::dump(std::string& result) const {
 diff --git a/services/surfaceflinger/SurfaceFlinger.cpp b/services/surfaceflinger/SurfaceFlinger.cpp
+index 9128394..e3ea1aa 100644
 --- a/services/surfaceflinger/SurfaceFlinger.cpp
 +++ b/services/surfaceflinger/SurfaceFlinger.cpp
-@@ -23,6 +23,9 @@
+@@ -24,6 +24,9 @@
  #define ATRACE_TAG ATRACE_TAG_GRAPHICS
  
  #include "SurfaceFlinger.h"
@@ -465,8 +473,8 @@ diff --git a/services/surfaceflinger/SurfaceFlinger.cpp b/services/surfaceflinge
 +#endif
  
  #include <aidl/android/hardware/power/Boost.h>
- #include <android-base/parseint.h>
-@@ -6012,6 +6015,18 @@
+ #include <android-base/logging.h>
+@@ -6342,6 +6345,18 @@ void SurfaceFlinger::onHandleDestroyed(sp<Layer>& layer, uint32_t layerId) {
      setTransactionFlags(eTransactionFlushNeeded | eTransactionNeeded);
  }
  
@@ -486,9 +494,10 @@ diff --git a/services/surfaceflinger/SurfaceFlinger.cpp b/services/surfaceflinge
      QueuedTransactionState state;
      state.inputWindowCommands = mInputWindowCommands;
 diff --git a/services/surfaceflinger/SurfaceFlinger.h b/services/surfaceflinger/SurfaceFlinger.h
+index 9d8ef03..7e3f512 100644
 --- a/services/surfaceflinger/SurfaceFlinger.h
 +++ b/services/surfaceflinger/SurfaceFlinger.h
-@@ -272,6 +272,9 @@
+@@ -277,6 +277,9 @@ public:
  
      // must be called before clients can connect
      void init() ANDROID_API;
@@ -499,9 +508,10 @@ diff --git a/services/surfaceflinger/SurfaceFlinger.h b/services/surfaceflinger/
      // starts SurfaceFlinger main loop in the current thread
      void run() ANDROID_API;
 diff --git a/services/surfaceflinger/main_surfaceflinger.cpp b/services/surfaceflinger/main_surfaceflinger.cpp
+index 0c649c5..f8511c7 100644
 --- a/services/surfaceflinger/main_surfaceflinger.cpp
 +++ b/services/surfaceflinger/main_surfaceflinger.cpp
-@@ -141,6 +141,9 @@
+@@ -142,6 +142,9 @@ int main() {
  
      // initialize before clients can connect
      flinger->init();

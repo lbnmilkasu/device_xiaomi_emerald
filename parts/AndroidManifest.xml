@@ -28,6 +28,16 @@
         android:defaultToDeviceProtectedStorage="true"
         android:directBootAware="true">
 
+        <activity
+            android:name=".EmeraldSettingsActivity"
+            android:exported="true"
+            android:label="@string/emerald_settings_title">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
         <receiver
             android:name=".BootCompletedReceiver"
             android:exported="true"
@@ -66,6 +76,7 @@
             android:exported="true">
             <intent-filter>
                 <action android:name="com.android.settings.action.IA_SETTINGS" />
+                <category android:name="android.intent.category.DEFAULT" />
             </intent-filter>
             <meta-data
                 android:name="com.android.settings.category"

@@ -1,8 +1,8 @@
-# Redmi Note 13 Pro 4G / POCO M6 Pro (emerald) — Android 16
+# Redmi Note 13 Pro 4G / POCO M6 Pro (emerald) — Android 17 bring-up
 
-Experimental LineageOS 23.2 device configuration for the Xiaomi OS3 kernel/vendor
-stack. Branch: `lineage-23.2-k6.12`. The product remains `lineage_emerald` so it can
-be used with compatible Lineage-based ROMs; builds were tested with Axion.
+`lineage-24.0-k6.12` targets Android 17 with the pinned HyperOS 3 kernel
+and vendor. The device product is `lineage_emerald` on LineageOS 24.0.
+Use the `lineage-23.2-k6.12` branches for the kernel and vendor repositories.
 
 ## Pinned stock base
 
@@ -15,11 +15,11 @@ be used with compatible Lineage-based ROMs; builds were tested with Axion.
 ## Download the three matching trees
 
 Git LFS is required. Do not use GitHub's source ZIP as a substitute for LFS files.
-From the root of a compatible, fully synced Android 16 checkout:
+Run these commands from the root of the synced Android 17 checkout.
 
 ```sh
 git lfs install
-git clone -b lineage-23.2-k6.12 https://github.com/lbnmilkasu/device_xiaomi_emerald device/xiaomi/emerald
+git clone -b lineage-24.0-k6.12 https://github.com/lbnmilkasu/device_xiaomi_emerald device/xiaomi/emerald
 git clone -b lineage-23.2-k6.12 https://github.com/lbnmilkasu/device_xiaomi_emerald-kernel device/xiaomi/emerald-kernel
 git clone -b lineage-23.2-k6.12 https://github.com/lbnmilkasu/vendor_xiaomi_emerald vendor/xiaomi/emerald
 ```
@@ -29,18 +29,19 @@ and vendor trees must be from this branch, not the older 5.10 configuration.
 Use the ROM's compatible MediaTek/Xiaomi hardware, IMS and sepolicy dependencies.
 The trees do not include a complete Android checkout.
 
-## Build
+## LineageOS 24.0 build
 
 ```sh
-bash device/xiaomi/emerald/tools/build_lineage_release.sh
+python3 device/xiaomi/emerald/tools/apply_framework_patches.py --aosp-root "$PWD" --check
+source build/envsetup.sh
+lunch lineage_emerald-cp2a-userdebug
+m bacon
 ```
 
-The runner defaults to `lineage_emerald-bp4a-userdebug`. Set `EMERALD_RELEASE`,
-`EMERALD_PRODUCT` or `EMERALD_JOBS` for a compatible checkout as needed. It applies
-the device-scoped framework, libfstab, Soong and OTA packaging helpers before
-building, checks stock hashes and ramdisk completeness, then builds `bacon`.
-Do not skip these helpers and assume a plain lunch/m invocation is equivalent.
-The more restrictive diagnostic runner is documented in [BRINGUP.md](BRINGUP.md).
+The MediaTek SurfaceFlinger patch passed apply and reverse checks against the
+LineageOS 24.0 native framework at `2366c0f273df2d37a667e96c1c267d3459bf4568`.
+The December 10, 2026 LineageOS 24.0 build booted on emerald. The public tree
+uses the build environment's signing configuration.
 
 ## Fixes included
 
@@ -61,7 +62,7 @@ Optional local ADB authorization belongs only in `build-local/adbkey.pub`.
 That directory is ignored and no host authorization key is published. Normal
 USB debugging remains authenticated.
 
-## Validation and limits
+## Previous Android 16 validation
 
 The corrected images booted AOSP on the handset; normal boot on slot B with the
 corrected recovery and matching `vbmeta_system` succeeded, followed by a manual

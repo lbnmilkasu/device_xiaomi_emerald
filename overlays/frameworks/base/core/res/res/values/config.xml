@@ -2,6 +2,10 @@
     <!-- OS3 HWC reports 60, 90 and 120 Hz; let the user's peak choice bound it. -->
     <integer name="config_defaultRefreshRate">0</integer>
     <integer name="config_defaultPeakRefreshRate">120</integer>
+    <!-- Emerald's OLED and stock OS3 display HAL support low-power display. -->
+    <bool name="config_dozeAlwaysOnDisplayAvailable">true</bool>
+    <bool name="config_dozeAlwaysOnEnabled">false</bool>
+    <item name="config_screenBrightnessDozeFloat" format="float" type="dimen">0.06</item>
     <string-array name="config_deviceSpecificSystemServices" translatable="false">
         <item>com.xiaomi.emerald.mbrain.EmeraldMBrainService</item>
     </string-array>

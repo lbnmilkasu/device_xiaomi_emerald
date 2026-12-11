@@ -1,5 +1,5 @@
 # SPDX-License-Identifier: Apache-2.0
-# LineageOS 23.2 device product using the pinned OS3 vendor/kernel stack.
+# LineageOS 24.0 device product using the pinned OS3 vendor/kernel stack.
 $(call inherit-product, $(SRC_TARGET_DIR)/product/core_64_bit_only.mk)
 $(call inherit-product, $(SRC_TARGET_DIR)/product/full_base_telephony.mk)
 $(call inherit-product, vendor/lineage/config/common_full_phone.mk)
@@ -14,8 +14,6 @@ PRODUCT_DEVICE := emerald
 PRODUCT_BRAND := Redmi
 PRODUCT_MODEL := 23117RA68G
 PRODUCT_MANUFACTURER := Xiaomi
-
-# Match the retail OS3 Android 16 identity used by the pinned vendor stack.
 PRODUCT_SYSTEM_DEVICE := emerald
 PRODUCT_SYSTEM_NAME := emerald_global
 

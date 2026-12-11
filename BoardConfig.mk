@@ -88,8 +88,8 @@ ifneq ($(wildcard device/lineage/sepolicy/common/private/file.te),)
 # and adds Lineage's extra classification without declaring the type twice.
 BOARD_SEPOLICY_M4DEFS += emerald_stock_policy_abi=true
 endif
-BOARD_SEPOLICY_VERS := 202504
-BOARD_GENFS_LABELS_VERSION := 202504
+# Android 17 selects the platform policy and GenFS versions from BOARD_API_LEVEL.
+# The OS3 prebuilt vendor policy loads through the 202504 compatibility mappings.
 # Extract release/config from BOARD_PREBUILT_BOOTIMAGE. A manual version
 # together with this prebuilt path creates duplicate Kati output commands.
 

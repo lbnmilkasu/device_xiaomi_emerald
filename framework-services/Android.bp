@@ -2,7 +2,9 @@
 java_library {
     name: "emerald-mbrain-service",
     srcs: ["java/**/*.java"],
-    libs: ["services"],
+    // SystemService lives in services.core. The final services JAR depends on
+    // the system-server classpath on Android 17, which includes this module.
+    libs: ["services.core"],
     installable: true,
 }
 
