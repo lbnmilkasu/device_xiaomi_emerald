@@ -38,6 +38,7 @@ python3 "$device_path/tools/apply_blast_queue_fix.py" "$PWD"
 python3 "$device_path/tools/apply_mi_ext_fix.py" "$PWD"
 python3 "$device_path/tools/apply_ueventd_compat.py" "$PWD"
 python3 "$device_path/tools/apply_fod_engine_compat.py" "$PWD"
+python3 "$device_path/tools/apply_os3_vibrator_compat.py" "$PWD"
 python3 "$device_path/tools/apply_vendor_boot_make_fix.py" "$PWD"
 set +u
 if [[ "${TARGET_PRODUCT:-}" == "${EMERALD_PRODUCT:-lineage_emerald}" && "${TARGET_BUILD_VARIANT:-}" == userdebug ]]; then
