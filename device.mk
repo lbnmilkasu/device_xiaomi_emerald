@@ -36,6 +36,9 @@ PRODUCT_SYSTEM_SERVER_JARS += platform:emerald-mbrain-service
 PRODUCT_PACKAGES_DEBUG += emerald-mtk-service-probe
 
 PRODUCT_USE_DYNAMIC_PARTITIONS := true
+PRODUCT_BUILD_VENDOR_DLKM_IMAGE := true
+PRODUCT_BUILD_SYSTEM_DLKM_IMAGE := true
+PRODUCT_BUILD_ODM_DLKM_IMAGE := true
 PRODUCT_VIRTUAL_AB_COMPRESSION_METHOD := lz4
 AB_OTA_UPDATER := true
 # Keep OTA generation available across compatible Lineage-based ROMs.
@@ -46,7 +49,7 @@ $(call inherit-product, device/xiaomi/emerald/recovery/recovery.mk)
 PRODUCT_BUILD_RAMDISK_IMAGE := true
 PRODUCT_BUILD_DEBUG_BOOT_IMAGE := false
 PRODUCT_BUILD_DEBUG_VENDOR_BOOT_IMAGE := false
-# Boot/vendor remain stock prebuilts; vendor_boot now contains ROM recovery.
+# Build vendor from individual OS3 files and vendor_boot with the ROM recovery.
 # Firmware images come from the matching stock OS3 release.
 AB_OTA_PARTITIONS := \
     boot \
@@ -68,7 +71,7 @@ AB_OTA_PARTITIONS += $(EMERALD_FIRMWARE_PARTITIONS)
 
 PRODUCT_PACKAGES += update_engine update_verifier
 PRODUCT_PACKAGES += charger
-# These dependencies are not visible to Soong through a prebuilt vendor.img.
+# Stock ELF files also depend on platform libraries outside the vendor partition.
 # Request their platform implementations explicitly for both native ABIs.
 EMERALD_PLATFORM_SHARED_LIBRARIES := \
     libandroid_net libapexsupport libbinder_ndk libEGL libft2 \

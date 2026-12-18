@@ -81,8 +81,9 @@ class CilSemanticsTests(unittest.TestCase):
                 p.touch()
             command = policy_command(root, root/'host', root/'report')
             self.assertNotIn('-N', command)
-            self.assertTrue(any(p.replace('\\', '/').endswith('/sepolicy/vendor_sepolicy.cil') for p in command))
-            self.assertTrue(any(p.replace('\\', '/').endswith('/sepolicy/plat_pub_versioned.cil') for p in command))
+            for name in ('vendor_sepolicy.cil', 'plat_pub_versioned.cil'):
+                self.assertTrue(any(p.replace('\\', '/').endswith('/proprietary/vendor/etc/selinux/' + name)
+                                    and Path(p).is_file() for p in command))
 
 
 if __name__ == '__main__':

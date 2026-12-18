@@ -9,7 +9,6 @@ import json
 import os
 from pathlib import Path
 import re
-import shutil
 import subprocess
 import tempfile
 
@@ -17,7 +16,7 @@ from audit_runtime import elf_info
 
 DEVICE = Path(__file__).resolve().parents[1]
 TREE = DEVICE.parents[2]
-VENDOR = TREE/'vendor/xiaomi/emerald'
+VENDOR = TREE/'vendor/xiaomi/emerald/proprietary/vendor'
 KERNEL = TREE/'device/xiaomi/emerald-kernel'
 
 
@@ -39,7 +38,7 @@ def app_abi_configuration(properties):
 def zygote_configuration(product, vendor_properties):
     """Check init's final selector against the installed zygote init file.
 
-    Stock vendor properties are used rather than the empty rebuilt vendor tree.
+    Use the vendor properties installed in the emerald image.
     The order follows PropertyLoadBootDefaults: product overrides vendor.
     """
     properties = {}
@@ -97,7 +96,7 @@ def property_context_collisions(product, vendor_contexts):
 
 
 def policy_command(product, host, report):
-    version = (VENDOR/'sepolicy/plat_sepolicy_vers.txt').read_text().strip()
+    version = (VENDOR/'etc/selinux/plat_sepolicy_vers.txt').read_text().strip()
     files = [product/'system/etc/selinux/plat_sepolicy.cil',
              product/f'system/etc/selinux/mapping/{version}.cil',
              product/'system_ext/etc/selinux/system_ext_sepolicy.cil',
@@ -110,8 +109,9 @@ def policy_command(product, host, report):
                 product/'product/etc/selinux/product_sepolicy.cil',
                 product/f'product/etc/selinux/mapping/{version}.cil']
     files.extend(p for p in optional if p.is_file())
-    files.extend([VENDOR/'sepolicy/plat_pub_versioned.cil', VENDOR/'sepolicy/vendor_sepolicy.cil'])
-    genfs_version = (VENDOR/'sepolicy/genfs_labels_version.txt').read_text().strip()
+    files.extend([VENDOR/'etc/selinux/plat_pub_versioned.cil', VENDOR/'etc/selinux/vendor_sepolicy.cil'])
+    files.append(VENDOR/'odm/etc/selinux/odm_sepolicy.cil')
+    genfs_version = (VENDOR/'etc/selinux/genfs_labels_version.txt').read_text().strip()
     genfs = product/f'system/etc/selinux/plat_sepolicy_genfs_{genfs_version}.cil'
     if genfs.is_file():
         files.append(genfs)
@@ -155,8 +155,8 @@ def main():
     report = (args.report_dir or product/'emerald-validation').resolve()
     report.mkdir(parents=True, exist_ok=True)
     checks = []
-    checks.append(zygote_configuration(product, VENDOR/'validation/vendor-build.prop'))
-    checks.append(property_context_collisions(product, VENDOR/'sepolicy/vendor_property_contexts'))
+    checks.append(zygote_configuration(product, VENDOR/'build.prop'))
+    checks.append(property_context_collisions(product, VENDOR/'etc/selinux/vendor_property_contexts'))
 
     def run(name, command):
         print('Checking', name, flush=True)
@@ -185,13 +185,8 @@ def main():
                                'unexpected': unexpected, 'aosp_debug_su_present': 'su' in domains})
     with tempfile.TemporaryDirectory(prefix='stock-vendor-', dir=report) as temp:
         temp = Path(temp)
-        vendor = temp/'vendor'
-        (vendor/'etc').mkdir(parents=True)
-        shutil.copytree(VENDOR/'vintf', vendor/'etc/vintf')
-        shutil.copytree(VENDOR/'validation/apex', vendor/'apex')
-        shutil.copy2(VENDOR/'validation/vendor-build.prop', vendor/'build.prop')
-        odm, apex = temp/'odm', temp/'apex'
-        odm.mkdir()
+        vendor = VENDOR
+        odm, apex = vendor/'odm', temp/'apex'
         apex.mkdir()
         activated = run('activate-built-and-stock-apexes', [str(host/'apexd_host'),
             '--system_path', str(product/'system'), '--system_ext_path', str(product/'system_ext'),

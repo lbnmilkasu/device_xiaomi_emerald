@@ -1,8 +1,9 @@
 # Redmi Note 13 Pro 4G / POCO M6 Pro (emerald) — Android 16
 
-Experimental LineageOS 23.2 device configuration for the Xiaomi OS3 kernel/vendor
-stack. Branch: `lineage-23.2-k6.12`. The product remains `lineage_emerald` so it can
-be used with compatible Lineage-based ROMs; builds were tested with Axion.
+The local `test` branch targets LineageOS 23.2 and compatible Android 16 ROMs.
+It keeps the `lineage_emerald` product and builds `vendor.img` from individual
+OS3 files. Android also builds `vendor_dlkm.img`, `system_dlkm.img` and
+`odm_dlkm.img` from the kernel module sets and partition metadata.
 
 ## Pinned stock base
 
@@ -12,22 +13,30 @@ be used with compatible Lineage-based ROMs; builds were tested with Axion.
 - App zygote: 64-bit only. Native 32-bit vendor clients retain their libraries.
 - Screen density: 420; device cutout, status-bar and rounded-corner overlays.
 
-## Download the three matching trees
+## Matching trees
 
-Git LFS is required. Do not use GitHub's source ZIP as a substitute for LFS files.
-From the root of a compatible, fully synced Android 16 checkout:
+Use Git LFS in a synced Android 16 checkout. Place this device checkout on
+`test` at `device/xiaomi/emerald`. Keep the kernel checkout on
+`lineage-23.2-k6.12` and use the vendor checkout on `test`.
 
 ```sh
 git lfs install
-git clone -b lineage-23.2-k6.12 https://github.com/lbnmilkasu/device_xiaomi_emerald device/xiaomi/emerald
 git clone -b lineage-23.2-k6.12 https://github.com/lbnmilkasu/device_xiaomi_emerald-kernel device/xiaomi/emerald-kernel
-git clone -b lineage-23.2-k6.12 https://github.com/lbnmilkasu/vendor_xiaomi_emerald vendor/xiaomi/emerald
+git clone -b test https://github.com/lbnmilkasu/vendor_xiaomi_emerald vendor/xiaomi/emerald
 ```
 
-Run `git lfs pull` inside each checkout if LFS download was skipped. The kernel
-and vendor trees must be from this branch, not the older 5.10 configuration.
-Use the ROM's compatible MediaTek/Xiaomi hardware, IMS and sepolicy dependencies.
-The trees do not include a complete Android checkout.
+Run `git lfs pull` in each checkout if LFS download was skipped. Keep the ROM's
+compatible MediaTek/Xiaomi hardware, IMS and sepolicy dependencies.
+
+The vendor tree supplies VINTF files under `proprietary/vendor/etc/vintf` and
+filesystem metadata under `filesystem/`. See the [vendor build notes](https://github.com/lbnmilkasu/vendor_xiaomi_emerald/blob/test/README.md)
+for extraction and image verification. Run these checks from the Android root
+before editing the stock inputs.
+
+```sh
+python3 device/xiaomi/emerald/tools/vendor_blobs.py verify --stock
+python3 device/xiaomi/emerald/tools/verify_stock.py
+```
 
 ## Build
 
@@ -62,6 +71,12 @@ That directory is ignored and no host authorization key is published. Normal
 USB debugging remains authenticated.
 
 ## Validation and limits
+
+The `test` conversion still needs a complete ROM build, inspection of the OTA
+payload and a boot test. The results below describe the earlier
+`lineage-23.2-k6.12` configuration with prebuilt vendor images.
+
+### Earlier validation
 
 The corrected images booted AOSP on the handset; normal boot on slot B with the
 corrected recovery and matching `vbmeta_system` succeeded, followed by a manual

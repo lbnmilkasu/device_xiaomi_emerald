@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Refresh the pinned OS3 stock-image tree from an already extracted ROM.
+"""Refresh the emerald device, kernel and vendor inputs from OS3 firmware.
 
 Requires Python 3.11+ and lz4. Does not generate OS2 proprietary blob modules.
 Use an empty destination tree when adapting this script to another firmware.
@@ -9,12 +9,14 @@ import hashlib
 import json
 from pathlib import Path
 import shutil
+import subprocess
 import sys
 import tempfile
 
 DEVICE = Path(__file__).resolve().parent
 sys.path.insert(0, str(DEVICE/'tools'))
 from inspect_boot import inspect
+from vendor_blobs import extract as extract_vendor
 
 
 def main():
@@ -22,6 +24,8 @@ def main():
     parser.add_argument('--images', type=Path, required=True, help='Stock fastboot images directory')
     parser.add_argument('--partitions', type=Path, required=True, help='Unpacked super partition images (*_a.img)')
     parser.add_argument('--dump', type=Path, required=True, help='EROFS extraction directory containing vendor_a etc.')
+    parser.add_argument('--dump-erofs', default='dump.erofs')
+    parser.add_argument('--fsck-erofs', default='fsck.erofs')
     args = parser.parse_args()
     images, partitions, dump = (x.resolve() for x in (args.images, args.partitions, args.dump))
     fingerprint = 'Redmi/miodm_emerald/emerald:16/BP2A.250605.031.A3/OS3.0.302.0.WNFMIXM:user/release-keys'
@@ -29,7 +33,6 @@ def main():
         parser.error('Vendor dump is not the pinned emerald OS3.0.302.0.WNFMIXM firmware')
     tree = DEVICE.parents[2]
     kernel = tree/'device/xiaomi/emerald-kernel'
-    vendor = tree/'vendor/xiaomi/emerald'
     # Validate every pinned input before modifying any output.
     pinned = json.loads((DEVICE/'stock-artifacts.json').read_text())
     by_path = {entry['path']: entry for entry in pinned}
@@ -39,12 +42,19 @@ def main():
             digest = hashlib.file_digest(stream, 'sha256').hexdigest()
         if digest != by_path[f'device/xiaomi/emerald-kernel/{name}']['sha256']:
             parser.error(f'{name} does not match pinned OS3 firmware')
-    for part in ['vendor', 'vendor_dlkm', 'system_dlkm', 'odm_dlkm']:
-        source = partitions/f'{part}_a.img'
-        with source.open('rb') as stream:
-            digest = hashlib.file_digest(stream, 'sha256').hexdigest()
-        if digest != by_path[f'vendor/xiaomi/emerald/prebuilt/{part}.img']['sha256']:
-            parser.error(f'{part}_a.img does not match pinned OS3 firmware')
+    dlkm_files = []
+    for part in ('vendor_dlkm', 'system_dlkm'):
+        destination = kernel/f'modules_{part}'
+        prefix = destination.relative_to(tree).as_posix() + '/'
+        for entry in pinned:
+            if entry['path'].startswith(prefix):
+                source = dump/f'{part}_a/lib/modules'/entry['path'].removeprefix(prefix)
+                with source.open('rb') as stream:
+                    if hashlib.file_digest(stream, 'sha256').hexdigest() != entry['sha256']:
+                        parser.error(f'{source} does not match pinned OS3 firmware')
+                dlkm_files.append((source, tree/entry['path']))
+    extract_vendor(partitions/'vendor_a.img', args.dump_erofs, args.fsck_erofs)
+    subprocess.run([sys.executable, str(DEVICE/'setup-makefiles.py')], check=True)
     with tempfile.TemporaryDirectory(prefix='emerald-stock-') as temp:
         output = Path(temp)
         info = inspect(images, output)
@@ -55,16 +65,9 @@ def main():
                                ('dtb.img', 'dtb.img'), ('kernel.config', 'stock.config')]:
             shutil.copy2(output/source, kernel/target)
         shutil.copytree(output/'vendor_ramdisk00/lib/modules', kernel/'modules_ramdisk', dirs_exist_ok=True)
-    for part in ['vendor', 'vendor_dlkm', 'system_dlkm', 'odm_dlkm']:
-        shutil.copy2(partitions/f'{part}_a.img', vendor/'prebuilt'/f'{part}.img')
-        modules = dump/f'{part}_a/lib/modules'
-        if modules.is_dir():
-            shutil.copytree(modules, kernel/f'modules_{part}', dirs_exist_ok=True)
-    for dirname in ['vintf', 'selinux']:
-        dest = vendor/('sepolicy' if dirname == 'selinux' else dirname)
-        shutil.copytree(dump/'vendor_a/etc'/dirname, dest, dirs_exist_ok=True)
-    shutil.copytree(dump/'vendor_a/apex', vendor/'validation/apex', dirs_exist_ok=True)
-    shutil.copy2(dump/'vendor_a/build.prop', vendor/'validation/vendor-build.prop')
+    for source, target in dlkm_files:
+        target.parent.mkdir(parents=True, exist_ok=True)
+        shutil.copy2(source, target)
     policy = DEVICE/'sepolicy/stock-inputs'
     for source, name in [
         (dump/'system_a/system/etc/selinux/plat_sepolicy.cil', 'plat.cil'),

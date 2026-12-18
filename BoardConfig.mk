@@ -60,6 +60,13 @@ TARGET_COPY_OUT_ODM_DLKM := odm_dlkm
 BOARD_USES_VENDOR_DLKMIMAGE := true
 BOARD_USES_SYSTEM_DLKMIMAGE := true
 BOARD_USES_ODM_DLKMIMAGE := true
+# Install the complete OS3 module sets; modules.load selects the boot subset.
+BOARD_VENDOR_KERNEL_MODULES := $(sort $(wildcard $(KERNEL_PATH)/modules_vendor_dlkm/*.ko))
+BOARD_VENDOR_KERNEL_MODULES_LOAD := $(strip $(shell cat $(KERNEL_PATH)/modules_vendor_dlkm/modules.load))
+BOARD_DO_NOT_STRIP_VENDOR_MODULES := true
+BOARD_SYSTEM_KERNEL_MODULES := $(sort $(wildcard $(KERNEL_PATH)/modules_system_dlkm/*.ko))
+BOARD_SYSTEM_KERNEL_MODULES_LOAD := $(strip $(shell cat $(KERNEL_PATH)/modules_system_dlkm/modules.load))
+# OS3 odm_dlkm contains partition metadata only.
 BOARD_SYSTEMIMAGE_FILE_SYSTEM_TYPE := erofs
 BOARD_SYSTEM_EXTIMAGE_FILE_SYSTEM_TYPE := erofs
 BOARD_PRODUCTIMAGE_FILE_SYSTEM_TYPE := erofs
@@ -67,15 +74,18 @@ BOARD_VENDORIMAGE_FILE_SYSTEM_TYPE := erofs
 BOARD_VENDOR_DLKMIMAGE_FILE_SYSTEM_TYPE := erofs
 BOARD_SYSTEM_DLKMIMAGE_FILE_SYSTEM_TYPE := erofs
 BOARD_ODM_DLKMIMAGE_FILE_SYSTEM_TYPE := erofs
+BOARD_VENDOR_DLKMIMAGE_EROFS_COMPRESSOR := lz4hc
+BOARD_SYSTEM_DLKMIMAGE_EROFS_COMPRESSOR := lz4hc
+BOARD_ODM_DLKMIMAGE_EROFS_COMPRESSOR := lz4hc
 BOARD_SYSTEMIMAGE_PARTITION_RESERVED_SIZE := 134217728
 BOARD_SYSTEM_EXTIMAGE_PARTITION_RESERVED_SIZE := 67108864
 BOARD_PRODUCTIMAGE_PARTITION_RESERVED_SIZE := 67108864
 
 # Fail VINTF validation if this stock vendor stack cannot be satisfied.
 DEVICE_MANIFEST_FILE := \
-    vendor/xiaomi/emerald/vintf/manifest.xml \
-    $(sort $(wildcard vendor/xiaomi/emerald/vintf/manifest/*.xml))
-DEVICE_MATRIX_FILE := vendor/xiaomi/emerald/vintf/compatibility_matrix.xml
+    vendor/xiaomi/emerald/proprietary/vendor/etc/vintf/manifest.xml \
+    $(sort $(wildcard vendor/xiaomi/emerald/proprietary/vendor/etc/vintf/manifest/*.xml))
+DEVICE_MATRIX_FILE := vendor/xiaomi/emerald/proprietary/vendor/etc/vintf/compatibility_matrix.xml
 DEVICE_FRAMEWORK_COMPATIBILITY_MATRIX_FILE := $(DEVICE_PATH)/framework_compatibility_matrix.xml
 
 # Source declarations and labels reconstructed from OS3 system_ext policy.
@@ -107,5 +117,8 @@ BOARD_AVB_VBMETA_VENDOR_ALGORITHM := SHA256_RSA2048
 BOARD_AVB_VBMETA_VENDOR_KEY_PATH := external/avb/test/data/testkey_rsa2048.pem
 BOARD_AVB_VBMETA_VENDOR_ROLLBACK_INDEX := 0
 BOARD_AVB_VBMETA_VENDOR_ROLLBACK_INDEX_LOCATION := 2
+BOARD_AVB_VENDOR_DLKM_ADD_HASHTREE_FOOTER_ARGS += --hash_algorithm sha256
+BOARD_AVB_SYSTEM_DLKM_ADD_HASHTREE_FOOTER_ARGS += --hash_algorithm sha256
+BOARD_AVB_ODM_DLKM_ADD_HASHTREE_FOOTER_ARGS += --hash_algorithm sha256
 
 include vendor/xiaomi/emerald/BoardConfigVendor.mk

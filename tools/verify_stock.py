@@ -6,6 +6,7 @@ import json
 import struct
 import sys
 import xml.etree.ElementTree as ET
+from vendor_blobs import verify as verify_vendor
 
 
 def main():
@@ -38,7 +39,8 @@ def main():
                     # dependency resolution requires Android's module loader.
                     if '/' not in name and not (directory/name).is_file():
                         errors.append(f'modules.dep: missing {directory.name}/{name}')
-    for p in (tree/'vendor/xiaomi/emerald/vintf').rglob('*.xml'):
+    verify_vendor(stock=False)
+    for p in (tree/'vendor/xiaomi/emerald/proprietary/vendor/etc/vintf').rglob('*.xml'):
         ET.parse(p)
     ET.parse(device/'framework_compatibility_matrix.xml')
     with (k/'boot.img').open('rb') as f:
