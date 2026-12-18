@@ -1,6 +1,6 @@
 # Redmi Note 13 Pro 4G / POCO M6 Pro (emerald) — Android 16
 
-The local `test` branch targets LineageOS 23.2 and compatible Android 16 ROMs.
+The `test-lineage-23.2` branch targets LineageOS 23.2 and compatible Android 16 ROMs.
 It keeps the `lineage_emerald` product and builds `vendor.img` from individual
 OS3 files. Android also builds `vendor_dlkm.img`, `system_dlkm.img` and
 `odm_dlkm.img` from the kernel module sets and partition metadata.
@@ -15,12 +15,12 @@ OS3 files. Android also builds `vendor_dlkm.img`, `system_dlkm.img` and
 
 ## Matching trees
 
-Use Git LFS in a synced Android 16 checkout. Place this device checkout on
-`test` at `device/xiaomi/emerald`. Keep the kernel checkout on
-`lineage-23.2-k6.12` and use the vendor checkout on `test`.
+Run these commands from the root of a synced Android 16 checkout. The device
+branch pairs with `test` for vendor and `lineage-23.2-k6.12` for the kernel.
 
 ```sh
 git lfs install
+git clone -b test-lineage-23.2 https://github.com/lbnmilkasu/device_xiaomi_emerald.git device/xiaomi/emerald
 git clone -b lineage-23.2-k6.12 https://github.com/lbnmilkasu/device_xiaomi_emerald-kernel device/xiaomi/emerald-kernel
 git clone -b test https://github.com/lbnmilkasu/vendor_xiaomi_emerald vendor/xiaomi/emerald
 ```
@@ -72,9 +72,10 @@ USB debugging remains authenticated.
 
 ## Validation and limits
 
-The `test` conversion still needs a complete ROM build, inspection of the OTA
-payload and a boot test. The results below describe the earlier
-`lineage-23.2-k6.12` configuration with prebuilt vendor images.
+Axion 2.9 NOESIS completed both VANILLA and GMS builds on 2026-12-18 with
+the per-file vendor configuration. OTA payload inspection and handset boot
+tests are still pending for these builds. The results below apply to the
+earlier `lineage-23.2-k6.12` configuration with prebuilt vendor images.
 
 ### Earlier validation
 
