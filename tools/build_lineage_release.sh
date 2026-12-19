@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # SPDX-License-Identifier: Apache-2.0
-# Run from a synced Lineage-based Android 16 checkout; existing out is retained.
+# Run from a synced Lineage-based Android 17 checkout; existing out is retained.
 set -eo pipefail
 cd "$(dirname "$0")/../../../.."
 test -f build/envsetup.sh
@@ -13,7 +13,8 @@ export EMERALD_BUILD_REPORT_DIR="$report_dir"
 python3 - "$report_root/latest-lineage-rebuild.json" "$report_dir" <<'PY'
 import json,sys,time,os
 from pathlib import Path
-r={'status':'preflight','driver_pid':os.getppid(),'started_utc':time.strftime('%Y-%m-%dT%H:%M:%SZ',time.gmtime()),'report_dir':sys.argv[2],'product':'lineage_emerald-bp4a-userdebug','target':'bacon','out_cleaned':False}
+product = (os.getenv('EMERALD_PRODUCT') or 'lineage_emerald') + '-' + (os.getenv('EMERALD_RELEASE') or 'cp2a') + '-userdebug'
+r={'status':'preflight','driver_pid':os.getppid(),'started_utc':time.strftime('%Y-%m-%dT%H:%M:%SZ',time.gmtime()),'report_dir':sys.argv[2],'product':product,'target':'bacon','out_cleaned':False}
 Path(sys.argv[1]).write_text(json.dumps(r,indent=2)+'\n')
 PY
 exec > >(tee "$report_dir/build.log") 2>&1
@@ -49,7 +50,7 @@ else
     set +e
     set +o pipefail
     source build/envsetup.sh
-    lunch "${EMERALD_PRODUCT:-lineage_emerald}-${EMERALD_RELEASE:-bp4a}-userdebug"
+    lunch "${EMERALD_PRODUCT:-lineage_emerald}-${EMERALD_RELEASE:-cp2a}-userdebug"
     setup_result=$?
     set -eo pipefail
     test "$setup_result" = 0

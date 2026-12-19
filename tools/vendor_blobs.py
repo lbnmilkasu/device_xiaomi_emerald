@@ -10,6 +10,7 @@ import stat
 import struct
 import subprocess
 import tempfile
+import xml.etree.ElementTree as ET
 
 from inspect_erofs_context import Erofs
 
@@ -144,7 +145,17 @@ def inventory():
     return files, dirs, links, modes
 
 
+def verify_manifest(vendor):
+    # Validate the actual OS3 manifest, including the copy going into the OTA.
+    manifest = ET.parse(vendor / 'etc/vintf/manifest.xml').getroot()
+    policy = (vendor / 'etc/selinux/plat_sepolicy_vers.txt').read_text().strip()
+    if (manifest.tag != 'manifest' or manifest.get('type') != 'device'
+            or not policy or manifest.findtext('sepolicy/version') != policy):
+        raise ValueError(f'Vendor manifest and SELinux policy version disagree: {policy}')
+
+
 def verify(stock):
+    verify_manifest(BLOBS / 'vendor')
     files, dirs, links, _ = inventory()
     hashes = dict(s.split('  ', 1)[::-1] for s in (META / 'stock-sha256.txt').read_text().splitlines()) if stock else {}
     for name in files:
@@ -214,6 +225,7 @@ def stage(output, android_vendor):
                 source = BLOBS / source_name(name)
             shutil.copyfile(source, root / name)
             (root / name).chmod(modes[name])
+        verify_manifest(root / 'vendor')
         for name, target in links.items():
             (root / name).symlink_to(target)
         for name in reversed(dirs):

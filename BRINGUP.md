@@ -1,24 +1,24 @@
 # Build preparation and remaining integration gaps
 
-This tree builds Android 16 against the stock OS3 kernel and vendor stack.
-Corrected images booted on the handset; the newly packaged full OTA still needs
-installation testing. See README.md for the current release build workflow.
+This branch targets Android 17 with the OS3 kernel and individual vendor files.
+See README.md for the release workflow. Each new OTA needs a handset test.
 This document describes the stricter diagnostic gates and remaining gaps.
 
 ## Run on Linux
 
 Copy this overlay's `device/xiaomi/emerald`, `device/xiaomi/emerald-kernel` and
 `vendor/xiaomi/emerald` into a complete compatible AOSP checkout, preserving the
-directory paths. Use SELinux platform API **202504** and system SDK **36**.
-The source/build interfaces were checked against `android16-qpr2-release`;
-the runner rejects a checkout reporting another SELinux platform API.
+directory paths. Use platform SELinux API **202604** and system SDK **37**.
+The vendor manifest and vendor policy stay at **202504**. The image staging
+step checks that both versions match before VINTF checks compatibility
+with the platform.
 
 ```sh
 bash device/xiaomi/emerald/build.sh check
 ```
 
 Set `EMERALD_RELEASE` if that checkout uses a release configuration other than
-`trunk_staging`. After all integration checks actually pass:
+`cp2a`. Run the image build after the integration checks pass.
 
 ```sh
 bash device/xiaomi/emerald/build.sh images

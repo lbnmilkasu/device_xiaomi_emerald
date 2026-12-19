@@ -8,7 +8,7 @@ case "$mode" in
   *) echo 'Usage: bash device/xiaomi/emerald/build.sh [check|images]' >&2; exit 2 ;;
 esac
 if [[ ! -f build/envsetup.sh || ! -d system/sepolicy ]]; then
-  echo 'Run this from the root of a complete Android 16 AOSP checkout.' >&2
+  echo 'Run this from the root of a complete Android 17 AOSP checkout.' >&2
   exit 2
 fi
 if [[ "$(uname -s)" != Linux ]]; then
@@ -34,12 +34,12 @@ python3 "$device_path/tools/apply_vendor_files.py" "$PWD"
 set +u
 set +e
 source build/envsetup.sh
-lunch "${EMERALD_PRODUCT:-lineage_emerald}-${EMERALD_RELEASE:-bp4a}-userdebug"
+lunch "${EMERALD_PRODUCT:-lineage_emerald}-${EMERALD_RELEASE:-cp2a}-userdebug" || exit $?
 set -e
 policy_version="$(get_build_var PLATFORM_SEPOLICY_VERSION)"
-if [[ "$policy_version" != 202504 ]]; then
-  echo "This bring-up pins SELinux API 202504; checkout reports $policy_version." >&2
-  echo 'Use a matching Android 16 checkout or port and validate compatibility mappings first.' >&2
+# The Android 17 platform exports mappings for the OS3 vendor policy (202504).
+if [[ "$policy_version" != 202604 ]]; then
+  echo "Expected Android 17 platform SELinux API 202604, got $policy_version." >&2
   exit 2
 fi
 function emerald_make() {

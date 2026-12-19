@@ -81,10 +81,9 @@ BOARD_SYSTEMIMAGE_PARTITION_RESERVED_SIZE := 134217728
 BOARD_SYSTEM_EXTIMAGE_PARTITION_RESERVED_SIZE := 67108864
 BOARD_PRODUCTIMAGE_PARTITION_RESERVED_SIZE := 67108864
 
-# Fail VINTF validation if this stock vendor stack cannot be satisfied.
-DEVICE_MANIFEST_FILE := \
-    vendor/xiaomi/emerald/proprietary/vendor/etc/vintf/manifest.xml \
-    $(sort $(wildcard vendor/xiaomi/emerald/proprietary/vendor/etc/vintf/manifest/*.xml))
+# The vendor stage supplies OS3's assembled manifest and its HAL fragments.
+# DEVICE_MANIFEST_FILE would make Soong overwrite the vendor policy version
+# (202504) with the platform version. checkvintf reads the staged filesystem.
 DEVICE_MATRIX_FILE := vendor/xiaomi/emerald/proprietary/vendor/etc/vintf/compatibility_matrix.xml
 DEVICE_FRAMEWORK_COMPATIBILITY_MATRIX_FILE := $(DEVICE_PATH)/framework_compatibility_matrix.xml
 
