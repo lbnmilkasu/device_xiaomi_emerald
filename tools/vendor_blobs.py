@@ -52,6 +52,20 @@ def owners(fs, node):
     return struct.unpack(fmt, fs.image.read(node['offset'] + 24, struct.calcsize(fmt)))
 
 
+def case_collisions(unpacked, names):
+    # Linux can read both camera libraries straight from fsck.erofs output.
+    # Only use dump.erofs --cat when the host merged the two paths.
+    first = {}
+    collisions = set()
+    for name in names:
+        key = name.casefold()
+        path = unpacked / name.removeprefix('vendor/')
+        if key in first and path.samefile(first[key]):
+            collisions.add(key)
+        first.setdefault(key, path)
+    return collisions
+
+
 def extract(image, dump_erofs, fsck_erofs):
     if digest(image) != STOCK_IMAGE_SHA256:
         raise ValueError('Expected the raw OS3.0.302.0.WNFMIXM vendor_a image')
@@ -103,16 +117,11 @@ def extract(image, dump_erofs, fsck_erofs):
         finally:
             scratch.unlink(missing_ok=True)
 
-    folded = set()
-    collisions = set()
-    for name, _, _ in files:
-        if name.casefold() in folded:
-            collisions.add(name.casefold())
-        folded.add(name.casefold())
     with tempfile.TemporaryDirectory() as temp:
         unpacked = Path(temp) / 'vendor'
         subprocess.run([fsck_erofs, '--no-preserve', '--overwrite', f'--extract={unpacked.as_posix()}',
                         image.resolve().as_posix()], check=True)
+        collisions = case_collisions(unpacked, (name for name, _, _ in files))
         with ThreadPoolExecutor(max_workers=4) as pool:
             checksums = list(pool.map(unpack, files))
     META.mkdir(exist_ok=True)
@@ -196,8 +205,9 @@ def check_image(image, fsck_erofs, dump_erofs):
         unpacked = Path(tmp) / 'vendor'
         subprocess.run([fsck_erofs, '--no-preserve', '--overwrite', f'--extract={unpacked.as_posix()}',
                         image.resolve().as_posix()], check=True)
+        collisions = case_collisions(unpacked, files)
         for name in files:
-            if name.lower() == 'vendor/lib64/libmtkisp_metadata_v3.so':
+            if name.casefold() in collisions:
                 content = subprocess.check_output([dump_erofs, '--cat', '--path=/' + name[7:], str(image)])
                 actual = hashlib.sha256(content).hexdigest()
             else:
