@@ -69,7 +69,7 @@ evidence, supported behavior, runtime probes and explicit feature limitations.
 - All 53 loose vendor VINTF fragments are passed to the build's manifest merge.
   The independent check also includes both stock vendor APEXes.
 - Kernel release/config and genfs/policy ABI versions are provided explicitly.
-  Original boot/vendor_boot/DTBO and all DLKM images remain pinned together.
+  DLKM images use the individual modules from the same OS3 kernel release.
 - Required library/provider inventory, stock init-service inventory and local
   artifact integrity checks are provided with reproducible evidence.
 - Both framework providers have source/build/startup integration, a checked

@@ -427,7 +427,7 @@ diff --git a/services/surfaceflinger/Scheduler/VsyncConfiguration.cpp b/services
 index 1fb97ce..063face 100644
 --- a/services/surfaceflinger/Scheduler/VsyncConfiguration.cpp
 +++ b/services/surfaceflinger/Scheduler/VsyncConfiguration.cpp
-@@ -15,6 +15,9 @@
+@@ -15,4 +15,7 @@
   */
  
  #include "VsyncConfiguration.h"
@@ -435,8 +435,6 @@ index 1fb97ce..063face 100644
 +#include "Emerald/MtkSfExt.h"
 +#endif
  
- #include <chrono>
- #include <cinttypes>
 @@ -49,12 +52,18 @@ VsyncConfigSet VsyncConfiguration::getConfigsForRefreshRate(Fps fps) const {
  }
  

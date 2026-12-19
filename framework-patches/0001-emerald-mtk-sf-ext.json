@@ -1,5 +1,5 @@
 {
-  "patch_sha256": "189d1d93fbc8de08ea5136932a7f0c03e2d95ac945507dcf654501f8b274e87f",
+  "patch_sha256": "5d2b2798728184c88aab7016555399136eedd7347fa2dced676dd382121d7c94",
   "reference": "https://github.com/LineageOS/android_frameworks_native/tree/2366c0f273df2d37a667e96c1c267d3459bf4568/services/surfaceflinger",
   "files": [
     {

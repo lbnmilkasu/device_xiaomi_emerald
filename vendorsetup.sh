@@ -13,6 +13,7 @@ _emerald_prepare_compatibility() (
     python3 "$device_path/tools/apply_fod_engine_compat.py" "$PWD" || return
     python3 "$device_path/tools/apply_os3_vibrator_compat.py" "$PWD" || return
     python3 "$device_path/tools/apply_vendor_boot_make_fix.py" "$PWD" || return
+    python3 "$device_path/tools/apply_vendor_files.py" "$PWD" || return
 )
 if _emerald_prepare_compatibility; then
     unset -f _emerald_prepare_compatibility

@@ -1,8 +1,9 @@
 # Redmi Note 13 Pro 4G / POCO M6 Pro (emerald) — Android 17 bring-up
 
-`lineage-24.0-k6.12` targets Android 17 with the pinned HyperOS 3 kernel
-and vendor. The device product is `lineage_emerald` on LineageOS 24.0.
-Use the `lineage-23.2-k6.12` branches for the kernel and vendor repositories.
+`test-lineage-24.0` targets LineageOS 24.0 and compatible Android 17 ROMs.
+The product is `lineage_emerald`. Android builds `vendor.img` from individual
+OS3 inputs and generates `vendor_dlkm`, `system_dlkm` and `odm_dlkm` using
+the matching kernel modules and partition metadata.
 
 ## Pinned stock base
 
@@ -19,13 +20,14 @@ Run these commands from the root of the synced Android 17 checkout.
 
 ```sh
 git lfs install
-git clone -b lineage-24.0-k6.12 https://github.com/lbnmilkasu/device_xiaomi_emerald device/xiaomi/emerald
+git clone -b test-lineage-24.0 https://github.com/lbnmilkasu/device_xiaomi_emerald device/xiaomi/emerald
 git clone -b lineage-23.2-k6.12 https://github.com/lbnmilkasu/device_xiaomi_emerald-kernel device/xiaomi/emerald-kernel
-git clone -b lineage-23.2-k6.12 https://github.com/lbnmilkasu/vendor_xiaomi_emerald vendor/xiaomi/emerald
+git clone -b test https://github.com/lbnmilkasu/vendor_xiaomi_emerald vendor/xiaomi/emerald
 ```
 
-Run `git lfs pull` inside each checkout if LFS download was skipped. The kernel
-and vendor trees must be from this branch, not the older 5.10 configuration.
+Run `git lfs pull` inside each checkout if LFS download was skipped. Use
+`lineage-23.2-k6.12` for the kernel and `test` for vendor. The VINTF inputs
+are under `vendor/xiaomi/emerald/proprietary/vendor/etc/vintf`.
 Use the ROM's compatible MediaTek/Xiaomi hardware, IMS and sepolicy dependencies.
 The trees do not include a complete Android checkout.
 
@@ -40,8 +42,9 @@ m bacon
 
 The MediaTek SurfaceFlinger patch passed apply and reverse checks against the
 LineageOS 24.0 native framework at `2366c0f273df2d37a667e96c1c267d3459bf4568`.
-The December 10, 2026 LineageOS 24.0 build booted on emerald. The public tree
-uses the build environment's signing configuration.
+The earlier `lineage-24.0-k6.12` build with prebuilt vendor images booted on
+emerald. The per-file vendor build requires its own handset test. Signing
+uses the build environment configuration.
 
 ## Fixes included
 

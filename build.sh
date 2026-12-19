@@ -27,6 +27,7 @@ python3 "$device_path/tools/apply_ueventd_compat.py" "$PWD"
 python3 "$device_path/tools/apply_fod_engine_compat.py" "$PWD"
 python3 "$device_path/tools/apply_os3_vibrator_compat.py" "$PWD"
 python3 "$device_path/tools/apply_vendor_boot_make_fix.py" "$PWD"
+python3 "$device_path/tools/apply_vendor_files.py" "$PWD"
 
 # AOSP's shell helpers refer to optional unset environment variables. Leave
 # nounset disabled while calling those helpers; errexit/pipefail stay enabled.
@@ -62,7 +63,10 @@ if [[ "$build_vintf_ok" != true ]]; then
   exit 1
 fi
 if [[ "$mode" == images ]]; then
-  emerald_make bootimage vendorbootimage systemimage systemextimage productimage
+  emerald_make bootimage vendorbootimage systemimage systemextimage productimage vendorimage \
+    vendor_dlkmimage system_dlkmimage odm_dlkmimage
+  python3 "$device_path/tools/check_dlkm_images.py" "$product_out" \
+    --fsck-erofs "$host_bin/fsck.erofs" --simg2img "$host_bin/simg2img"
   python3 "$device_path/tools/check_recovery_vendor_boot.py" \
     --aosp-root "$PWD" --report "$product_out/recovery-validation.json"
 fi

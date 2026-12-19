@@ -3,6 +3,7 @@
 fstab* text eol=lf
 *.sh text eol=lf
 *.mk text eol=lf
+proprietary-files.txt text eol=lf
 # Patch checksums include exact file bytes and diff context can contain a space.
 framework-patches/0001-emerald-mtk-sf-ext.patch text eol=lf whitespace=-blank-at-eol
 framework-services/native/* text eol=lf

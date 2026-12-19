@@ -94,6 +94,18 @@ class Erofs:
                 node['offset']+node['inode_bytes']+node['xattr_bytes'], tail)
         raise ValueError('Compressed directory/symlink not supported')
 
+    def children(self, node):
+        data = self.data(node)
+        for start in range(0, len(data), self.block):
+            chunk = data[start:start+self.block]
+            count = struct.unpack_from('<H', chunk, 8)[0]//12
+            rows = [struct.unpack_from('<QHBB', chunk, i*12) for i in range(count)]
+            for i, row in enumerate(rows):
+                end = rows[i+1][1] if i+1 < count else len(chunk)
+                name = chunk[row[1]:end].rstrip(b'\0').decode()
+                if name not in ('.', '..'):
+                    yield name, row[0]
+
     def lookup(self, path):
         nid = self.root
         for component in path.strip('/').split('/'):
@@ -101,29 +113,15 @@ class Erofs:
                 continue
             node = self.inode(nid)
             assert node['mode'] & 0xF000 == 0x4000
-            data = self.data(node)
-            found = None
-            for start in range(0, len(data), self.block):
-                chunk = data[start:start+self.block]
-                count = struct.unpack_from('<H', chunk, 8)[0]//12
-                rows = [struct.unpack_from('<QHBB', chunk, i*12) for i in range(count)]
-                for i, row in enumerate(rows):
-                    end = rows[i+1][1] if i+1 < count else len(chunk)
-                    name = chunk[row[1]:end].rstrip(b'\0').decode()
-                    if name == component:
-                        found = row[0]
-                        break
-                if found is not None:
-                    break
+            found = next((child for name, child in self.children(node) if name == component), None)
             if found is None:
                 raise FileNotFoundError(path)
             nid = found
         return nid
 
-    def selinux_context(self, path):
-        node = self.inode(self.lookup(path))
+    def xattrs(self, node):
         if not node['xattr_bytes']:
-            return None
+            return {}
         raw = self.image.read(node['offset']+node['inode_bytes'], node['xattr_bytes'])
         shared_count = raw[4]
         candidates = []
@@ -138,10 +136,11 @@ class Erofs:
             nlen, index, vlen = struct.unpack_from('<BBH', raw, pos)
             candidates.append((index, raw[pos+4:pos+4+nlen], raw[pos+4+nlen:pos+4+nlen+vlen]))
             pos += (4+nlen+vlen+3) & ~3
-        for index, name, value in candidates:
-            if index == 6 and name == b'selinux':
-                return value.rstrip(b'\0').decode()
-        return None
+        return {(index, name): value for index, name, value in candidates}
+
+    def selinux_context(self, path):
+        value = self.xattrs(self.inode(self.lookup(path))).get((6, b'selinux'))
+        return value.rstrip(b'\0').decode() if value else None
 
 
 if __name__ == '__main__':
